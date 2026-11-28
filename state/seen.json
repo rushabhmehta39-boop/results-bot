@@ -242,6 +242,14 @@
 "s": "superseded",
 "t": "2026-11-27T13:13+05:30"
 },
+"NSE-equities-IF-216963": {
+"s": "small",
+"t": "2026-11-28T21:59+05:30"
+},
+"NSE-equities-IF-216964": {
+"s": "superseded",
+"t": "2026-11-28T21:59+05:30"
+},
 "NSE-sme-IF-216224": {
 "s": "superseded",
 "t": "2026-11-24T08:04+05:30"
@@ -301,6 +309,9 @@
 "BSE|531797|2026-09-30": {
 "t": "2026-11-26T12:43+05:30"
 },
+"BSE|532022|2026-09-30": {
+"t": "2026-11-28T21:59+05:30"
+},
 "BSE|532081|2026-09-30": {
 "t": "2026-11-27T13:13+05:30"
 },
@@ -339,6 +350,9 @@
 },
 "NSE|ENRIN|2026-09-30": {
 "t": "2026-11-26T01:56+05:30"
+},
+"NSE|FILATFASH|2026-09-30": {
+"t": "2026-11-28T21:59+05:30"
 },
 "NSE|KSERASERA|2026-09-30": {
 "t": "2026-11-27T13:13+05:30"
@@ -954,6 +968,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_531035_28112026164935_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531035_28112026164935_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531035_28112026164935_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_532022_28112026215717_IFIndAs.xml": {
+"company": "Filatex Fashions Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "532022",
+"source": "BSE",
+"symbol": "",
+"t": "2026-11-28T21:59+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_532022_28112026215717_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532022_28112026215717_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532022_28112026215717_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_538351_28112026214319_IFIndAs.xml": {
 "company": "A.F. Enterprises Ltd",
@@ -8344,6 +8374,10 @@
 "t": "2026-11-14T18:57+05:30",
 "v": "INE147C01017"
 },
+"532022": {
+"t": "2026-11-28T21:59+05:30",
+"v": "INE185E01021"
+},
 "532029": {
 "t": "2026-11-14T15:04+05:30",
 "v": "INE325D01025"
@@ -15385,6 +15419,10 @@
 "INE185D01015": {
 "t": "2026-11-12T17:40+05:30",
 "v": 4229600
+},
+"INE185E01021": {
+"t": "2026-11-28T21:59+05:30",
+"v": 8334073000
 },
 "INE185H01016": {
 "t": "2026-11-13T18:19+05:30",
