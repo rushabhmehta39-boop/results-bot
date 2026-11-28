@@ -320,6 +320,15 @@
 "BSE|532081|2026-09-30": {
 "t": "2026-11-27T13:13+05:30"
 },
+"BSE|538351|2025-06-30": {
+"t": "2026-11-28T21:48+05:30"
+},
+"BSE|538351|2025-12-31": {
+"t": "2026-11-28T21:48+05:30"
+},
+"BSE|538351|2026-03-31": {
+"t": "2026-11-28T21:48+05:30"
+},
 "BSE|538539|2026-09-30": {
 "t": "2026-11-26T18:41+05:30"
 },
@@ -958,6 +967,54 @@
 "uid": "BSE-Integrated_Finance_Ind_As_531035_28112026164935_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531035_28112026164935_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531035_28112026164935_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_538351_28112026214319_IFIndAs.xml": {
+"company": "A.F. Enterprises Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2025-06-30",
+"revised": false,
+"scrip": "538351",
+"source": "BSE",
+"symbol": "",
+"t": "2026-11-28T21:48+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_538351_28112026214319_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026214319_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026214319_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_538351_28112026214537_IFIndAs.xml": {
+"company": "A.F. Enterprises Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2025-12-31",
+"revised": false,
+"scrip": "538351",
+"source": "BSE",
+"symbol": "",
+"t": "2026-11-28T21:48+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_538351_28112026214537_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026214537_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026214537_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_538351_28112026214648_IFIndAs.xml": {
+"company": "A.F. Enterprises Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "538351",
+"source": "BSE",
+"symbol": "",
+"t": "2026-11-28T21:48+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_538351_28112026214648_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026214648_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026214648_IFIndAs.xml"
 },
 "NSE-sme-IF-216931": {
 "company": "Khfm Hospitality And Facility Management Services Limited",
