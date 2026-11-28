@@ -15,22 +15,6 @@
 "n": "SIEMENSENERGYINDIA",
 "pdf": 6,
 "t": "2026-11-25T20:25+05:30"
-},
-"INE2IXO01012": {
-"d": "2026-11-24",
-"mcap": 897.0,
-"mid": 943,
-"n": "MKSONSFINEJEWELS",
-"pdf": 6,
-"t": "2026-11-24T21:51+05:30"
-},
-"MKJEWELS": {
-"d": "2026-11-24",
-"mcap": 897.0,
-"mid": 943,
-"n": "MKSONSFINEJEWELS",
-"pdf": 6,
-"t": "2026-11-24T21:51+05:30"
 }
 },
 "ann": {
@@ -322,6 +306,9 @@
 },
 "BSE|538351|2025-06-30": {
 "t": "2026-11-28T21:48+05:30"
+},
+"BSE|538351|2025-09-30": {
+"t": "2026-11-28T21:54+05:30"
 },
 "BSE|538351|2025-12-31": {
 "t": "2026-11-28T21:48+05:30"
@@ -1015,6 +1002,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_538351_28112026214648_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026214648_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026214648_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_538351_28112026215039_IFIndAs.xml": {
+"company": "A.F. Enterprises Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2025-09-30",
+"revised": false,
+"scrip": "538351",
+"source": "BSE",
+"symbol": "",
+"t": "2026-11-28T21:54+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_538351_28112026215039_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026215039_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_28112026215039_IFIndAs.xml"
 },
 "NSE-sme-IF-216931": {
 "company": "Khfm Hospitality And Facility Management Services Limited",
