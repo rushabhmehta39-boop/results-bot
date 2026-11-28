@@ -85,9 +85,6 @@
 "BANN-830b4db5-970d-4f5f-9005-12115db161ef": {
 "t": "2026-11-27T19:17+05:30"
 },
-"BANN-83b56d0f-9df3-4e0d-a7b5-7f59ea04dd10": {
-"t": "2026-11-25T19:00+05:30"
-},
 "BANN-85cca764-e6fd-4df7-9810-8ce67cb36204": {
 "t": "2026-11-28T16:01+05:30"
 },
@@ -314,6 +311,9 @@
 "BSE|526407|2026-03-31": {
 "t": "2026-11-28T01:22+05:30"
 },
+"BSE|530595|2026-09-30": {
+"t": "2026-11-28T19:00+05:30"
+},
 "BSE|531035|2026-06-30": {
 "t": "2026-11-28T16:52+05:30"
 },
@@ -328,9 +328,6 @@
 },
 "BSE|539008|2026-09-30": {
 "t": "2026-11-26T19:39+05:30"
-},
-"BSE|539742|2026-09-30": {
-"t": "2026-11-25T18:59+05:30"
 },
 "BSE|545021|2026-09-30": {
 "t": "2026-11-26T17:56+05:30"
@@ -352,9 +349,6 @@
 },
 "NSE|KSERASERA|2026-09-30": {
 "t": "2026-11-27T13:13+05:30"
-},
-"NSE|SIMBHALS|2026-09-30": {
-"t": "2026-11-25T18:59+05:30"
 }
 },
 "fresh": {
@@ -941,6 +935,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_526407_2811202602517_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_526407_2811202602517_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_526407_2811202602517_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_530595_28112026185835_IFIndAs.xml": {
+"company": "TeleCanor Global Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "530595",
+"source": "BSE",
+"symbol": "",
+"t": "2026-11-28T19:00+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_530595_28112026185835_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_530595_28112026185835_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_530595_28112026185835_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_531035_28112026164935_IFIndAs.xml": {
 "company": "EBIX Ltd",
