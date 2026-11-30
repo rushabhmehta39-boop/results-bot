@@ -19,6 +19,9 @@
 "ANN-sme-106874703-ANYA": {
 "t": "2026-11-30T21:59+05:30"
 },
+"ANN-sme-106874708-KDL": {
+"t": "2026-11-30T22:10+05:30"
+},
 "BANN-37f50153-ec66-411c-a870-b60163fea9af": {
 "t": "2026-11-28T19:39+05:30"
 },
@@ -153,14 +156,6 @@
 "BSE-Integrated_Finance_Ind_As_545017_25112026013337_IFIndAs.xml": {
 "s": "dup",
 "t": "2026-11-25T08:01+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_545018_231120262001_IFIndAs.xml": {
-"s": "small",
-"t": "2026-11-23T22:06+05:30"
-},
-"NSE-equities-IF-216205": {
-"s": "small",
-"t": "2026-11-23T22:06+05:30"
 },
 "NSE-equities-IF-216223": {
 "s": "posted",
@@ -319,6 +314,9 @@
 },
 "BSE|538351|2026-03-31": {
 "t": "2026-11-28T21:48+05:30"
+},
+"NSE SME|ANYA|2026-09-30": {
+"t": "2026-11-30T22:10+05:30"
 },
 "NSE SME|KHFM|2026-09-30": {
 "t": "2026-11-28T15:50+05:30"
@@ -590,6 +588,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95fb166d-1768-4f67-a789-53f4a67de7f9.pdf",
 "t": "2026-11-24T21:55+05:30"
 },
+"KDL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/KOREDIGITAL_30112026220802_Kore_Digital_Outcomeofboardmeeting_30112026.pdf",
+"t": "2026-11-30T22:09+05:30"
+},
 "KHFM": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KHFM_28112026153415_NSE_OUTCOME_OF_BM_sd.pdf",
 "t": "2026-11-28T15:36+05:30"
@@ -684,6 +686,10 @@
 "N:KHFMHOSPITALITYANDFACILITYMANAGEMENTSERVICES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KHFM_28112026153415_NSE_OUTCOME_OF_BM_sd.pdf",
 "t": "2026-11-28T15:36+05:30"
+},
+"N:KOREDIGITAL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/KOREDIGITAL_30112026220802_Kore_Digital_Outcomeofboardmeeting_30112026.pdf",
+"t": "2026-11-30T22:09+05:30"
 },
 "N:LEXUSGRANITOINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/LEXUS_24112026171644_Outcome_Lexus.pdf",
@@ -820,7 +826,24 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {},
+"pending": {
+"NSE-sme-IF-217120": {
+"company": "Anya Polytech & Fertilizers Limited",
+"consolidated": false,
+"filed_at": "2026-11-30T22:09:47+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "ANYA",
+"t": "2026-11-30T22:10+05:30",
+"uid": "NSE-sme-IF-217120",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217120_30112026220946_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762481_30112026100944_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
