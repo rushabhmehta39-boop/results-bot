@@ -225,6 +225,11 @@
 "s": "superseded",
 "t": "2026-11-28T21:59+05:30"
 },
+"NSE-equities-IF-216991": {
+"n": 1,
+"s": "retry",
+"t": "2026-11-30T12:48+05:30"
+},
 "NSE-sme-IF-216224": {
 "s": "superseded",
 "t": "2026-11-24T08:04+05:30"
@@ -922,6 +927,22 @@
 "uid": "NSE-equities-IF-216989",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_216989_30112026124215_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762200_30112026124214_WEB.xml"
+},
+"NSE-equities-IF-216991": {
+"company": "Setco Automotive Limited",
+"consolidated": true,
+"filed_at": "2026-11-30T12:43:54+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "SETCO",
+"t": "2026-11-30T12:47+05:30",
+"uid": "NSE-equities-IF-216991",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_216991_30112026124354_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762202_30112026124354_WEB.xml"
 }
 },
 "posted": {
