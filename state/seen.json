@@ -37,6 +37,9 @@
 "BANN-973b7944-7daf-49dc-ac64-f55c0f85fa77": {
 "t": "2026-11-27T19:17+05:30"
 },
+"BANN-98e9b227-1f12-49a3-a047-fd3e73e2331a": {
+"t": "2026-11-30T18:00+05:30"
+},
 "BANN-9afbe995-7857-42b8-9207-daf8808948e4": {
 "t": "2026-11-28T16:52+05:30"
 },
@@ -283,6 +286,9 @@
 "BSE|505075|2026-09-30": {
 "t": "2026-11-30T12:42+05:30"
 },
+"BSE|513566|2026-09-30": {
+"t": "2026-11-30T18:00+05:30"
+},
 "BSE|526407|2026-03-31": {
 "t": "2026-11-28T01:22+05:30"
 },
@@ -338,6 +344,10 @@
 "BSE:512591": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/816d2e74-0692-4433-8aa8-d8f71f221992.pdf",
 "t": "2026-11-25T18:39+05:30"
+},
+"BSE:513566": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f6d3cc8a-2266-493e-81ac-ea0d87b0abd3.pdf",
+"t": "2026-11-30T17:58+05:30"
 },
 "BSE:526407": {
 "c": 1,
@@ -714,6 +724,10 @@
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/MK123_24112026214754_MK_Results_300926_S.pdf|S|6",
 "t": "2026-11-24T21:49+05:30"
 },
+"N:NOVAIRONANDSTEEL": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f6d3cc8a-2266-493e-81ac-ea0d87b0abd3.pdf",
+"t": "2026-11-30T17:58+05:30"
+},
 "N:PULSARINTERNATIONAL": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/816d2e74-0692-4433-8aa8-d8f71f221992.pdf",
 "t": "2026-11-25T18:39+05:30"
@@ -792,6 +806,10 @@
 }
 },
 "mcap": {
+"BSE:513566": {
+"t": "2026-11-30T18:00+05:30",
+"v": 50.1
+},
 "BSE:538351": {
 "t": "2026-11-28T19:17+05:30",
 "v": 5.8
@@ -803,7 +821,24 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_513566_30112026175930_IFIndAs.xml": {
+"company": "Nova Iron & Steel Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "513566",
+"source": "BSE",
+"symbol": "",
+"t": "2026-11-30T18:00+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_513566_30112026175930_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_513566_30112026175930_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_513566_30112026175930_IFIndAs.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
