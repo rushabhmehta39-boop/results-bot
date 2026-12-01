@@ -49,6 +49,9 @@
 "BANN-a45b11cc-a87f-4d96-b908-6c261810769e": {
 "t": "2026-11-28T19:28+05:30"
 },
+"BANN-b5f0ecbf-93c3-4fac-a1b5-8235d656827f": {
+"t": "2026-12-01T16:48+05:30"
+},
 "BANN-c0e08eaf-8a2f-435e-8bb6-2f1ab6d090fa": {
 "t": "2026-11-28T19:23+05:30"
 },
@@ -331,6 +334,10 @@
 "ANYA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ANYAPOLY_30112026215457_ANYA_SE_Outcome_of_Board_Meeting_30112026_.pdf",
 "t": "2026-11-30T21:57+05:30"
+},
+"BSE:500720": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf267fe4-2ec3-49ca-bd9b-a5586e656edf.pdf",
+"t": "2026-12-01T16:45+05:30"
 },
 "BSE:511642": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4331a689-6bcc-4ccc-91b9-26e9a7fa15df.pdf",
@@ -640,6 +647,10 @@
 "c": 1,
 "t": "2026-11-27T13:13+05:30"
 },
+"N:FUTURAPOLYESTERS": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf267fe4-2ec3-49ca-bd9b-a5586e656edf.pdf",
+"t": "2026-12-01T16:45+05:30"
+},
 "N:GAYATRISUGARS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cc4280a-2075-4b07-8817-f034628afc60.pdf",
 "t": "2026-11-27T17:45+05:30"
@@ -786,6 +797,10 @@
 }
 },
 "mcap": {
+"BSE:500720": {
+"t": "2026-12-01T16:48+05:30",
+"v": 21.1
+},
 "BSE:513566": {
 "t": "2026-11-30T18:00+05:30",
 "v": 50.1
