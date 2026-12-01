@@ -221,6 +221,14 @@
 "s": "superseded",
 "t": "2026-11-28T21:59+05:30"
 },
+"NSE-equities-IF-216986": {
+"s": "old",
+"t": "2026-12-01T05:43+05:30"
+},
+"NSE-equities-IF-216988": {
+"s": "old",
+"t": "2026-12-01T05:43+05:30"
+},
 "NSE-equities-IF-216989": {
 "s": "superseded",
 "t": "2026-11-30T13:05+05:30"
@@ -228,6 +236,10 @@
 "NSE-equities-IF-216991": {
 "s": "small",
 "t": "2026-11-30T13:05+05:30"
+},
+"NSE-equities-IF-216993": {
+"s": "old",
+"t": "2026-12-01T05:43+05:30"
 },
 "NSE-sme-IF-216224": {
 "s": "superseded",
@@ -292,9 +304,6 @@
 "BSE|513566|2026-09-30": {
 "t": "2026-11-30T18:00+05:30"
 },
-"BSE|526407|2026-03-31": {
-"t": "2026-11-28T01:22+05:30"
-},
 "BSE|530595|2026-09-30": {
 "t": "2026-11-28T19:00+05:30"
 },
@@ -318,6 +327,9 @@
 },
 "NSE SME|ANYA|2026-09-30": {
 "t": "2026-11-30T22:10+05:30"
+},
+"NSE SME|KDL|2026-09-30": {
+"t": "2026-12-01T05:43+05:30"
 },
 "NSE SME|KHFM|2026-09-30": {
 "t": "2026-11-28T15:50+05:30"
@@ -414,7 +426,7 @@
 },
 "BSE:542924": {
 "c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f0c66327-2991-4f32-934f-f5410db10713.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/37b8695d-64c0-4e4a-954c-2f2cded30ea9.pdf",
 "t": "2026-11-28T19:18+05:30"
 },
 "BSE:544390": {
@@ -667,7 +679,7 @@
 },
 "N:JANUSCORPORATION": {
 "c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f0c66327-2991-4f32-934f-f5410db10713.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/37b8695d-64c0-4e4a-954c-2f2cded30ea9.pdf",
 "t": "2026-11-28T19:18+05:30"
 },
 "N:JOHNSONCABELECTRICALS": {
@@ -823,6 +835,22 @@
 "uid": "NSE-sme-IF-217120",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217120_30112026220946_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762481_30112026100944_WEB.xml"
+},
+"NSE-sme-IF-217131": {
+"company": "Kore Digital Limited",
+"consolidated": false,
+"filed_at": "2026-12-01T00:46:25+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "KDL",
+"t": "2026-12-01T05:43+05:30",
+"uid": "NSE-sme-IF-217131",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_217131_01122026004624_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1762497_01122026124623_WEB.xml"
 }
 },
 "posted": {
