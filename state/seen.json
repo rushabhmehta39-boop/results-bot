@@ -63,6 +63,9 @@
 },
 "BANN-e82f2c20-57d5-4102-ad16-8513106fc8cb": {
 "t": "2026-11-30T20:17+05:30"
+},
+"BANN-fae44eff-4f74-4b08-8005-75bb0a98bf3d": {
+"t": "2026-12-01T14:16+05:30"
 }
 },
 "filings": {
@@ -346,6 +349,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a68bd8a4-0a49-418d-97a3-7c57af9fdfd7.pdf",
 "t": "2026-12-01T13:22+05:30"
 },
+"BSE:522251": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/836a2e10-6a2d-47a8-96bf-5a60532ab2ea.pdf",
+"t": "2026-12-01T14:15+05:30"
+},
 "BSE:526407": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bd89314f-3888-41d2-99e8-fb5acd2263a2.pdf",
@@ -538,6 +545,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cc4280a-2075-4b07-8817-f034628afc60.pdf",
 "t": "2026-11-27T17:45+05:30"
 },
+"INE627F01011": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/836a2e10-6a2d-47a8-96bf-5a60532ab2ea.pdf",
+"t": "2026-12-01T14:15+05:30"
+},
 "INE638C01015": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4331a689-6bcc-4ccc-91b9-26e9a7fa15df.pdf",
 "t": "2026-11-27T19:12+05:30"
@@ -608,6 +619,10 @@
 "N:C2CADVANCEDSYSTEMS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_27112026210738_C2C_BM_OUTCOME_27112026.pdf",
 "t": "2026-11-27T21:07+05:30"
+},
+"N:CENLUBINDUSTRIES": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/836a2e10-6a2d-47a8-96bf-5a60532ab2ea.pdf",
+"t": "2026-12-01T14:15+05:30"
 },
 "N:CYBELEINDUSTRIES": {
 "c": 1,
@@ -779,6 +794,10 @@
 "BSE:518053": {
 "t": "2026-12-01T13:25+05:30",
 "v": 26.1
+},
+"BSE:522251": {
+"t": "2026-12-01T14:16+05:30",
+"v": 72.2
 },
 "BSE:539917": {
 "t": "2026-11-30T19:25+05:30",
