@@ -1,11 +1,29 @@
 {
-"alerts": {},
+"alerts": {
+"GMDCLTD": {
+"d": "2026-12-01",
+"mcap": 14591.4,
+"mid": 958,
+"n": "GUJARATMINERALDEVELOPMENTCORPORATION",
+"t": "2026-12-01T19:03+05:30"
+},
+"INE131A01031": {
+"d": "2026-12-01",
+"mcap": 14591.4,
+"mid": 958,
+"n": "GUJARATMINERALDEVELOPMENTCORPORATION",
+"t": "2026-12-01T19:03+05:30"
+}
+},
 "ann": {
 "ANN-equities-106874616-NAGAFERT": {
 "t": "2026-11-30T19:31+05:30"
 },
 "ANN-equities-106875144-TALWALKARS": {
 "t": "2026-12-01T11:00+05:30"
+},
+"ANN-equities-106875904-GMDCLTD": {
+"t": "2026-12-01T19:03+05:30"
 },
 "ANN-sme-106874351-VPFL": {
 "t": "2026-11-30T17:15+05:30"
@@ -282,9 +300,6 @@
 "BSE|513566|2026-09-30": {
 "t": "2026-11-30T18:00+05:30"
 },
-"BSE|530595|2026-09-30": {
-"t": "2026-11-28T19:00+05:30"
-},
 "BSE|532022|2026-09-30": {
 "t": "2026-11-28T21:59+05:30"
 },
@@ -463,6 +478,9 @@
 "c": 1,
 "t": "2026-11-27T13:13+05:30"
 },
+"GMDCLTD": {
+"t": "2026-12-01T19:00+05:30"
+},
 "GSMFOILS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GSMFOILS_30112026185628_Q2.pdf",
 "t": "2026-11-30T18:58+05:30"
@@ -484,6 +502,9 @@
 "INE0NZ501012": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5289b80c-8086-4d49-98c4-c9a589f17668.pdf",
 "t": "2026-11-24T23:42+05:30"
+},
+"INE131A01031": {
+"t": "2026-12-01T19:00+05:30"
 },
 "INE183U01022": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/816d2e74-0692-4433-8aa8-d8f71f221992.pdf",
@@ -647,6 +668,9 @@
 "N:GSMFOILS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GSMFOILS_30112026185628_Q2.pdf",
 "t": "2026-11-30T18:58+05:30"
+},
+"N:GUJARATMINERALDEVELOPMENTCORPORATION": {
+"t": "2026-12-01T19:00+05:30"
 },
 "N:HAMPTONSKYREALTY": {
 "c": 1,
@@ -817,6 +841,10 @@
 "BSE:542924": {
 "t": "2026-11-30T14:52+05:30",
 "v": 11.8
+},
+"GMDCLTD": {
+"t": "2026-12-01T19:03+05:30",
+"v": 14591.4
 },
 "NAGAFERT": {
 "t": "2026-11-30T19:31+05:30",
