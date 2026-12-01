@@ -13,6 +13,20 @@
 "mid": 958,
 "n": "GUJARATMINERALDEVELOPMENTCORPORATION",
 "t": "2026-12-01T19:03+05:30"
+},
+"INE763I01026": {
+"d": "2026-12-01",
+"mcap": 8987.0,
+"mid": 959,
+"n": "TRANSFORMERSANDRECTIFIERSINDIA",
+"t": "2026-12-01T19:09+05:30"
+},
+"TARIL": {
+"d": "2026-12-01",
+"mcap": 8987.0,
+"mid": 959,
+"n": "TRANSFORMERSANDRECTIFIERSINDIA",
+"t": "2026-12-01T19:09+05:30"
 }
 },
 "ann": {
@@ -24,6 +38,9 @@
 },
 "ANN-equities-106875904-GMDCLTD": {
 "t": "2026-12-01T19:03+05:30"
+},
+"ANN-equities-106875915-TARIL": {
+"t": "2026-12-01T19:09+05:30"
 },
 "ANN-sme-106874351-VPFL": {
 "t": "2026-11-30T17:15+05:30"
@@ -586,6 +603,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3eacac73-f445-4686-9108-20cf1bfe2d63.pdf",
 "t": "2026-11-25T18:44+05:30"
 },
+"INE763I01026": {
+"t": "2026-12-01T19:05+05:30"
+},
 "INE827D01020": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a68bd8a4-0a49-418d-97a3-7c57af9fdfd7.pdf",
 "t": "2026-12-01T13:22+05:30"
@@ -765,6 +785,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5fab6a1d-823c-4470-83bf-63243f07c60c.pdf",
 "t": "2026-11-26T19:32+05:30"
 },
+"N:TRANSFORMERSANDRECTIFIERSINDIA": {
+"t": "2026-12-01T19:05+05:30"
+},
 "N:VAMSHIRUBBER": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/14a473c5-6034-4cfb-82ba-048c719cbc38.pdf",
 "t": "2026-11-26T15:16+05:30"
@@ -803,6 +826,9 @@
 },
 "TALWALKARS": {
 "t": "2026-12-01T10:57+05:30"
+},
+"TARIL": {
+"t": "2026-12-01T19:05+05:30"
 },
 "VPFL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VEDANTIPO_30112026170940_VPFL_Board_Meeting_Outcome_301126.pdf",
@@ -849,6 +875,10 @@
 "NAGAFERT": {
 "t": "2026-11-30T19:31+05:30",
 "v": 86.7
+},
+"TARIL": {
+"t": "2026-12-01T19:09+05:30",
+"v": 8987.0
 }
 },
 "pdfper": {},
