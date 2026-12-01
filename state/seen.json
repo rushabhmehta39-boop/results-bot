@@ -279,6 +279,14 @@
 "n": 6,
 "s": "failed",
 "t": "2026-11-30T22:44+05:30"
+},
+"NSE-sme-IF-217150": {
+"s": "superseded",
+"t": "2026-12-01T14:22+05:30"
+},
+"NSE-sme-IF-217151": {
+"s": "small",
+"t": "2026-12-01T14:22+05:30"
 }
 },
 "first_seen": {
@@ -850,38 +858,6 @@
 "uid": "NSE-sme-IF-217131",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_217131_01122026004624_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1762497_01122026124623_WEB.xml"
-},
-"NSE-sme-IF-217150": {
-"company": "Vedant Poly Fabs Limited",
-"consolidated": false,
-"filed_at": "2026-12-01T12:19:04+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "VPFL",
-"t": "2026-12-01T12:23+05:30",
-"uid": "NSE-sme-IF-217150",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_217150_01122026121902_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1762527_01122026121902_WEB.xml"
-},
-"NSE-sme-IF-217151": {
-"company": "Vedant Poly Fabs Limited",
-"consolidated": false,
-"filed_at": "2026-12-01T12:19:34+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "VPFL",
-"t": "2026-12-01T12:23+05:30",
-"uid": "NSE-sme-IF-217151",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_217151_01122026121934_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1762528_01122026121933_WEB.xml"
 }
 },
 "posted": {
@@ -4449,8 +4425,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-11-30T22:44+05:30",
-"v": "INE0SI601032"
+"t": "2026-12-01T14:22+05:30",
+"v": "INE2RWX01016"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -16385,6 +16361,10 @@
 "INE2OKU01014": {
 "t": "2026-11-14T22:11+05:30",
 "v": 10872700
+},
+"INE2RWX01016": {
+"t": "2026-12-01T14:22+05:30",
+"v": 14725200
 },
 "INE2W6901017": {
 "t": "2026-11-13T21:24+05:30",
