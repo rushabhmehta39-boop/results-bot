@@ -7,9 +7,6 @@
 "ANN-equities-106875144-TALWALKARS": {
 "t": "2026-12-01T11:00+05:30"
 },
-"ANN-sme-106873470-KHFM": {
-"t": "2026-11-28T15:50+05:30"
-},
 "ANN-sme-106874351-VPFL": {
 "t": "2026-11-30T17:15+05:30"
 },
@@ -317,11 +314,11 @@
 "NSE SME|ANYA|2026-09-30": {
 "t": "2026-11-30T22:10+05:30"
 },
+"NSE SME|GSMFOILS|2026-09-30": {
+"t": "2026-12-01T15:51+05:30"
+},
 "NSE SME|KDL|2026-09-30": {
 "t": "2026-12-01T05:43+05:30"
-},
-"NSE SME|KHFM|2026-09-30": {
-"t": "2026-11-28T15:50+05:30"
 },
 "NSE SME|VPFL|2026-09-30": {
 "t": "2026-12-01T12:23+05:30"
@@ -855,6 +852,22 @@
 "uid": "NSE-sme-IF-217131",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_217131_01122026004624_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1762497_01122026124623_WEB.xml"
+},
+"NSE-sme-IF-217187": {
+"company": "GSM Foils Limited",
+"consolidated": false,
+"filed_at": "2026-12-01T15:46:31+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "GSMFOILS",
+"t": "2026-12-01T15:51+05:30",
+"uid": "NSE-sme-IF-217187",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_217187_01122026154630_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1762597_01122026034630_WEB.xml"
 }
 },
 "posted": {
