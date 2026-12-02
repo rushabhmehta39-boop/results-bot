@@ -257,6 +257,14 @@
 "s": "old",
 "t": "2026-12-02T00:25+05:30"
 },
+"NSE-equities-IF-217330": {
+"s": "superseded",
+"t": "2026-12-02T13:13+05:30"
+},
+"NSE-equities-IF-217331": {
+"s": "small",
+"t": "2026-12-02T13:13+05:30"
+},
 "NSE-sme-IF-216362": {
 "s": "old",
 "t": "2026-11-26T01:56+05:30"
@@ -923,38 +931,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_533200_02122026125604_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_533200_02122026125604_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_533200_02122026125604_IFIndAs.xml"
-},
-"NSE-equities-IF-217330": {
-"company": "Talwalkars Better Value Fitness Limited",
-"consolidated": false,
-"filed_at": "2026-12-02T12:54:50+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "TALWALKARS",
-"t": "2026-12-02T12:56+05:30",
-"uid": "NSE-equities-IF-217330",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217330_02122026125448_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762824_02122026125448_WEB.xml"
-},
-"NSE-equities-IF-217331": {
-"company": "Talwalkars Better Value Fitness Limited",
-"consolidated": false,
-"filed_at": "2026-12-02T12:55:56+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "TALWALKARS",
-"t": "2026-12-02T12:56+05:30",
-"uid": "NSE-equities-IF-217331",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217331_02122026125555_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762825_02122026125555_WEB.xml"
 }
 },
 "posted": {
@@ -8996,6 +8972,10 @@
 "533192": {
 "t": "2026-11-13T22:15+05:30",
 "v": "INE790B01024"
+},
+"533200": {
+"t": "2026-12-02T13:13+05:30",
+"v": "INE502K01016"
 },
 "533204": {
 "t": "2026-11-14T11:40+05:30",
@@ -17810,6 +17790,10 @@
 "INE502D01011": {
 "t": "2026-11-21T21:18+05:30",
 "v": 71052000
+},
+"INE502K01016": {
+"t": "2026-12-02T13:13+05:30",
+"v": 31004900
 },
 "INE503D01027": {
 "t": "2026-11-13T21:49+05:30",
