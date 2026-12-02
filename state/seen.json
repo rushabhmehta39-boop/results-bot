@@ -300,10 +300,13 @@
 "s": "small",
 "t": "2026-12-02T13:13+05:30"
 },
+"NSE-equities-IF-217399": {
+"s": "superseded",
+"t": "2026-12-02T18:09+05:30"
+},
 "NSE-equities-IF-217400": {
-"n": 1,
-"s": "retry",
-"t": "2026-12-02T18:03+05:30"
+"s": "small",
+"t": "2026-12-02T18:09+05:30"
 },
 "NSE-sme-IF-216362": {
 "s": "old",
@@ -994,38 +997,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_540210_2122026174450_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_540210_2122026174450_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_540210_2122026174450_IFIndAs.xml"
-},
-"NSE-equities-IF-217399": {
-"company": "Heads UP Ventures Limited",
-"consolidated": false,
-"filed_at": "2026-12-02T17:47:53+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "HEADSUP",
-"t": "2026-12-02T18:03+05:30",
-"uid": "NSE-equities-IF-217399",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217399_02122026174752_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762944_02122026054752_WEB.xml"
-},
-"NSE-equities-IF-217400": {
-"company": "Heads UP Ventures Limited",
-"consolidated": true,
-"filed_at": "2026-12-02T17:48:00+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "HEADSUP",
-"t": "2026-12-02T18:03+05:30",
-"uid": "NSE-equities-IF-217400",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217400_02122026174759_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762945_02122026054759_WEB.xml"
 }
 },
 "posted": {
@@ -9971,6 +9942,10 @@
 "540198": {
 "t": "2026-11-14T20:17+05:30",
 "v": "INE186R01013"
+},
+"540210": {
+"t": "2026-12-02T18:09+05:30",
+"v": "INE759V01019"
 },
 "540243": {
 "t": "2026-11-14T19:21+05:30",
@@ -19541,6 +19516,10 @@
 "INE759C01027": {
 "t": "2026-11-13T22:12+05:30",
 "v": 61162000
+},
+"INE759V01019": {
+"t": "2026-12-02T18:09+05:30",
+"v": 22082600
 },
 "INE760D01015": {
 "t": "2026-11-14T16:33+05:30",
