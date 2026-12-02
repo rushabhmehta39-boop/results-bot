@@ -181,6 +181,10 @@
 "s": "small",
 "t": "2026-12-02T17:51+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-02T17:57+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_538351_28112026214319_IFIndAs.xml": {
 "s": "small",
 "t": "2026-11-28T22:05+05:30"
@@ -945,24 +949,7 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.xml": {
-"company": "A.F. Enterprises Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "538351",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-02T17:23+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -9308,7 +9295,7 @@
 "v": "INE401B01010"
 },
 "538351": {
-"t": "2026-12-02T17:51+05:30",
+"t": "2026-12-02T17:57+05:30",
 "v": "INE663P01015"
 },
 "538365": {
@@ -18894,8 +18881,8 @@
 "v": 29410000
 },
 "INE663P01015": {
-"t": "2026-12-02T17:51+05:30",
-"v": 33893000
+"t": "2026-12-02T17:57+05:30",
+"v": 33899300
 },
 "INE665D01016": {
 "t": "2026-11-12T22:04+05:30",
