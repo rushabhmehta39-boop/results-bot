@@ -373,6 +373,9 @@
 "BSE|538351|2026-06-30": {
 "t": "2026-12-02T17:18+05:30"
 },
+"BSE|538351|2026-09-30": {
+"t": "2026-12-02T17:23+05:30"
+},
 "NSE SME|ANYA|2026-09-30": {
 "t": "2026-11-30T22:10+05:30"
 },
@@ -954,6 +957,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_538351_2122026171625_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_2122026171625_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_2122026171625_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.xml": {
+"company": "A.F. Enterprises Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "538351",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-02T17:23+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538351_2122026171915_IFIndAs.xml"
 }
 },
 "posted": {
