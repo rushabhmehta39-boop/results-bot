@@ -117,6 +117,10 @@
 "s": "small",
 "t": "2026-11-26T19:56+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-02T13:53+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_505075_30112026124035_IFIndAs.xml": {
 "s": "small",
 "t": "2026-11-30T14:47+05:30"
@@ -884,22 +888,6 @@
 "pdfper": {},
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.xml": {
-"company": "Futura Polyesters Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-03-31",
-"revised": false,
-"scrip": "500720",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-02T11:53+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_533200_02122026125501_IFIndAs.xml": {
 "company": "Talwalkars Better Value Fitness Ltd",
 "consolidated": false,
@@ -4792,6 +4780,10 @@
 "500645": {
 "t": "2026-11-14T08:02+05:30",
 "v": "INE501A01019"
+},
+"500720": {
+"t": "2026-12-02T13:53+05:30",
+"v": "INE564A01017"
 },
 "500770": {
 "t": "2026-11-07T22:08+05:30",
@@ -18162,6 +18154,10 @@
 "INE563D01013": {
 "t": "2026-11-13T22:11+05:30",
 "v": 10000000
+},
+"INE564A01017": {
+"t": "2026-12-02T13:53+05:30",
+"v": 54871700
 },
 "INE564B01015": {
 "t": "2026-11-18T17:01+05:30",
