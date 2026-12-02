@@ -7,6 +7,13 @@
 "n": "GUJARATMINERALDEVELOPMENTCORPORATION",
 "t": "2026-12-01T19:03+05:30"
 },
+"INE0GMR01016": {
+"d": "2026-12-02",
+"mcap": 1155.3,
+"mid": 962,
+"n": "SWARAJSUITING",
+"t": "2026-12-02T12:39+05:30"
+},
 "INE131A01031": {
 "d": "2026-12-01",
 "mcap": 14591.4,
@@ -20,6 +27,13 @@
 "mid": 959,
 "n": "TRANSFORMERSANDRECTIFIERSINDIA",
 "t": "2026-12-01T19:09+05:30"
+},
+"SWARAJ": {
+"d": "2026-12-02",
+"mcap": 1155.3,
+"mid": 962,
+"n": "SWARAJSUITING",
+"t": "2026-12-02T12:39+05:30"
 },
 "TARIL": {
 "d": "2026-12-01",
@@ -42,6 +56,12 @@
 "ANN-equities-106875915-TARIL": {
 "t": "2026-12-01T19:09+05:30"
 },
+"ANN-equities-106876553-SWARAJ": {
+"t": "2026-12-02T12:39+05:30"
+},
+"ANN-equities-106876554-GICL": {
+"t": "2026-12-02T12:39+05:30"
+},
 "ANN-sme-106874351-VPFL": {
 "t": "2026-11-30T17:15+05:30"
 },
@@ -56,6 +76,9 @@
 },
 "ANN-sme-106874919-KDL": {
 "t": "2026-12-01T08:01+05:30"
+},
+"ANN-sme-106876552-FWSTC": {
+"t": "2026-12-02T12:39+05:30"
 },
 "BANN-442d67e7-e159-4324-bd0a-f42dc0c8e30f": {
 "t": "2026-12-01T17:05+05:30"
@@ -455,6 +478,12 @@
 "c": 1,
 "t": "2026-11-27T13:13+05:30"
 },
+"FWSTC": {
+"t": "2026-12-02T12:34+05:30"
+},
+"GICL": {
+"t": "2026-12-02T12:35+05:30"
+},
 "GMDCLTD": {
 "t": "2026-12-01T19:00+05:30"
 },
@@ -472,6 +501,9 @@
 "INE075K01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72754dc0-19ad-4353-af2f-09c366cb2f87.pdf",
 "t": "2026-11-26T18:32+05:30"
+},
+"INE0GMR01016": {
+"t": "2026-12-02T12:35+05:30"
 },
 "INE0LZF01013": {
 "t": "2026-11-27T13:19+05:30"
@@ -564,6 +596,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SETCO_27112026160110_FINAL_SIGNED_OUTCOME_27112026.pdf",
 "t": "2026-11-27T16:02+05:30"
 },
+"INE947T01014": {
+"t": "2026-12-02T12:35+05:30"
+},
 "KDL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KOREDIGITAL_01122026004143_Kore_Digital_Outcomeofboardmeeting_30112026.pdf",
 "t": "2026-11-30T22:09+05:30"
@@ -617,6 +652,9 @@
 "c": 1,
 "t": "2026-11-27T13:13+05:30"
 },
+"N:FLYWINGSSIMULATORTRAININGCENTRE": {
+"t": "2026-12-02T12:34+05:30"
+},
 "N:FUTURAPOLYESTERS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf267fe4-2ec3-49ca-bd9b-a5586e656edf.pdf",
 "t": "2026-12-01T16:45+05:30"
@@ -624,6 +662,9 @@
 "N:GAYATRISUGARS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cc4280a-2075-4b07-8817-f034628afc60.pdf",
 "t": "2026-11-27T17:45+05:30"
+},
+"N:GLOBEINTERNATIONALCARRIERS": {
+"t": "2026-12-02T12:35+05:30"
 },
 "N:GSMFOILS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GSMFOILS_30112026185628_Q2.pdf",
@@ -704,6 +745,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a68bd8a4-0a49-418d-97a3-7c57af9fdfd7.pdf",
 "t": "2026-12-01T13:22+05:30"
 },
+"N:SWARAJSUITING": {
+"t": "2026-12-02T12:35+05:30"
+},
 "N:TALWALKARSBETTERVALUEFITNESS": {
 "t": "2026-12-01T10:57+05:30"
 },
@@ -749,6 +793,9 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/SIMBHALS_25112026183853_Finaloutcome25Nov2026forupload.pdf",
 "t": "2026-11-25T18:44+05:30"
+},
+"SWARAJ": {
+"t": "2026-12-02T12:35+05:30"
 },
 "TALWALKARS": {
 "t": "2026-12-01T10:57+05:30"
@@ -801,6 +848,10 @@
 "NAGAFERT": {
 "t": "2026-11-30T19:31+05:30",
 "v": 86.7
+},
+"SWARAJ": {
+"t": "2026-12-02T12:39+05:30",
+"v": 1155.3
 },
 "TARIL": {
 "t": "2026-12-01T19:09+05:30",
