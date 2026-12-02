@@ -335,6 +335,9 @@
 "BSE|513566|2026-09-30": {
 "t": "2026-11-30T18:00+05:30"
 },
+"BSE|533200|2026-09-30": {
+"t": "2026-12-02T12:56+05:30"
+},
 "NSE SME|ANYA|2026-09-30": {
 "t": "2026-11-30T22:10+05:30"
 },
@@ -349,6 +352,9 @@
 },
 "NSE|SETCO|2026-09-30": {
 "t": "2026-11-30T12:42+05:30"
+},
+"NSE|TALWALKARS|2026-09-30": {
+"t": "2026-12-02T12:56+05:30"
 }
 },
 "fresh": {
@@ -885,6 +891,54 @@
 "uid": "BSE-Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_533200_02122026125501_IFIndAs.xml": {
+"company": "Talwalkars Better Value Fitness Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "533200",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-02T12:56+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_533200_02122026125501_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_533200_02122026125501_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_533200_02122026125501_IFIndAs.xml"
+},
+"NSE-equities-IF-217330": {
+"company": "Talwalkars Better Value Fitness Limited",
+"consolidated": false,
+"filed_at": "2026-12-02T12:54:50+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "TALWALKARS",
+"t": "2026-12-02T12:56+05:30",
+"uid": "NSE-equities-IF-217330",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217330_02122026125448_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762824_02122026125448_WEB.xml"
+},
+"NSE-equities-IF-217331": {
+"company": "Talwalkars Better Value Fitness Limited",
+"consolidated": false,
+"filed_at": "2026-12-02T12:55:56+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "TALWALKARS",
+"t": "2026-12-02T12:56+05:30",
+"uid": "NSE-equities-IF-217331",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217331_02122026125555_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762825_02122026125555_WEB.xml"
 }
 },
 "posted": {
