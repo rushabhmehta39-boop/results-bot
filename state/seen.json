@@ -154,6 +154,9 @@
 "BANN-508bd797-83a6-474b-9a2b-d4253bd75ec2": {
 "t": "2026-12-01T13:25+05:30"
 },
+"BANN-5929b684-6823-43e1-b7d8-c499b83db961": {
+"t": "2026-12-03T19:47+05:30"
+},
 "BANN-7885352a-554a-41af-97b4-ecd696ad55c2": {
 "t": "2026-12-02T16:38+05:30"
 },
@@ -439,6 +442,9 @@
 "BSE|500720|2026-03-31": {
 "t": "2026-12-02T11:53+05:30"
 },
+"BSE|511463|2026-09-30": {
+"t": "2026-12-03T19:46+05:30"
+},
 "BSE|532694|2026-09-30": {
 "t": "2026-12-03T17:19+05:30"
 },
@@ -513,6 +519,10 @@
 "BSE:507938": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d078170-cfec-4c32-9c33-ddea93cfccad.pdf",
 "t": "2026-12-02T16:42+05:30"
+},
+"BSE:511463": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0985ce1f-53d6-40ea-8cf6-5c8230017cba.pdf",
+"t": "2026-12-03T19:46+05:30"
 },
 "BSE:511642": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4331a689-6bcc-4ccc-91b9-26e9a7fa15df.pdf",
@@ -589,10 +599,6 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f2148f4-958f-457b-9b97-62ebbf776ebb.pdf",
 "t": "2026-11-28T19:18+05:30"
-},
-"BSE:544751": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b42d6f2-765b-47f2-812f-4548754cee86.pdf",
-"t": "2026-11-26T19:46+05:30"
 },
 "BSE:544956": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf",
@@ -795,6 +801,10 @@
 "N:AGRITECHINDIA": {
 "t": "2026-12-03T10:59+05:30"
 },
+"N:ALEXANDERSTAMPSANDCOIN": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0985ce1f-53d6-40ea-8cf6-5c8230017cba.pdf",
+"t": "2026-12-03T19:46+05:30"
+},
 "N:ALKALIMETALS": {
 "t": "2026-12-03T11:03+05:30"
 },
@@ -898,10 +908,6 @@
 "N:MANIPALFINANCECORPORATION": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d078170-cfec-4c32-9c33-ddea93cfccad.pdf",
 "t": "2026-12-02T16:42+05:30"
-},
-"N:MEHULTELECOM": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b42d6f2-765b-47f2-812f-4548754cee86.pdf",
-"t": "2026-11-26T19:46+05:30"
 },
 "N:MELSTARINFORMATIONTECHNOLOGIES": {
 "t": "2026-12-03T11:00+05:30"
@@ -1013,6 +1019,10 @@
 "t": "2026-12-02T16:44+05:30",
 "v": 11.9
 },
+"BSE:511463": {
+"t": "2026-12-03T19:47+05:30",
+"v": 7.4
+},
 "BSE:512064": {
 "t": "2026-12-03T11:49+05:30",
 "v": 10.4
@@ -1069,6 +1079,22 @@
 "pdfper": {},
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml": {
+"company": "Alexander Stamps And Coin Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "511463",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-03T19:46+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.xml": {
 "company": "J.K. Shah Commerce Education Ltd",
 "consolidated": false,
