@@ -425,6 +425,9 @@
 "NSE SME|ANYA|2026-09-30": {
 "t": "2026-11-30T22:10+05:30"
 },
+"NSE SME|GICL|2026-09-30": {
+"t": "2026-12-03T16:56+05:30"
+},
 "NSE SME|GSMFOILS|2026-09-30": {
 "t": "2026-12-01T15:51+05:30"
 },
@@ -433,6 +436,9 @@
 },
 "NSE SME|VPFL|2026-09-30": {
 "t": "2026-12-01T12:23+05:30"
+},
+"NSE|GICL|2026-09-30": {
+"t": "2026-12-03T16:56+05:30"
 },
 "NSE|HEADSUP|2026-09-30": {
 "t": "2026-12-02T18:03+05:30"
@@ -1073,6 +1079,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml"
+},
+"NSE-equities-IF-217520": {
+"company": "Globe International Carriers Limited",
+"consolidated": false,
+"filed_at": "2026-12-03T16:55:31+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "GICL",
+"t": "2026-12-03T16:56+05:30",
+"uid": "NSE-equities-IF-217520",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217520_03122026165530_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763130_03122026045529_WEB.xml"
+},
+"NSE-sme-IF-217520": {
+"company": "Globe International Carriers Limited",
+"consolidated": false,
+"filed_at": "2026-12-03T16:55:31+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "GICL",
+"t": "2026-12-03T16:56+05:30",
+"uid": "NSE-sme-IF-217520",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217520_03122026165530_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763130_03122026045529_WEB.xml"
 }
 },
 "posted": {
