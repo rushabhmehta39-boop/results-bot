@@ -332,6 +332,11 @@
 "s": "small",
 "t": "2026-12-02T18:09+05:30"
 },
+"NSE-equities-IF-217522": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-03T17:02+05:30"
+},
 "NSE-sme-IF-216631": {
 "s": "small",
 "t": "2026-11-26T18:36+05:30"
@@ -398,6 +403,11 @@
 "NSE-sme-IF-217322": {
 "s": "old",
 "t": "2026-12-03T05:38+05:30"
+},
+"NSE-sme-IF-217522": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-03T17:02+05:30"
 }
 },
 "first_seen": {
@@ -1096,6 +1106,22 @@
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217520_03122026165530_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763130_03122026045529_WEB.xml"
 },
+"NSE-equities-IF-217522": {
+"company": "Globe International Carriers Limited",
+"consolidated": true,
+"filed_at": "2026-12-03T16:57:43+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "GICL",
+"t": "2026-12-03T17:02+05:30",
+"uid": "NSE-equities-IF-217522",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217522_03122026165742_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763132_03122026045742_WEB.xml"
+},
 "NSE-sme-IF-217520": {
 "company": "Globe International Carriers Limited",
 "consolidated": false,
@@ -1111,6 +1137,22 @@
 "uid": "NSE-sme-IF-217520",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217520_03122026165530_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763130_03122026045529_WEB.xml"
+},
+"NSE-sme-IF-217522": {
+"company": "Globe International Carriers Limited",
+"consolidated": true,
+"filed_at": "2026-12-03T16:57:43+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "GICL",
+"t": "2026-12-03T17:02+05:30",
+"uid": "NSE-sme-IF-217522",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217522_03122026165742_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763132_03122026045742_WEB.xml"
 }
 },
 "posted": {
