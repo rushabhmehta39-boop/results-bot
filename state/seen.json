@@ -225,6 +225,10 @@
 "s": "small",
 "t": "2026-11-27T15:19+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-03T19:24+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_533200_02122026125501_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-02T15:01+05:30"
@@ -268,6 +272,10 @@
 "BSE-Integrated_Finance_Ind_As_540210_2122026174450_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-03T18:05+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-03T19:24+05:30"
 },
 "NSE-equities-IF-216658": {
 "s": "old",
@@ -1074,38 +1082,6 @@
 "pdfper": {},
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml": {
-"company": "Avio Smart Market Stack Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "532694",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-03T17:19+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml": {
-"company": "Janus Corporation Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2025-09-30",
-"revised": false,
-"scrip": "542924",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-02T19:22+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.xml": {
 "company": "J.K. Shah Commerce Education Ltd",
 "consolidated": false,
@@ -8792,7 +8768,7 @@
 "v": "INE202H01019"
 },
 "532694": {
-"t": "2026-12-03T17:19+05:30",
+"t": "2026-12-03T19:24+05:30",
 "v": "INE855F01042"
 },
 "532695": {
@@ -10466,6 +10442,10 @@
 "542923": {
 "t": "2026-11-16T08:07+05:30",
 "v": "INE0BIW01023"
+},
+"542924": {
+"t": "2026-12-03T19:24+05:30",
+"v": "INE04OV01018"
 },
 "542933": {
 "t": "2026-11-13T22:11+05:30",
@@ -12528,6 +12508,10 @@
 "INE049A01027": {
 "t": "2026-11-14T19:20+05:30",
 "v": 125742200
+},
+"INE04OV01018": {
+"t": "2026-12-03T19:24+05:30",
+"v": 24911000
 },
 "INE04Q901010": {
 "t": "2026-11-11T08:49+05:30",
@@ -20194,7 +20178,7 @@
 "v": 56986200
 },
 "INE855F01042": {
-"t": "2026-12-03T17:19+05:30",
+"t": "2026-12-03T19:24+05:30",
 "v": 304577000
 },
 "INE855R01021": {
