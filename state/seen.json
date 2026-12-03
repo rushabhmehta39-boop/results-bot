@@ -462,6 +462,9 @@
 "BSE|542924|2025-09-30": {
 "t": "2026-12-02T19:22+05:30"
 },
+"BSE|544956|2026-09-30": {
+"t": "2026-12-03T18:44+05:30"
+},
 "NSE SME|ANYA|2026-09-30": {
 "t": "2026-11-30T22:10+05:30"
 },
@@ -1117,6 +1120,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.xml": {
+"company": "J.K. Shah Commerce Education Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "544956",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-03T18:44+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.xml"
 }
 },
 "posted": {
