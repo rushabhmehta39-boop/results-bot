@@ -29,6 +29,14 @@
 "n": "GUJARATMINERALDEVELOPMENTCORPORATION",
 "t": "2026-12-01T19:03+05:30"
 },
+"INE2OD001016": {
+"d": "2026-12-03",
+"mcap": 1874.6,
+"mid": 964,
+"n": "JKSHAHCOMMERCEEDUCATION",
+"pdf": 6,
+"t": "2026-12-03T17:58+05:30"
+},
 "INE548A01028": {
 "d": "2026-12-03",
 "mcap": 27550.8,
@@ -43,6 +51,14 @@
 "mid": 959,
 "n": "TRANSFORMERSANDRECTIFIERSINDIA",
 "t": "2026-12-01T19:09+05:30"
+},
+"JKSHAH": {
+"d": "2026-12-03",
+"mcap": 1874.6,
+"mid": 964,
+"n": "JKSHAHCOMMERCEEDUCATION",
+"pdf": 6,
+"t": "2026-12-03T17:58+05:30"
 },
 "SWARAJ": {
 "d": "2026-12-02",
@@ -98,6 +114,9 @@
 },
 "ANN-equities-106877732-NITYAS": {
 "t": "2026-12-03T15:48+05:30"
+},
+"ANN-equities-106877929-JKSHAH": {
+"t": "2026-12-03T17:58+05:30"
 },
 "ANN-sme-03-Dec-2026 11:04:33-BDR": {
 "t": "2026-12-03T11:10+05:30"
@@ -668,6 +687,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fac4ea83-9879-4ac6-924e-f6a0056d33f7.pdf",
 "t": "2026-12-03T15:28+05:30"
 },
+"INE2OD001016": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/JKSHAH_03122026175314_JKSCELFinancialResultsSep2026.pdf",
+"t": "2026-12-03T17:54+05:30"
+},
 "INE427T01025": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7102ca9a-29f9-4650-a869-33463b591bc7.pdf",
 "t": "2026-12-01T17:04+05:30"
@@ -758,6 +782,11 @@
 },
 "INE947T01014": {
 "t": "2026-12-02T12:35+05:30"
+},
+"JKSHAH": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/JKSHAH_03122026175314_JKSCELFinancialResultsSep2026.pdf",
+"t": "2026-12-03T17:54+05:30"
 },
 "KDL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KOREDIGITAL_01122026004143_Kore_Digital_Outcomeofboardmeeting_30112026.pdf",
@@ -868,6 +897,11 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f2148f4-958f-457b-9b97-62ebbf776ebb.pdf",
 "t": "2026-11-28T19:18+05:30"
+},
+"N:JKSHAHCOMMERCEEDUCATION": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/JKSHAH_03122026175314_JKSCELFinancialResultsSep2026.pdf",
+"t": "2026-12-03T17:54+05:30"
 },
 "N:KHFMHOSPITALITYANDFACILITYMANAGEMENTSERVICES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KHFM_28112026153415_NSE_OUTCOME_OF_BM_sd.pdf",
@@ -1038,6 +1072,10 @@
 "HFCL": {
 "t": "2026-12-03T10:28+05:30",
 "v": 27550.8
+},
+"JKSHAH": {
+"t": "2026-12-03T17:58+05:30",
+"v": 1874.6
 },
 "NITYAS": {
 "t": "2026-12-03T15:48+05:30",
