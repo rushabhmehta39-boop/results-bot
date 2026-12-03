@@ -87,6 +87,15 @@
 "ANN-equities-106877443-HFCL": {
 "t": "2026-12-03T10:28+05:30"
 },
+"ANN-equities-106877473-AGRITECH": {
+"t": "2026-12-03T11:04+05:30"
+},
+"ANN-equities-106877474-MELSTAR": {
+"t": "2026-12-03T11:04+05:30"
+},
+"ANN-equities-106877475-ALKALI": {
+"t": "2026-12-03T11:04+05:30"
+},
 "ANN-sme-106874351-VPFL": {
 "t": "2026-11-30T17:15+05:30"
 },
@@ -428,6 +437,12 @@
 }
 },
 "fresh": {
+"AGRITECH": {
+"t": "2026-12-03T10:59+05:30"
+},
+"ALKALI": {
+"t": "2026-12-03T11:03+05:30"
+},
 "ANYA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ANYAPOLY_30112026215457_ANYA_SE_Outcome_of_Board_Meeting_30112026_.pdf",
 "t": "2026-11-30T21:57+05:30"
@@ -618,6 +633,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/11e0f883-dde6-4d6f-a22e-e37bd85168d3.pdf",
 "t": "2026-11-28T16:47+05:30"
 },
+"INE449G01018": {
+"t": "2026-12-03T10:59+05:30"
+},
 "INE454M01024": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_30112026192523_Disclosure.pdf",
 "t": "2026-11-30T19:26+05:30"
@@ -667,9 +685,15 @@
 "INE763I01026": {
 "t": "2026-12-01T19:05+05:30"
 },
+"INE773I01017": {
+"t": "2026-12-03T11:03+05:30"
+},
 "INE798E01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d078170-cfec-4c32-9c33-ddea93cfccad.pdf",
 "t": "2026-12-02T16:42+05:30"
+},
+"INE817A01019": {
+"t": "2026-12-03T11:00+05:30"
 },
 "INE827D01020": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a68bd8a4-0a49-418d-97a3-7c57af9fdfd7.pdf",
@@ -694,10 +718,19 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MAXWELL2022_26112026125324_Outcome_of_Board_Meeting_s.pdf",
 "t": "2026-11-26T12:54+05:30"
 },
+"MELSTAR": {
+"t": "2026-12-03T11:00+05:30"
+},
 "N:AFENTERPRISES": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/eb9e7f71-be08-4235-adba-ddb063a3c4aa.pdf",
 "t": "2026-11-28T19:16+05:30"
+},
+"N:AGRITECHINDIA": {
+"t": "2026-12-03T10:59+05:30"
+},
+"N:ALKALIMETALS": {
+"t": "2026-12-03T11:03+05:30"
 },
 "N:ANNVRRIDHHIVENTURES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72754dc0-19ad-4353-af2f-09c366cb2f87.pdf",
@@ -804,6 +837,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b42d6f2-765b-47f2-812f-4548754cee86.pdf",
 "t": "2026-11-26T19:46+05:30"
 },
+"N:MELSTARINFORMATIONTECHNOLOGIES": {
+"t": "2026-12-03T11:00+05:30"
+},
 "N:MILESTONEFURNITURE": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78d944ad-59d1-45d2-84ef-3269fe604abc.pdf",
 "t": "2026-11-30T20:16+05:30"
@@ -893,6 +929,10 @@
 }
 },
 "mcap": {
+"ALKALI": {
+"t": "2026-12-03T11:04+05:30",
+"v": 78.2
+},
 "BSE:500720": {
 "t": "2026-12-01T16:48+05:30",
 "v": 21.1
