@@ -191,6 +191,10 @@
 "s": "small",
 "t": "2026-11-30T14:47+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-03T21:47+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_513566_30112026175930_IFIndAs.xml": {
 "s": "small",
 "t": "2026-11-30T20:05+05:30"
@@ -250,10 +254,6 @@
 "BSE-Integrated_Finance_Ind_As_538351_28112026215039_IFIndAs.xml": {
 "s": "small",
 "t": "2026-11-28T22:11+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_539008_26112026193425_IFIndAs.xml": {
-"s": "small",
-"t": "2026-11-26T21:44+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_540210_2122026174450_IFIndAs.xml": {
 "s": "small",
@@ -1083,22 +1083,6 @@
 "pdfper": {},
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml": {
-"company": "Alexander Stamps And Coin Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "511463",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-03T19:46+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.xml": {
 "company": "J.K. Shah Commerce Education Ltd",
 "consolidated": false,
@@ -5698,6 +5682,10 @@
 "511451": {
 "t": "2026-11-13T15:28+05:30",
 "v": "INE899D01011"
+},
+"511463": {
+"t": "2026-12-03T21:47+05:30",
+"v": "INE191N01012"
 },
 "511493": {
 "t": "2026-11-13T20:31+05:30",
@@ -15604,6 +15592,10 @@
 "INE191C01023": {
 "t": "2026-11-14T19:22+05:30",
 "v": 14774200
+},
+"INE191N01012": {
+"t": "2026-12-03T21:47+05:30",
+"v": 9312000
 },
 "INE191V01015": {
 "t": "2026-11-14T23:02+05:30",
