@@ -453,6 +453,9 @@
 "NSE SME|VPFL|2026-09-30": {
 "t": "2026-12-01T12:23+05:30"
 },
+"NSE|ASMS|2026-09-30": {
+"t": "2026-12-03T17:13+05:30"
+},
 "NSE|GICL|2026-09-30": {
 "t": "2026-12-03T16:56+05:30"
 },
@@ -1091,6 +1094,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml"
+},
+"NSE-equities-IF-217524": {
+"company": "Avio Smart Market Stack Limited",
+"consolidated": false,
+"filed_at": "2026-12-03T17:13:19+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "ASMS",
+"t": "2026-12-03T17:13+05:30",
+"uid": "NSE-equities-IF-217524",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217524_03122026171318_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763140_03122026051317_WEB.xml"
 }
 },
 "posted": {
