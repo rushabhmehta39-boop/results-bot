@@ -367,6 +367,14 @@
 "s": "superseded",
 "t": "2026-12-03T17:19+05:30"
 },
+"NSE-equities-IF-217565": {
+"s": "posted",
+"t": "2026-12-03T20:33+05:30"
+},
+"NSE-equities-IF-217566": {
+"s": "superseded",
+"t": "2026-12-03T20:33+05:30"
+},
 "NSE-sme-IF-216887": {
 "s": "small",
 "t": "2026-11-27T21:26+05:30"
@@ -483,6 +491,9 @@
 "NSE|HEADSUP|2026-09-30": {
 "t": "2026-12-02T18:03+05:30"
 },
+"NSE|JKSHAH|2026-09-30": {
+"t": "2026-12-03T20:32+05:30"
+},
 "NSE|TALWALKARS|2026-09-30": {
 "t": "2026-12-02T12:56+05:30"
 }
@@ -595,6 +606,7 @@
 },
 "BSE:544956": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf",
+"pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T18:08+05:30"
 },
 "BSE:544983": {
@@ -681,6 +693,7 @@
 "INE2OD001016": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/JKSHAH_03122026175314_JKSCELFinancialResultsSep2026.pdf",
+"pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T17:54+05:30"
 },
 "INE427T01025": {
@@ -773,6 +786,7 @@
 "JKSHAH": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/JKSHAH_03122026175314_JKSCELFinancialResultsSep2026.pdf",
+"pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T17:54+05:30"
 },
 "KDL": {
@@ -888,6 +902,7 @@
 "N:JKSHAHCOMMERCEEDUCATION": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf",
+"pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T17:54+05:30"
 },
 "N:KHFMHOSPITALITYANDFACILITYMANAGEMENTSERVICES": {
@@ -3056,6 +3071,13 @@
 "n": "PREV",
 "pe": "2026-09-30",
 "t": "2026-11-25T08:01+05:30"
+},
+"INE2OD001016|2026-09-30|C": {
+"b": "C",
+"mid": 965,
+"n": "PREV",
+"pe": "2026-09-30",
+"t": "2026-12-03T20:33+05:30"
 },
 "INE2W6901017|2026-09-30|S": {
 "b": "S",
@@ -11937,6 +11959,10 @@
 "t": "2026-11-14T08:04+05:30",
 "v": "INE0SR101016"
 },
+"544956": {
+"t": "2026-12-03T20:32+05:30",
+"v": "INE2OD001016"
+},
 "544958": {
 "t": "2026-11-14T22:13+05:30",
 "v": "INE1LLG01019"
@@ -16630,6 +16656,10 @@
 "INE2O2Y01016": {
 "t": "2026-11-10T23:49+05:30",
 "v": 11249600
+},
+"INE2OD001016": {
+"t": "2026-12-03T20:32+05:30",
+"v": 96506600
 },
 "INE2OKU01014": {
 "t": "2026-11-14T22:11+05:30",
