@@ -102,9 +102,6 @@
 "ANN-sme-03-Dec-2026 11:04:33-BDR": {
 "t": "2026-12-03T11:10+05:30"
 },
-"ANN-sme-106874351-VPFL": {
-"t": "2026-11-30T17:15+05:30"
-},
 "ANN-sme-106874570-GSMFOILS": {
 "t": "2026-11-30T19:02+05:30"
 },
@@ -340,6 +337,22 @@
 "s": "small",
 "t": "2026-12-03T17:08+05:30"
 },
+"NSE-equities-IF-217524": {
+"s": "superseded",
+"t": "2026-12-03T17:19+05:30"
+},
+"NSE-equities-IF-217525": {
+"s": "superseded",
+"t": "2026-12-03T17:19+05:30"
+},
+"NSE-equities-IF-217527": {
+"s": "small",
+"t": "2026-12-03T17:19+05:30"
+},
+"NSE-equities-IF-217528": {
+"s": "superseded",
+"t": "2026-12-03T17:19+05:30"
+},
 "NSE-sme-IF-216631": {
 "s": "small",
 "t": "2026-11-26T18:36+05:30"
@@ -422,6 +435,9 @@
 },
 "BSE|513566|2026-09-30": {
 "t": "2026-11-30T18:00+05:30"
+},
+"BSE|532694|2026-09-30": {
+"t": "2026-12-03T17:19+05:30"
 },
 "BSE|533200|2026-09-30": {
 "t": "2026-12-02T12:56+05:30"
@@ -1063,6 +1079,22 @@
 "pdfper": {},
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml": {
+"company": "Avio Smart Market Stack Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "532694",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-03T17:19+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_540210_2122026174450_IFIndAs.xml": {
 "company": "Heads UP Ventures Ltd",
 "consolidated": false,
@@ -1094,22 +1126,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml"
-},
-"NSE-equities-IF-217524": {
-"company": "Avio Smart Market Stack Limited",
-"consolidated": false,
-"filed_at": "2026-12-03T17:13:19+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "ASMS",
-"t": "2026-12-03T17:13+05:30",
-"uid": "NSE-equities-IF-217524",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217524_03122026171318_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763140_03122026051317_WEB.xml"
 }
 },
 "posted": {
@@ -8781,7 +8797,7 @@
 "v": "INE202H01019"
 },
 "532694": {
-"t": "2026-11-16T08:24+05:30",
+"t": "2026-12-03T17:19+05:30",
 "v": "INE855F01042"
 },
 "532695": {
@@ -20183,7 +20199,7 @@
 "v": 56986200
 },
 "INE855F01042": {
-"t": "2026-11-16T08:24+05:30",
+"t": "2026-12-03T17:19+05:30",
 "v": 304577000
 },
 "INE855R01021": {
