@@ -108,9 +108,6 @@
 }
 },
 "ann": {
-"ANN-equities-106875915-TARIL": {
-"t": "2026-12-01T19:09+05:30"
-},
 "ANN-equities-106876553-SWARAJ": {
 "t": "2026-12-02T12:39+05:30"
 },
@@ -162,6 +159,9 @@
 "ANN-sme-106878549-MONOLITH": {
 "t": "2026-12-04T11:35+05:30"
 },
+"ANN-sme-106879211-VICTORYEV": {
+"t": "2026-12-04T19:12+05:30"
+},
 "BANN-225a7855-286d-4914-99be-4ca670cd6123": {
 "t": "2026-12-02T18:20+05:30"
 },
@@ -191,6 +191,9 @@
 },
 "BANN-789f4557-96dc-4ca7-8174-16e573440d1a": {
 "t": "2026-12-04T08:03+05:30"
+},
+"BANN-8d62fd9e-a94b-4fea-83dc-f94f123cb60f": {
+"t": "2026-12-04T19:12+05:30"
 },
 "BANN-9ed5fcfd-89a9-4c4c-87b8-833768446d32": {
 "t": "2026-12-02T16:32+05:30"
@@ -529,13 +532,13 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d078170-cfec-4c32-9c33-ddea93cfccad.pdf",
 "t": "2026-12-02T16:42+05:30"
 },
+"BSE:511060": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccbfe0c1-070b-4010-8b0b-904bc898ee64.pdf",
+"t": "2026-12-04T19:10+05:30"
+},
 "BSE:511463": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0985ce1f-53d6-40ea-8cf6-5c8230017cba.pdf",
 "t": "2026-12-03T19:46+05:30"
-},
-"BSE:511642": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4331a689-6bcc-4ccc-91b9-26e9a7fa15df.pdf",
-"t": "2026-11-27T19:12+05:30"
 },
 "BSE:512064": {
 "c": 1,
@@ -673,6 +676,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ESSEN_06112026144050_Clarification.pdf",
 "t": "2026-12-04T11:23+05:30"
 },
+"INE122N01017": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccbfe0c1-070b-4010-8b0b-904bc898ee64.pdf",
+"t": "2026-12-04T19:10+05:30"
+},
 "INE131A01031": {
 "t": "2026-12-01T19:00+05:30"
 },
@@ -737,10 +744,6 @@
 "INE627F01011": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/836a2e10-6a2d-47a8-96bf-5a60532ab2ea.pdf",
 "t": "2026-12-01T14:15+05:30"
-},
-"INE638C01015": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4331a689-6bcc-4ccc-91b9-26e9a7fa15df.pdf",
-"t": "2026-11-27T19:12+05:30"
 },
 "INE663P01015": {
 "c": 1,
@@ -900,6 +903,10 @@
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T17:54+05:30"
 },
+"N:JUMBOFINANCE": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccbfe0c1-070b-4010-8b0b-904bc898ee64.pdf",
+"t": "2026-12-04T19:10+05:30"
+},
 "N:KHFMHOSPITALITYANDFACILITYMANAGEMENTSERVICES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KHFM_28112026153415_NSE_OUTCOME_OF_BM_sd.pdf",
 "t": "2026-11-28T15:36+05:30"
@@ -981,14 +988,14 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/VEDANTIPO_30112026170940_VPFL_Board_Meeting_Outcome_301126.pdf",
 "t": "2026-11-30T17:12+05:30"
 },
+"N:VICTORYELECTRICVEHICLESINTERNATIONAL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
+"t": "2026-12-04T19:08+05:30"
+},
 "N:VISHVPRABHAVENTURES": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f36fce94-4fa8-4e20-aeca-c82ad0443f0f.pdf",
 "t": "2026-12-03T11:48+05:30"
-},
-"N:WISECGLOBAL": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4331a689-6bcc-4ccc-91b9-26e9a7fa15df.pdf",
-"t": "2026-11-27T19:12+05:30"
 },
 "NAGAFERT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_30112026192523_Disclosure.pdf",
@@ -1018,6 +1025,10 @@
 },
 "TARIL": {
 "t": "2026-12-01T19:05+05:30"
+},
+"VICTORYEV": {
+"pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
+"t": "2026-12-04T19:08+05:30"
 },
 "VPFL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VEDANTIPO_30112026170940_VPFL_Board_Meeting_Outcome_301126.pdf",
