@@ -147,6 +147,9 @@
 "ANN-equities-106878551-PARACABLES": {
 "t": "2026-12-04T11:35+05:30"
 },
+"ANN-equities-106879251-BKMINDST": {
+"t": "2026-12-04T19:59+05:30"
+},
 "ANN-sme-03-Dec-2026 11:04:33-BDR": {
 "t": "2026-12-03T11:10+05:30"
 },
@@ -526,6 +529,10 @@
 "BDR": {
 "t": "2026-12-03T11:04+05:30"
 },
+"BKMINDST": {
+"c": 1,
+"t": "2026-12-04T19:54+05:30"
+},
 "BSE:500059": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf802d53-4321-450b-b5b8-d07edc2054c6.pdf",
 "t": "2026-12-03T13:26+05:30"
@@ -793,6 +800,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a68bd8a4-0a49-418d-97a3-7c57af9fdfd7.pdf",
 "t": "2026-12-01T13:22+05:30"
 },
+"INE831Q01016": {
+"c": 1,
+"t": "2026-12-04T19:54+05:30"
+},
 "INE855F01042": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
 "t": "2026-12-03T16:18+05:30"
@@ -855,6 +866,10 @@
 "N:BILVYAPAR": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf802d53-4321-450b-b5b8-d07edc2054c6.pdf",
 "t": "2026-12-03T13:26+05:30"
+},
+"N:BKMINDUSTRIES": {
+"c": 1,
+"t": "2026-12-04T19:54+05:30"
 },
 "N:C2CADVANCEDSYSTEMS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_27112026210738_C2C_BM_OUTCOME_27112026.pdf",
