@@ -301,6 +301,10 @@
 "s": "superseded",
 "t": "2026-12-04T18:50+05:30"
 },
+"BSE-Integrated_Finance_NBFC_542911_412202619274_IFNBFC.xml": {
+"s": "small",
+"t": "2026-12-04T20:05+05:30"
+},
 "NSE-equities-IF-216753": {
 "s": "old",
 "t": "2026-11-28T01:22+05:30"
@@ -1127,24 +1131,7 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_NBFC_542911_412202619274_IFNBFC.xml": {
-"company": "Assam Entrade Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "542911",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-04T19:30+05:30",
-"uid": "BSE-Integrated_Finance_NBFC_542911_412202619274_IFNBFC.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_542911_412202619274_IFNBFC.xml",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_542911_412202619274_IFNBFC.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -10493,7 +10480,7 @@
 "v": "INE05AN01011"
 },
 "542911": {
-"t": "2026-11-14T22:13+05:30",
+"t": "2026-12-04T20:05+05:30",
 "v": "INE165G01010"
 },
 "542923": {
@@ -15403,7 +15390,7 @@
 "v": 61372000
 },
 "INE165G01010": {
-"t": "2026-11-14T22:13+05:30",
+"t": "2026-12-04T20:05+05:30",
 "v": 1439800
 },
 "INE167B01025": {
