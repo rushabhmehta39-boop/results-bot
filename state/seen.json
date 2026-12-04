@@ -37,6 +37,14 @@
 "pdf": 6,
 "t": "2026-12-03T17:58+05:30"
 },
+"INE362A01016": {
+"d": "2026-12-04",
+"mcap": 1106.7,
+"mid": 966,
+"n": "PVPVENTURES",
+"pdf": 6,
+"t": "2026-12-04T11:12+05:30"
+},
 "INE548A01028": {
 "d": "2026-12-03",
 "mcap": 27550.8,
@@ -59,6 +67,14 @@
 "n": "JKSHAHCOMMERCEEDUCATION",
 "pdf": 6,
 "t": "2026-12-03T17:58+05:30"
+},
+"PVP": {
+"d": "2026-12-04",
+"mcap": 1106.7,
+"mid": 966,
+"n": "PVPVENTURES",
+"pdf": 6,
+"t": "2026-12-04T11:12+05:30"
 },
 "SWARAJ": {
 "d": "2026-12-02",
@@ -111,6 +127,9 @@
 },
 "ANN-equities-106877929-JKSHAH": {
 "t": "2026-12-03T17:58+05:30"
+},
+"ANN-equities-106878524-PVP": {
+"t": "2026-12-04T11:12+05:30"
 },
 "ANN-sme-03-Dec-2026 11:04:33-BDR": {
 "t": "2026-12-03T11:10+05:30"
@@ -694,6 +713,10 @@
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T17:54+05:30"
 },
+"INE362A01016": {
+"pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
+"t": "2026-12-04T11:10+05:30"
+},
 "INE427T01025": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7102ca9a-29f9-4650-a869-33463b591bc7.pdf",
 "t": "2026-12-01T17:04+05:30"
@@ -943,6 +966,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
 "t": "2026-12-04T02:02+05:30"
 },
+"N:PVPVENTURES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
+"t": "2026-12-04T11:10+05:30"
+},
 "N:SETCOAUTOMOTIVE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SETCO_27112026160110_FINAL_SIGNED_OUTCOME_27112026.pdf",
 "t": "2026-11-27T16:02+05:30"
@@ -994,6 +1021,10 @@
 "NITYAS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
 "t": "2026-12-03T15:46+05:30"
+},
+"PVP": {
+"pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
+"t": "2026-12-04T11:10+05:30"
 },
 "SETCO": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SETCO_27112026160110_FINAL_SIGNED_OUTCOME_27112026.pdf",
@@ -1080,6 +1111,10 @@
 "NITYAS": {
 "t": "2026-12-03T15:48+05:30",
 "v": 358.1
+},
+"PVP": {
+"t": "2026-12-04T11:12+05:30",
+"v": 1106.7
 },
 "SWARAJ": {
 "t": "2026-12-02T12:39+05:30",
