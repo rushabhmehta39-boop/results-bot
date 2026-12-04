@@ -15,6 +15,14 @@
 "pdf": 6,
 "t": "2026-12-03T10:28+05:30"
 },
+"INE074B01023": {
+"d": "2026-12-04",
+"mcap": 1978.5,
+"mid": 967,
+"n": "PARAMOUNTCOMMUNICATIONS",
+"pdf": 6,
+"t": "2026-12-04T11:35+05:30"
+},
 "INE0GMR01016": {
 "d": "2026-12-02",
 "mcap": 1155.3,
@@ -67,6 +75,14 @@
 "n": "JKSHAHCOMMERCEEDUCATION",
 "pdf": 6,
 "t": "2026-12-03T17:58+05:30"
+},
+"PARACABLES": {
+"d": "2026-12-04",
+"mcap": 1978.5,
+"mid": 967,
+"n": "PARAMOUNTCOMMUNICATIONS",
+"pdf": 6,
+"t": "2026-12-04T11:35+05:30"
 },
 "PVP": {
 "d": "2026-12-04",
@@ -134,6 +150,9 @@
 "ANN-equities-106878537-ESFL": {
 "t": "2026-12-04T11:29+05:30"
 },
+"ANN-equities-106878551-PARACABLES": {
+"t": "2026-12-04T11:35+05:30"
+},
 "ANN-sme-03-Dec-2026 11:04:33-BDR": {
 "t": "2026-12-03T11:10+05:30"
 },
@@ -142,6 +161,9 @@
 },
 "ANN-sme-106876568-IDENTICAL": {
 "t": "2026-12-02T12:51+05:30"
+},
+"ANN-sme-106878549-MONOLITH": {
+"t": "2026-12-04T11:35+05:30"
 },
 "BANN-225a7855-286d-4914-99be-4ca670cd6123": {
 "t": "2026-12-02T18:20+05:30"
@@ -685,6 +707,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf802d53-4321-450b-b5b8-d07edc2054c6.pdf",
 "t": "2026-12-03T13:26+05:30"
 },
+"INE074B01023": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PARACABLES_19112026132943_NSEREPLY.pdf",
+"t": "2026-12-04T11:33+05:30"
+},
 "INE0GMR01016": {
 "t": "2026-12-02T12:35+05:30"
 },
@@ -832,6 +859,10 @@
 "MELSTAR": {
 "t": "2026-12-03T11:00+05:30"
 },
+"MONOLITH": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MONOLITHISCH_17112026125656_Reply_to_clarification_sought_24102026.pdf",
+"t": "2026-12-04T11:30+05:30"
+},
 "N:AFENTERPRISES": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/eb9e7f71-be08-4235-adba-ddb063a3c4aa.pdf",
@@ -960,6 +991,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78d944ad-59d1-45d2-84ef-3269fe604abc.pdf",
 "t": "2026-11-30T20:16+05:30"
 },
+"N:MONOLITHISCHINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MONOLITHISCH_17112026125656_Reply_to_clarification_sought_24102026.pdf",
+"t": "2026-12-04T11:30+05:30"
+},
 "N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a167a55-d622-4c44-9ad1-c6a486571397.pdf",
 "t": "2026-11-30T19:24+05:30"
@@ -971,6 +1006,11 @@
 "N:NOVAIRONANDSTEEL": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f6d3cc8a-2266-493e-81ac-ea0d87b0abd3.pdf",
 "t": "2026-11-30T17:58+05:30"
+},
+"N:PARAMOUNTCOMMUNICATIONS": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PARACABLES_19112026132943_NSEREPLY.pdf",
+"t": "2026-12-04T11:33+05:30"
 },
 "N:PRABHATAMINFRAVENTURE": {
 "c": 1,
@@ -1036,6 +1076,11 @@
 "NITYAS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
 "t": "2026-12-03T15:46+05:30"
+},
+"PARACABLES": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PARACABLES_19112026132943_NSEREPLY.pdf",
+"t": "2026-12-04T11:33+05:30"
 },
 "PVP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
@@ -1126,6 +1171,10 @@
 "NITYAS": {
 "t": "2026-12-03T15:48+05:30",
 "v": 358.1
+},
+"PARACABLES": {
+"t": "2026-12-04T11:35+05:30",
+"v": 1978.5
 },
 "PVP": {
 "t": "2026-12-04T11:12+05:30",
