@@ -499,6 +499,9 @@
 "NSE SME|GICL|2026-09-30": {
 "t": "2026-12-03T16:56+05:30"
 },
+"NSE SME|VICTORYEV|2026-09-30": {
+"t": "2026-12-04T23:23+05:30"
+},
 "NSE|ASMS|2026-09-30": {
 "t": "2026-12-03T17:13+05:30"
 },
@@ -1109,7 +1112,40 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {},
+"pending": {
+"NSE-sme-IF-217766": {
+"company": "Victory Electric Vehicles International Limited",
+"consolidated": false,
+"filed_at": "2026-12-04T23:21:11+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "VICTORYEV",
+"t": "2026-12-04T23:23+05:30",
+"uid": "NSE-sme-IF-217766",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217766_04122026232110_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763519_04122026112110_WEB.xml"
+},
+"NSE-sme-IF-217767": {
+"company": "Victory Electric Vehicles International Limited",
+"consolidated": false,
+"filed_at": "2026-12-04T23:21:28+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "VICTORYEV",
+"t": "2026-12-04T23:23+05:30",
+"uid": "NSE-sme-IF-217767",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217767_04122026232128_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763520_04122026112127_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
