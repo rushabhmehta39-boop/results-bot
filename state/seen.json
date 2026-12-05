@@ -186,6 +186,9 @@
 "BANN-8d62fd9e-a94b-4fea-83dc-f94f123cb60f": {
 "t": "2026-12-04T19:12+05:30"
 },
+"BANN-a3d35f62-49e9-4abd-bb1b-b938b1c83feb": {
+"t": "2026-12-05T17:18+05:30"
+},
 "BANN-d755fdd7-3c4e-4c51-9617-b06f8b9c5755": {
 "t": "2026-12-04T19:31+05:30"
 },
@@ -450,11 +453,11 @@
 "BSE|511463|2026-09-30": {
 "t": "2026-12-03T19:46+05:30"
 },
+"BSE|523782|2026-09-30": {
+"t": "2026-12-05T17:18+05:30"
+},
 "BSE|532694|2026-09-30": {
 "t": "2026-12-03T17:19+05:30"
-},
-"BSE|538351|2026-06-30": {
-"t": "2026-12-02T17:18+05:30"
 },
 "BSE|538351|2026-09-30": {
 "t": "2026-12-02T17:23+05:30"
@@ -548,6 +551,10 @@
 "BSE:522251": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/836a2e10-6a2d-47a8-96bf-5a60532ab2ea.pdf",
 "t": "2026-12-01T14:15+05:30"
+},
+"BSE:523782": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
+"t": "2026-12-05T17:14+05:30"
 },
 "BSE:530095": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
@@ -902,6 +909,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78d944ad-59d1-45d2-84ef-3269fe604abc.pdf",
 "t": "2026-11-30T20:16+05:30"
 },
+"N:MITSHIINDIA": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
+"t": "2026-12-05T17:14+05:30"
+},
 "N:MONOLITHISCHINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOLITHISCH_17112026125656_Reply_to_clarification_sought_24102026.pdf",
 "t": "2026-12-04T11:30+05:30"
@@ -1024,6 +1035,10 @@
 "t": "2026-12-05T13:47+05:30",
 "v": 141.8
 },
+"BSE:523782": {
+"t": "2026-12-05T17:18+05:30",
+"v": 9.9
+},
 "BSE:530095": {
 "t": "2026-12-04T08:03+05:30",
 "v": 20.3
@@ -1051,7 +1066,24 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.xml": {
+"company": "Mitshi India Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "523782",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-05T17:18+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
