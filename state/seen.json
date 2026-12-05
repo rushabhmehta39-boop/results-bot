@@ -182,6 +182,10 @@
 "s": "small",
 "t": "2026-11-30T20:05+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-05T19:21+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_526407_2811202602517_IFIndAs.xml": {
 "s": "small",
 "t": "2026-11-30T08:03+05:30"
@@ -542,11 +546,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9251307e-d0df-4c52-b598-c26e39d73f9b.pdf",
 "t": "2026-12-04T19:26+05:30"
 },
-"BSE:542924": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f2148f4-958f-457b-9b97-62ebbf776ebb.pdf",
-"t": "2026-11-28T19:18+05:30"
-},
 "BSE:543065": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7ed726b-599a-4fbc-b580-c5574e0c44d6.pdf",
 "t": "2026-12-05T13:33+05:30"
@@ -815,11 +814,6 @@
 "N:IDENTICALBRAINSSTUDIOS": {
 "t": "2026-12-02T12:47+05:30"
 },
-"N:JANUSCORPORATION": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f2148f4-958f-457b-9b97-62ebbf776ebb.pdf",
-"t": "2026-11-28T19:18+05:30"
-},
 "N:JKSHAHCOMMERCEEDUCATION": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf",
@@ -998,24 +992,7 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.xml": {
-"company": "Mitshi India Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "523782",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-05T17:18+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -6826,6 +6803,10 @@
 "523752": {
 "t": "2026-11-21T21:18+05:30",
 "v": "INE502D01011"
+},
+"523782": {
+"t": "2026-12-05T19:21+05:30",
+"v": "INE844D01017"
 },
 "523790": {
 "t": "2026-11-16T08:13+05:30",
@@ -20092,6 +20073,10 @@
 "INE844A01013": {
 "t": "2026-11-13T21:49+05:30",
 "v": 16826800
+},
+"INE844D01017": {
+"t": "2026-12-05T19:21+05:30",
+"v": 8800000
 },
 "INE847C01020": {
 "t": "2026-11-11T03:45+05:30",
