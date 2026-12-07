@@ -1,5 +1,19 @@
 {
 "alerts": {
+"CREDITACC": {
+"d": "2026-12-07",
+"mcap": 14948.3,
+"mid": 975,
+"n": "CREDITACCESSGRAMEEN",
+"t": "2026-12-07T10:37+05:30"
+},
+"GNA": {
+"d": "2026-12-07",
+"mcap": 2301.1,
+"mid": 974,
+"n": "GNAAXLES",
+"t": "2026-12-07T10:37+05:30"
+},
 "INE00U401027": {
 "d": "2026-12-07",
 "mcap": 953.9,
@@ -37,6 +51,20 @@
 "n": "PVPVENTURES",
 "pdf": 6,
 "t": "2026-12-04T11:12+05:30"
+},
+"INE741K01010": {
+"d": "2026-12-07",
+"mcap": 14948.3,
+"mid": 975,
+"n": "CREDITACCESSGRAMEEN",
+"t": "2026-12-07T10:37+05:30"
+},
+"INE934S01014": {
+"d": "2026-12-07",
+"mcap": 2301.1,
+"mid": 974,
+"n": "GNAAXLES",
+"t": "2026-12-07T10:37+05:30"
 },
 "INFOBEAN": {
 "d": "2026-12-07",
@@ -110,6 +138,15 @@
 },
 "ANN-equities-106879997-INFOBEAN": {
 "t": "2026-12-07T10:31+05:30"
+},
+"ANN-equities-106879998-GNA": {
+"t": "2026-12-07T10:37+05:30"
+},
+"ANN-equities-106879999-DRREDDY": {
+"t": "2026-12-07T10:37+05:30"
+},
+"ANN-equities-106880000-CREDITACC": {
+"t": "2026-12-07T10:37+05:30"
 },
 "ANN-sme-106878549-MONOLITH": {
 "t": "2026-12-04T11:35+05:30"
@@ -462,6 +499,12 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a4430d2f-d340-48cb-909f-9632a7b2bccd.pdf",
 "t": "2026-12-02T18:15+05:30"
 },
+"CREDITACC": {
+"t": "2026-12-07T10:36+05:30"
+},
+"DRREDDY": {
+"t": "2026-12-07T10:34+05:30"
+},
 "ESFL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ESSEN_06112026144050_Clarification.pdf",
 "t": "2026-12-04T11:23+05:30"
@@ -474,6 +517,9 @@
 },
 "GMDCLTD": {
 "t": "2026-12-01T19:00+05:30"
+},
+"GNA": {
+"t": "2026-12-07T10:33+05:30"
 },
 "GSMFOILS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GSMFOILS_30112026185628_Q2.pdf",
@@ -515,6 +561,9 @@
 "INE074C01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/88addc18-6b71-400b-8217-1f4125b2022c.pdf",
 "t": "2026-12-05T13:44+05:30"
+},
+"INE089A01023": {
+"t": "2026-12-07T10:34+05:30"
 },
 "INE0GMR01016": {
 "t": "2026-12-02T12:35+05:30"
@@ -602,6 +651,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/836a2e10-6a2d-47a8-96bf-5a60532ab2ea.pdf",
 "t": "2026-12-01T14:15+05:30"
 },
+"INE741K01010": {
+"t": "2026-12-07T10:36+05:30"
+},
 "INE759V01019": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/051a7b54-5c96-4698-8081-fb3805f6b11e.pdf",
@@ -643,6 +695,9 @@
 "INE855F01042": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
 "t": "2026-12-03T16:18+05:30"
+},
+"INE934S01014": {
+"t": "2026-12-07T10:33+05:30"
 },
 "INE939X01013": {
 "t": "2026-12-07T10:29+05:30"
@@ -715,6 +770,12 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/836a2e10-6a2d-47a8-96bf-5a60532ab2ea.pdf",
 "t": "2026-12-01T14:15+05:30"
 },
+"N:CREDITACCESSGRAMEEN": {
+"t": "2026-12-07T10:36+05:30"
+},
+"N:DRREDDYSLABORATORIES": {
+"t": "2026-12-07T10:34+05:30"
+},
 "N:ESSENSPECIALITYFILMS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ESSEN_06112026144050_Clarification.pdf",
 "t": "2026-12-04T11:23+05:30"
@@ -728,6 +789,9 @@
 },
 "N:GLOBEINTERNATIONALCARRIERS": {
 "t": "2026-12-02T12:35+05:30"
+},
+"N:GNAAXLES": {
+"t": "2026-12-07T10:33+05:30"
 },
 "N:GSMFOILS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GSMFOILS_30112026185628_Q2.pdf",
@@ -941,6 +1005,14 @@
 "BSE:543065": {
 "t": "2026-12-05T13:36+05:30",
 "v": 30.5
+},
+"CREDITACC": {
+"t": "2026-12-07T10:37+05:30",
+"v": 14948.3
+},
+"GNA": {
+"t": "2026-12-07T10:37+05:30",
+"v": 2301.1
 },
 "INFOBEAN": {
 "t": "2026-12-07T10:31+05:30",
