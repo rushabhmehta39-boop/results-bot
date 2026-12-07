@@ -1,5 +1,19 @@
 {
 "alerts": {
+"CLEAN": {
+"d": "2026-12-07",
+"mcap": 7196.0,
+"mid": 977,
+"n": "CLEANSCIENCEANDTECHNOLOGY",
+"t": "2026-12-07T11:05+05:30"
+},
+"COALINDIA": {
+"d": "2026-12-07",
+"mcap": 240346.4,
+"mid": 976,
+"n": "COALINDIA",
+"t": "2026-12-07T11:05+05:30"
+},
 "CREDITACC": {
 "d": "2026-12-07",
 "mcap": 14948.3,
@@ -29,6 +43,13 @@
 "pdf": 6,
 "t": "2026-12-04T11:35+05:30"
 },
+"INE227W01023": {
+"d": "2026-12-07",
+"mcap": 7196.0,
+"mid": 977,
+"n": "CLEANSCIENCEANDTECHNOLOGY",
+"t": "2026-12-07T11:05+05:30"
+},
 "INE2OD001016": {
 "d": "2026-12-03",
 "mcap": 1874.6,
@@ -51,6 +72,13 @@
 "n": "PVPVENTURES",
 "pdf": 6,
 "t": "2026-12-04T11:12+05:30"
+},
+"INE522F01014": {
+"d": "2026-12-07",
+"mcap": 240346.4,
+"mid": 976,
+"n": "COALINDIA",
+"t": "2026-12-07T11:05+05:30"
 },
 "INE741K01010": {
 "d": "2026-12-07",
@@ -147,6 +175,15 @@
 },
 "ANN-equities-106880000-CREDITACC": {
 "t": "2026-12-07T10:37+05:30"
+},
+"ANN-equities-106880014-COALINDIA": {
+"t": "2026-12-07T11:05+05:30"
+},
+"ANN-equities-106880015-CLEAN": {
+"t": "2026-12-07T11:05+05:30"
+},
+"ANN-equities-106880018-AFIL": {
+"t": "2026-12-07T11:05+05:30"
 },
 "ANN-sme-106878549-MONOLITH": {
 "t": "2026-12-04T11:35+05:30"
@@ -392,6 +429,9 @@
 }
 },
 "fresh": {
+"AFIL": {
+"t": "2026-12-07T11:01+05:30"
+},
 "AGRITECH": {
 "t": "2026-12-03T10:59+05:30"
 },
@@ -502,6 +542,12 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a4430d2f-d340-48cb-909f-9632a7b2bccd.pdf",
 "t": "2026-12-02T18:15+05:30"
 },
+"CLEAN": {
+"t": "2026-12-07T11:00+05:30"
+},
+"COALINDIA": {
+"t": "2026-12-07T11:00+05:30"
+},
 "CREDITACC": {
 "t": "2026-12-07T10:36+05:30"
 },
@@ -598,6 +644,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
 "t": "2026-12-03T15:46+05:30"
 },
+"INE227W01023": {
+"t": "2026-12-07T11:00+05:30"
+},
 "INE265C01025": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fac4ea83-9879-4ac6-924e-f6a0056d33f7.pdf",
@@ -632,6 +681,9 @@
 },
 "INE502K01016": {
 "t": "2026-12-01T10:57+05:30"
+},
+"INE522F01014": {
+"t": "2026-12-07T11:00+05:30"
 },
 "INE544H01014": {
 "c": 1,
@@ -699,6 +751,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
 "t": "2026-12-03T16:18+05:30"
 },
+"INE916Y01019": {
+"t": "2026-12-07T11:01+05:30"
+},
 "INE934S01014": {
 "t": "2026-12-07T10:33+05:30"
 },
@@ -738,6 +793,9 @@
 "N:AGRITECHINDIA": {
 "t": "2026-12-03T10:59+05:30"
 },
+"N:AKMEFINTRADEINDIA": {
+"t": "2026-12-07T11:01+05:30"
+},
 "N:ALEXANDERSTAMPSANDCOIN": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0985ce1f-53d6-40ea-8cf6-5c8230017cba.pdf",
 "t": "2026-12-03T19:46+05:30"
@@ -772,6 +830,12 @@
 "N:CENLUBINDUSTRIES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/836a2e10-6a2d-47a8-96bf-5a60532ab2ea.pdf",
 "t": "2026-12-01T14:15+05:30"
+},
+"N:CLEANSCIENCEANDTECHNOLOGY": {
+"t": "2026-12-07T11:00+05:30"
+},
+"N:COALINDIA": {
+"t": "2026-12-07T11:00+05:30"
 },
 "N:CREDITACCESSGRAMEEN": {
 "t": "2026-12-07T10:36+05:30"
@@ -1016,6 +1080,14 @@
 "BSE:543065": {
 "t": "2026-12-05T13:36+05:30",
 "v": 30.5
+},
+"CLEAN": {
+"t": "2026-12-07T11:05+05:30",
+"v": 7196.0
+},
+"COALINDIA": {
+"t": "2026-12-07T11:05+05:30",
+"v": 240346.4
 },
 "CREDITACC": {
 "t": "2026-12-07T10:37+05:30",
