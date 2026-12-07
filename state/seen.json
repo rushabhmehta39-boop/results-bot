@@ -439,6 +439,9 @@
 "BSE|523782|2026-09-30": {
 "t": "2026-12-05T17:18+05:30"
 },
+"BSE|526407|2026-06-30": {
+"t": "2026-12-07T19:25+05:30"
+},
 "BSE|542911|2026-09-30": {
 "t": "2026-12-04T19:30+05:30"
 },
@@ -534,10 +537,6 @@
 "BSE:539761": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7102ca9a-29f9-4650-a869-33463b591bc7.pdf",
 "t": "2026-12-01T17:04+05:30"
-},
-"BSE:539917": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a167a55-d622-4c44-9ad1-c6a486571397.pdf",
-"t": "2026-11-30T19:24+05:30"
 },
 "BSE:540210": {
 "c": 1,
@@ -983,10 +982,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOLITHISCH_17112026125656_Reply_to_clarification_sought_24102026.pdf",
 "t": "2026-12-04T11:30+05:30"
 },
-"N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a167a55-d622-4c44-9ad1-c6a486571397.pdf",
-"t": "2026-11-30T19:24+05:30"
-},
 "N:NESCO": {
 "t": "2026-12-07T10:28+05:30"
 },
@@ -1228,7 +1223,24 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.xml": {
+"company": "Hampton Sky Realty Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-06-30",
+"revised": false,
+"scrip": "526407",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-07T19:25+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
