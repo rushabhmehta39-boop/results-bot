@@ -246,6 +246,10 @@
 "s": "small",
 "t": "2026-12-05T19:21+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-07T19:42+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-03T19:24+05:30"
@@ -1209,24 +1213,7 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.xml": {
-"company": "Hampton Sky Realty Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-06-30",
-"revised": false,
-"scrip": "526407",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-07T19:25+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_526407_7122026191855_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -7363,7 +7350,7 @@
 "v": "INE137C01018"
 },
 "526407": {
-"t": "2026-11-30T08:03+05:30",
+"t": "2026-12-07T19:42+05:30",
 "v": "INE299D01022"
 },
 "526409": {
@@ -16741,7 +16728,7 @@
 "v": 13004300
 },
 "INE299D01022": {
-"t": "2026-11-30T08:03+05:30",
+"t": "2026-12-07T19:42+05:30",
 "v": 274208000
 },
 "INE2B6701015": {
