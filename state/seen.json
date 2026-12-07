@@ -8,6 +8,13 @@
 "pdf": 6,
 "t": "2026-12-03T10:28+05:30"
 },
+"INE00U401027": {
+"d": "2026-12-07",
+"mcap": 953.9,
+"mid": 972,
+"n": "UNICOMMERCEESOLUTIONS",
+"t": "2026-12-07T10:25+05:30"
+},
 "INE074B01023": {
 "d": "2026-12-04",
 "mcap": 1978.5,
@@ -63,6 +70,13 @@
 "n": "PVPVENTURES",
 "pdf": 6,
 "t": "2026-12-04T11:12+05:30"
+},
+"UNIECOM": {
+"d": "2026-12-07",
+"mcap": 953.9,
+"mid": 972,
+"n": "UNICOMMERCEESOLUTIONS",
+"t": "2026-12-07T10:25+05:30"
 }
 },
 "ann": {
@@ -77,6 +91,12 @@
 },
 "ANN-equities-106879251-BKMINDST": {
 "t": "2026-12-04T19:59+05:30"
+},
+"ANN-equities-106879958-JHS": {
+"t": "2026-12-07T10:25+05:30"
+},
+"ANN-equities-106879976-UNIECOM": {
+"t": "2026-12-07T10:25+05:30"
 },
 "ANN-sme-106878549-MONOLITH": {
 "t": "2026-12-04T11:35+05:30"
@@ -459,6 +479,9 @@
 "IDENTICAL": {
 "t": "2026-12-02T12:47+05:30"
 },
+"INE00U401027": {
+"t": "2026-12-07T10:25+05:30"
+},
 "INE04OV01018": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f2148f4-958f-457b-9b97-62ebbf776ebb.pdf",
@@ -536,6 +559,10 @@
 "INE502K01016": {
 "t": "2026-12-01T10:57+05:30"
 },
+"INE544H01014": {
+"c": 1,
+"t": "2026-12-07T10:21+05:30"
+},
 "INE548A01028": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf",
@@ -594,6 +621,10 @@
 },
 "INE947T01014": {
 "t": "2026-12-02T12:35+05:30"
+},
+"JHS": {
+"c": 1,
+"t": "2026-12-07T10:21+05:30"
 },
 "JKSHAH": {
 "c": 1,
@@ -688,6 +719,10 @@
 "N:IDENTICALBRAINSSTUDIOS": {
 "t": "2026-12-02T12:47+05:30"
 },
+"N:JHSSVENDGAARDLABORATORIES": {
+"c": 1,
+"t": "2026-12-07T10:21+05:30"
+},
 "N:JKSHAHCOMMERCEEDUCATION": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf",
@@ -775,6 +810,9 @@
 "N:TRANSFORMERSANDRECTIFIERSINDIA": {
 "t": "2026-12-01T19:05+05:30"
 },
+"N:UNICOMMERCEESOLUTIONS": {
+"t": "2026-12-07T10:25+05:30"
+},
 "N:VANTAGEKNOWLEDGEACADEMY": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7102ca9a-29f9-4650-a869-33463b591bc7.pdf",
 "t": "2026-12-01T17:04+05:30"
@@ -821,6 +859,9 @@
 "TARIL": {
 "t": "2026-12-01T19:05+05:30"
 },
+"UNIECOM": {
+"t": "2026-12-07T10:25+05:30"
+},
 "VICTORYEV": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
 "t": "2026-12-04T19:08+05:30"
@@ -842,6 +883,14 @@
 "BSE:543065": {
 "t": "2026-12-05T13:36+05:30",
 "v": 30.5
+},
+"JHS": {
+"t": "2026-12-07T10:25+05:30",
+"v": 63.0
+},
+"UNIECOM": {
+"t": "2026-12-07T10:25+05:30",
+"v": 953.9
 }
 },
 "pdfper": {},
