@@ -80,6 +80,13 @@
 "n": "COALINDIA",
 "t": "2026-12-07T11:05+05:30"
 },
+"INE560K01014": {
+"d": "2026-12-07",
+"mcap": 1567.2,
+"mid": 978,
+"n": "PTCINDIAFINANCIALSERVICES",
+"t": "2026-12-07T12:12+05:30"
+},
 "INE741K01010": {
 "d": "2026-12-07",
 "mcap": 14948.3,
@@ -116,6 +123,13 @@
 "n": "PARAMOUNTCOMMUNICATIONS",
 "pdf": 6,
 "t": "2026-12-04T11:35+05:30"
+},
+"PFS": {
+"d": "2026-12-07",
+"mcap": 1567.2,
+"mid": 978,
+"n": "PTCINDIAFINANCIALSERVICES",
+"t": "2026-12-07T12:12+05:30"
 },
 "PVP": {
 "d": "2026-12-04",
@@ -176,11 +190,17 @@
 "ANN-equities-106880018-AFIL": {
 "t": "2026-12-07T11:05+05:30"
 },
+"ANN-equities-106880109-PFS": {
+"t": "2026-12-07T12:12+05:30"
+},
 "ANN-sme-106879211-VICTORYEV": {
 "t": "2026-12-04T19:12+05:30"
 },
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
+},
+"ANN-sme-106880107-SUNREST": {
+"t": "2026-12-07T12:12+05:30"
 },
 "BANN-2658633f-dceb-4c2e-99db-dcaf23369888": {
 "t": "2026-12-05T13:47+05:30"
@@ -685,6 +705,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf",
 "t": "2026-12-03T10:24+05:30"
 },
+"INE560K01014": {
+"t": "2026-12-07T12:11+05:30"
+},
 "INE564A01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf267fe4-2ec3-49ca-bd9b-a5586e656edf.pdf",
 "t": "2026-12-01T16:45+05:30"
@@ -947,6 +970,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
 "t": "2026-12-04T02:02+05:30"
 },
+"N:PTCINDIAFINANCIALSERVICES": {
+"t": "2026-12-07T12:11+05:30"
+},
 "N:PVPVENTURES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
 "t": "2026-12-04T11:10+05:30"
@@ -968,6 +994,10 @@
 },
 "N:STEELSTRIPSWHEELS": {
 "t": "2026-12-07T10:26+05:30"
+},
+"N:SUNRESTLIFESCIENCE": {
+"c": 1,
+"t": "2026-12-07T12:11+05:30"
 },
 "N:SWARAJSUITING": {
 "t": "2026-12-02T12:35+05:30"
@@ -1021,6 +1051,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PARACABLES_19112026132943_NSEREPLY.pdf",
 "t": "2026-12-04T11:33+05:30"
 },
+"PFS": {
+"t": "2026-12-07T12:11+05:30"
+},
 "PVP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
 "t": "2026-12-04T11:10+05:30"
@@ -1034,6 +1067,10 @@
 },
 "SSWL": {
 "t": "2026-12-07T10:26+05:30"
+},
+"SUNREST": {
+"c": 1,
+"t": "2026-12-07T12:11+05:30"
 },
 "SWARAJ": {
 "t": "2026-12-02T12:35+05:30"
@@ -1103,6 +1140,10 @@
 "MANBA": {
 "t": "2026-12-07T10:31+05:30",
 "v": 657.1
+},
+"PFS": {
+"t": "2026-12-07T12:12+05:30",
+"v": 1567.2
 },
 "UNIECOM": {
 "t": "2026-12-07T10:25+05:30",
