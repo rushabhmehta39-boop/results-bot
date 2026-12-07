@@ -219,6 +219,9 @@
 "BANN-4b69414f-25b1-4fea-b493-32288cb905d4": {
 "t": "2026-12-05T13:36+05:30"
 },
+"BANN-60f1dcb0-bef9-42c0-8d6f-179593fe224d": {
+"t": "2026-12-07T18:17+05:30"
+},
 "BANN-8d62fd9e-a94b-4fea-83dc-f94f123cb60f": {
 "t": "2026-12-04T19:12+05:30"
 },
@@ -514,6 +517,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
 "t": "2026-12-05T17:14+05:30"
 },
+"BSE:526407": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca65919b-5eb9-4382-b212-475b428c3338.pdf",
+"t": "2026-12-07T18:13+05:30"
+},
 "BSE:530095": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
 "t": "2026-12-04T02:02+05:30"
@@ -687,6 +694,10 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fac4ea83-9879-4ac6-924e-f6a0056d33f7.pdf",
 "t": "2026-12-03T15:28+05:30"
+},
+"INE299D01022": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca65919b-5eb9-4382-b212-475b428c3338.pdf",
+"t": "2026-12-07T18:13+05:30"
 },
 "INE2OD001016": {
 "c": 1,
@@ -914,6 +925,10 @@
 },
 "N:GUJARATMINERALDEVELOPMENTCORPORATION": {
 "t": "2026-12-01T19:00+05:30"
+},
+"N:HAMPTONSKYREALTY": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca65919b-5eb9-4382-b212-475b428c3338.pdf",
+"t": "2026-12-07T18:13+05:30"
 },
 "N:HEADSUPVENTURES": {
 "c": 1,
@@ -1161,6 +1176,10 @@
 }
 },
 "mcap": {
+"BSE:526407": {
+"t": "2026-12-07T18:17+05:30",
+"v": 191.9
+},
 "BSE:541337": {
 "t": "2026-12-07T11:44+05:30",
 "v": 20.3
