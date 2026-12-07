@@ -1,13 +1,5 @@
 {
 "alerts": {
-"HFCL": {
-"d": "2026-12-03",
-"mcap": 27550.8,
-"mid": 963,
-"n": "HFCL",
-"pdf": 6,
-"t": "2026-12-03T10:28+05:30"
-},
 "INE00U401027": {
 "d": "2026-12-07",
 "mcap": 953.9,
@@ -31,6 +23,13 @@
 "pdf": 6,
 "t": "2026-12-03T17:58+05:30"
 },
+"INE344S01016": {
+"d": "2026-12-07",
+"mcap": 1483.7,
+"mid": 973,
+"n": "INFOBEANSTECHNOLOGIES",
+"t": "2026-12-07T10:31+05:30"
+},
 "INE362A01016": {
 "d": "2026-12-04",
 "mcap": 1106.7,
@@ -39,13 +38,12 @@
 "pdf": 6,
 "t": "2026-12-04T11:12+05:30"
 },
-"INE548A01028": {
-"d": "2026-12-03",
-"mcap": 27550.8,
-"mid": 963,
-"n": "HFCL",
-"pdf": 6,
-"t": "2026-12-03T10:28+05:30"
+"INFOBEAN": {
+"d": "2026-12-07",
+"mcap": 1483.7,
+"mid": 973,
+"n": "INFOBEANSTECHNOLOGIES",
+"t": "2026-12-07T10:31+05:30"
 },
 "JKSHAH": {
 "d": "2026-12-03",
@@ -97,6 +95,21 @@
 },
 "ANN-equities-106879976-UNIECOM": {
 "t": "2026-12-07T10:25+05:30"
+},
+"ANN-equities-106879978-SSWL": {
+"t": "2026-12-07T10:31+05:30"
+},
+"ANN-equities-106879979-SONAMLTD": {
+"t": "2026-12-07T10:31+05:30"
+},
+"ANN-equities-106879995-NESCO": {
+"t": "2026-12-07T10:31+05:30"
+},
+"ANN-equities-106879996-MANBA": {
+"t": "2026-12-07T10:31+05:30"
+},
+"ANN-equities-106879997-INFOBEAN": {
+"t": "2026-12-07T10:31+05:30"
 },
 "ANN-sme-106878549-MONOLITH": {
 "t": "2026-12-04T11:35+05:30"
@@ -479,6 +492,9 @@
 "IDENTICAL": {
 "t": "2026-12-02T12:47+05:30"
 },
+"INE00LM01011": {
+"t": "2026-12-07T10:27+05:30"
+},
 "INE00U401027": {
 "t": "2026-12-07T10:25+05:30"
 },
@@ -541,6 +557,12 @@
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T17:54+05:30"
 },
+"INE317F01027": {
+"t": "2026-12-07T10:28+05:30"
+},
+"INE344S01016": {
+"t": "2026-12-07T10:31+05:30"
+},
 "INE362A01016": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
 "t": "2026-12-04T11:10+05:30"
@@ -600,6 +622,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d078170-cfec-4c32-9c33-ddea93cfccad.pdf",
 "t": "2026-12-02T16:42+05:30"
 },
+"INE802C01017": {
+"t": "2026-12-07T10:26+05:30"
+},
 "INE817A01019": {
 "t": "2026-12-03T11:00+05:30"
 },
@@ -619,8 +644,14 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
 "t": "2026-12-03T16:18+05:30"
 },
+"INE939X01013": {
+"t": "2026-12-07T10:29+05:30"
+},
 "INE947T01014": {
 "t": "2026-12-02T12:35+05:30"
+},
+"INFOBEAN": {
+"t": "2026-12-07T10:31+05:30"
 },
 "JHS": {
 "c": 1,
@@ -635,6 +666,9 @@
 "KDL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KOREDIGITAL_01122026004143_Kore_Digital_Outcomeofboardmeeting_30112026.pdf",
 "t": "2026-11-30T22:09+05:30"
+},
+"MANBA": {
+"t": "2026-12-07T10:29+05:30"
 },
 "MELSTAR": {
 "t": "2026-12-03T11:00+05:30"
@@ -719,6 +753,9 @@
 "N:IDENTICALBRAINSSTUDIOS": {
 "t": "2026-12-02T12:47+05:30"
 },
+"N:INFOBEANSTECHNOLOGIES": {
+"t": "2026-12-07T10:31+05:30"
+},
 "N:JHSSVENDGAARDLABORATORIES": {
 "c": 1,
 "t": "2026-12-07T10:21+05:30"
@@ -736,6 +773,9 @@
 "N:KOREDIGITAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KOREDIGITAL_01122026004143_Kore_Digital_Outcomeofboardmeeting_30112026.pdf",
 "t": "2026-11-30T22:09+05:30"
+},
+"N:MANBAFINANCE": {
+"t": "2026-12-07T10:29+05:30"
 },
 "N:MANIPALFINANCECORPORATION": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d078170-cfec-4c32-9c33-ddea93cfccad.pdf",
@@ -759,6 +799,9 @@
 "N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a167a55-d622-4c44-9ad1-c6a486571397.pdf",
 "t": "2026-11-30T19:24+05:30"
+},
+"N:NESCO": {
+"t": "2026-12-07T10:28+05:30"
 },
 "N:NITYASGEMSANDJEWELLERY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
@@ -790,9 +833,15 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7ed726b-599a-4fbc-b580-c5574e0c44d6.pdf",
 "t": "2026-12-05T13:33+05:30"
 },
+"N:SONAM": {
+"t": "2026-12-07T10:27+05:30"
+},
 "N:SRICHAKRACEMENT": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a68bd8a4-0a49-418d-97a3-7c57af9fdfd7.pdf",
 "t": "2026-12-01T13:22+05:30"
+},
+"N:STEELSTRIPSWHEELS": {
+"t": "2026-12-07T10:26+05:30"
 },
 "N:SWARAJSUITING": {
 "t": "2026-12-02T12:35+05:30"
@@ -834,6 +883,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_30112026192523_Disclosure.pdf",
 "t": "2026-11-30T19:26+05:30"
 },
+"NESCO": {
+"t": "2026-12-07T10:28+05:30"
+},
 "NITYAS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
 "t": "2026-12-03T15:46+05:30"
@@ -846,6 +898,12 @@
 "PVP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
 "t": "2026-12-04T11:10+05:30"
+},
+"SONAMLTD": {
+"t": "2026-12-07T10:27+05:30"
+},
+"SSWL": {
+"t": "2026-12-07T10:26+05:30"
 },
 "SWARAJ": {
 "t": "2026-12-02T12:35+05:30"
@@ -884,9 +942,17 @@
 "t": "2026-12-05T13:36+05:30",
 "v": 30.5
 },
+"INFOBEAN": {
+"t": "2026-12-07T10:31+05:30",
+"v": 1483.7
+},
 "JHS": {
 "t": "2026-12-07T10:25+05:30",
 "v": 63.0
+},
+"MANBA": {
+"t": "2026-12-07T10:31+05:30",
+"v": 657.1
 },
 "UNIECOM": {
 "t": "2026-12-07T10:25+05:30",
