@@ -297,6 +297,10 @@
 "s": "small",
 "t": "2026-12-07T14:49+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_542924_7122026145515_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-07T15:33+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-04T18:50+05:30"
@@ -1248,24 +1252,7 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_542924_7122026145515_IFIndAs.xml": {
-"company": "Janus Corporation Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2025-03-31",
-"revised": false,
-"scrip": "542924",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-07T15:00+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_542924_7122026145515_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_7122026145515_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_7122026145515_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -10626,7 +10613,7 @@
 "v": "INE0BIW01023"
 },
 "542924": {
-"t": "2026-12-07T14:49+05:30",
+"t": "2026-12-07T15:33+05:30",
 "v": "INE04OV01018"
 },
 "542933": {
@@ -12696,7 +12683,7 @@
 "v": 125742200
 },
 "INE04OV01018": {
-"t": "2026-12-07T14:49+05:30",
+"t": "2026-12-07T15:33+05:30",
 "v": 24911000
 },
 "INE04Q901010": {
