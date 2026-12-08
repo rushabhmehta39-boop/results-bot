@@ -228,6 +228,9 @@
 "ANN-sme-106881637-OPAL": {
 "t": "2026-12-08T17:44+05:30"
 },
+"ANN-sme-106881649-OPAL": {
+"t": "2026-12-08T17:50+05:30"
+},
 "BANN-1b9d98f4-4e90-47ef-92be-9edf66a09e57": {
 "t": "2026-12-08T17:44+05:30"
 },
@@ -481,6 +484,9 @@
 "first_seen": {
 "BSE|500120|2026-09-30": {
 "t": "2026-12-08T15:39+05:30"
+},
+"BSE|500371|2026-09-30": {
+"t": "2026-12-08T17:49+05:30"
 },
 "BSE|526407|2026-06-30": {
 "t": "2026-12-07T19:25+05:30"
@@ -1279,7 +1285,24 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml": {
+"company": "Samtel India Ltd-$",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "500371",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-08T17:49+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
