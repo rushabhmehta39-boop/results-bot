@@ -216,6 +216,9 @@
 "ANN-sme-106881338-OPAL": {
 "t": "2026-12-08T13:17+05:30"
 },
+"ANN-sme-106881568-WATRANA": {
+"t": "2026-12-08T17:04+05:30"
+},
 "BANN-3db7e7fc-3c33-493c-8e6d-ca72833c1306": {
 "t": "2026-12-08T16:42+05:30"
 },
@@ -554,10 +557,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
 "t": "2026-12-03T16:18+05:30"
 },
-"BSE:539761": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7102ca9a-29f9-4650-a869-33463b591bc7.pdf",
-"t": "2026-12-01T17:04+05:30"
-},
 "BSE:540210": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/051a7b54-5c96-4698-8081-fb3805f6b11e.pdf",
@@ -730,10 +729,6 @@
 "INE421A01028": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ABAN_08122026165334_Uplodfys.pdf",
 "t": "2026-12-08T16:56+05:30"
-},
-"INE427T01025": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7102ca9a-29f9-4650-a869-33463b591bc7.pdf",
-"t": "2026-12-01T17:04+05:30"
 },
 "INE449G01018": {
 "t": "2026-12-03T10:59+05:30"
@@ -1067,10 +1062,6 @@
 "N:UNICOMMERCEESOLUTIONS": {
 "t": "2026-12-07T10:25+05:30"
 },
-"N:VANTAGEKNOWLEDGEACADEMY": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7102ca9a-29f9-4650-a869-33463b591bc7.pdf",
-"t": "2026-12-01T17:04+05:30"
-},
 "N:VICTORYELECTRICVEHICLESINTERNATIONAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
 "t": "2026-12-04T19:08+05:30"
@@ -1079,6 +1070,10 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f36fce94-4fa8-4e20-aeca-c82ad0443f0f.pdf",
 "t": "2026-12-03T11:48+05:30"
+},
+"N:WATRANARENTALS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf",
+"t": "2026-12-08T17:01+05:30"
 },
 "N:WOMANCART": {
 "t": "2026-12-07T12:18+05:30"
@@ -1154,6 +1149,10 @@
 "VICTORYEV": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
 "t": "2026-12-04T19:08+05:30"
+},
+"WATRANA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf",
+"t": "2026-12-08T17:01+05:30"
 },
 "WOMANCART": {
 "t": "2026-12-07T12:18+05:30"
