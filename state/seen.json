@@ -404,6 +404,11 @@
 "s": "old",
 "t": "2026-12-08T06:06+05:30"
 },
+"NSE-equities-IF-218035": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-08T15:39+05:30"
+},
 "NSE-sme-IF-217120": {
 "s": "small",
 "t": "2026-12-01T22:10+05:30"
@@ -450,6 +455,9 @@
 }
 },
 "first_seen": {
+"BSE|500120|2026-09-30": {
+"t": "2026-12-08T15:39+05:30"
+},
 "BSE|523782|2026-09-30": {
 "t": "2026-12-05T17:18+05:30"
 },
@@ -461,6 +469,9 @@
 },
 "BSE|542924|2026-03-31": {
 "t": "2026-12-07T14:15+05:30"
+},
+"NSE|DIAMINESQ|2026-09-30": {
+"t": "2026-12-08T15:39+05:30"
 }
 },
 "fresh": {
@@ -1203,7 +1214,56 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml": {
+"company": "Diamines & Chemicals Ltd-$",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "500120",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-08T15:39+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml"
+},
+"NSE-equities-IF-218032": {
+"company": "Diamines & Chemicals Limited",
+"consolidated": false,
+"filed_at": "2026-12-08T15:35:31+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "DIAMINESQ",
+"t": "2026-12-08T15:39+05:30",
+"uid": "NSE-equities-IF-218032",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218032_08122026153530_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764055_08122026033530_WEB.xml"
+},
+"NSE-equities-IF-218035": {
+"company": "Diamines & Chemicals Limited",
+"consolidated": true,
+"filed_at": "2026-12-08T15:38:28+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "DIAMINESQ",
+"t": "2026-12-08T15:39+05:30",
+"uid": "NSE-equities-IF-218035",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218035_08122026153827_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764058_08122026033826_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
