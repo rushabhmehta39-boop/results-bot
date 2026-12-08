@@ -404,10 +404,13 @@
 "s": "old",
 "t": "2026-12-08T06:06+05:30"
 },
+"NSE-equities-IF-218032": {
+"s": "superseded",
+"t": "2026-12-08T16:01+05:30"
+},
 "NSE-equities-IF-218035": {
-"n": 4,
-"s": "retry",
-"t": "2026-12-08T15:56+05:30"
+"s": "small",
+"t": "2026-12-08T16:01+05:30"
 },
 "NSE-sme-IF-217120": {
 "s": "small",
@@ -1230,38 +1233,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml"
-},
-"NSE-equities-IF-218032": {
-"company": "Diamines & Chemicals Limited",
-"consolidated": false,
-"filed_at": "2026-12-08T15:35:31+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "DIAMINESQ",
-"t": "2026-12-08T15:39+05:30",
-"uid": "NSE-equities-IF-218032",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218032_08122026153530_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764055_08122026033530_WEB.xml"
-},
-"NSE-equities-IF-218035": {
-"company": "Diamines & Chemicals Limited",
-"consolidated": true,
-"filed_at": "2026-12-08T15:38:28+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "DIAMINESQ",
-"t": "2026-12-08T15:39+05:30",
-"uid": "NSE-equities-IF-218035",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218035_08122026153827_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764058_08122026033826_WEB.xml"
 }
 },
 "posted": {
@@ -4902,6 +4873,10 @@
 "500108": {
 "t": "2026-11-13T19:07+05:30",
 "v": "INE153A01019"
+},
+"500120": {
+"t": "2026-12-08T16:01+05:30",
+"v": "INE591D01014"
 },
 "500125": {
 "t": "2026-11-13T18:03+05:30",
@@ -18728,6 +18703,10 @@
 "INE591A01010": {
 "t": "2026-11-06T23:13+05:30",
 "v": 56184500
+},
+"INE591D01014": {
+"t": "2026-12-08T16:01+05:30",
+"v": 10055500
 },
 "INE593O01017": {
 "t": "2026-11-11T03:45+05:30",
