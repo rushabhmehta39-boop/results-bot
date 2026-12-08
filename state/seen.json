@@ -278,6 +278,10 @@
 "s": "small",
 "t": "2026-12-08T17:44+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-08T19:50+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-02T13:53+05:30"
@@ -1392,22 +1396,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml": {
-"company": "Samtel India Ltd-$",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "500371",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-08T17:49+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml": {
 "company": "Crystal Crop Protection Ltd",
 "consolidated": false,
@@ -5269,6 +5257,10 @@
 "500368": {
 "t": "2026-11-14T14:13+05:30",
 "v": "INE619A01035"
+},
+"500371": {
+"t": "2026-12-08T19:50+05:30",
+"v": "INE538C01017"
 },
 "500388": {
 "t": "2026-11-13T18:46+05:30",
@@ -18587,6 +18579,10 @@
 "INE538A01037": {
 "t": "2026-11-16T08:28+05:30",
 "v": 109900000
+},
+"INE538C01017": {
+"t": "2026-12-08T19:50+05:30",
+"v": 7084200
 },
 "INE538D01015": {
 "t": "2026-11-13T21:29+05:30",
