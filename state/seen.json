@@ -528,6 +528,14 @@
 "NSE-sme-IF-218143": {
 "s": "small",
 "t": "2026-12-08T19:21+05:30"
+},
+"NSE-sme-IF-218144": {
+"s": "superseded",
+"t": "2026-12-08T21:33+05:30"
+},
+"NSE-sme-IF-218146": {
+"s": "dup",
+"t": "2026-12-08T21:33+05:30"
 }
 },
 "first_seen": {
@@ -1206,6 +1214,7 @@
 },
 "N:WATRANARENTALS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf",
+"pdf_card": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf|card|6",
 "t": "2026-12-08T17:01+05:30"
 },
 "N:WOMANCART": {
@@ -1290,6 +1299,7 @@
 },
 "WATRANA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf",
+"pdf_card": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf|card|6",
 "t": "2026-12-08T17:01+05:30"
 },
 "WOMANCART": {
@@ -1415,6 +1425,35 @@
 }
 },
 "t": "2026-12-08T18:30+05:30"
+},
+"INE11NS01011|2026-09-30|S": {
+"p": {
+"2025-04-01_2025-09-30": {
+"depreciation": 7.3571,
+"finance": 4.8254,
+"other_income": 0.3312,
+"pat": 15.0925,
+"pbe": 19.0455,
+"pbt": 19.0455,
+"revenue": 104.0749,
+"tax": 3.9529,
+"total_expenses": 85.3606,
+"total_income": 104.4061
+},
+"2025-10-01_2026-03-31": {
+"depreciation": 8.643,
+"finance": 5.086,
+"other_income": 0.0046,
+"pat": 15.0762,
+"pbe": 20.398,
+"pbt": 20.134,
+"revenue": 107.2834,
+"tax": 5.0579,
+"total_expenses": 86.8901,
+"total_income": 107.2881
+}
+},
+"t": "2026-12-08T21:33+05:30"
 }
 },
 "pdfq": {},
@@ -1434,38 +1473,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml"
-},
-"NSE-sme-IF-218144": {
-"company": "Watrana Rentals Limited",
-"consolidated": false,
-"filed_at": "2026-12-08T19:25:23+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "WATRANA",
-"t": "2026-12-08T19:27+05:30",
-"uid": "NSE-sme-IF-218144",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218144_08122026192522_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764238_08122026072522_WEB.xml"
-},
-"NSE-sme-IF-218146": {
-"company": "Watrana Rentals Limited",
-"consolidated": false,
-"filed_at": "2026-12-08T19:29:14+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "WATRANA",
-"t": "2026-12-08T19:33+05:30",
-"uid": "NSE-sme-IF-218146",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218146_08122026192914_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764240_08122026072914_WEB.xml"
 }
 },
 "posted": {
@@ -2766,6 +2773,17 @@
 "n": "EPPELTONEENGINEERS",
 "pe": "2026-09-30",
 "t": "2026-11-11T12:30+05:30"
+},
+"INE11NS01011|2026-09-30|S": {
+"b": "S",
+"checked": "ok",
+"mid": 988,
+"n": "WATRANARENTALS",
+"pat": 16.2759,
+"pe": "2026-09-30",
+"rev": 115.7589,
+"src": "pdf",
+"t": "2026-12-08T21:33+05:30"
 },
 "INE11XY01018|2026-09-30|C": {
 "b": "C",
@@ -5050,8 +5068,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-08T19:21+05:30",
-"v": "INE0SQZ01015"
+"t": "2026-12-08T21:33+05:30",
+"v": "INE11NS01011"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -15354,6 +15372,10 @@
 "INE11J101017": {
 "t": "2026-11-14T18:27+05:30",
 "v": 13878600
+},
+"INE11NS01011": {
+"t": "2026-12-08T21:33+05:30",
+"v": 114385000000
 },
 "INE11XY01018": {
 "t": "2026-11-13T21:06+05:30",
