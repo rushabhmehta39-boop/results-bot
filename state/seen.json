@@ -174,6 +174,9 @@
 "ANN-equities-106881209-SIGMAADV": {
 "t": "2026-12-08T11:53+05:30"
 },
+"ANN-equities-106881560-ABAN": {
+"t": "2026-12-08T16:59+05:30"
+},
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
 },
@@ -477,6 +480,10 @@
 }
 },
 "fresh": {
+"ABAN": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ABAN_08122026165334_Uplodfys.pdf",
+"t": "2026-12-08T16:56+05:30"
+},
 "AFIL": {
 "t": "2026-12-07T11:01+05:30"
 },
@@ -719,6 +726,10 @@
 "INE362A01016": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
 "t": "2026-12-04T11:10+05:30"
+},
+"INE421A01028": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ABAN_08122026165334_Uplodfys.pdf",
+"t": "2026-12-08T16:56+05:30"
 },
 "INE427T01025": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7102ca9a-29f9-4650-a869-33463b591bc7.pdf",
@@ -1149,6 +1160,10 @@
 }
 },
 "mcap": {
+"ABAN": {
+"t": "2026-12-08T16:59+05:30",
+"v": 82.9
+},
 "ASMS": {
 "t": "2026-12-07T21:29+05:30",
 "v": 148.6
