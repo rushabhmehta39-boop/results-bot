@@ -225,6 +225,12 @@
 "ANN-sme-106881629-RNPL": {
 "t": "2026-12-08T17:38+05:30"
 },
+"ANN-sme-106881637-OPAL": {
+"t": "2026-12-08T17:44+05:30"
+},
+"BANN-1b9d98f4-4e90-47ef-92be-9edf66a09e57": {
+"t": "2026-12-08T17:44+05:30"
+},
 "BANN-3db7e7fc-3c33-493c-8e6d-ca72833c1306": {
 "t": "2026-12-08T16:42+05:30"
 },
@@ -233,9 +239,16 @@
 },
 "BANN-da60bd9a-b726-4e46-9399-030601bd4420": {
 "t": "2026-12-07T11:44+05:30"
+},
+"BANN-eebde1e4-4c06-4b51-bc48-1bf8bdbfac8e": {
+"t": "2026-12-08T17:44+05:30"
 }
 },
 "filings": {
+"BSE-Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-08T17:44+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_500720_2122026115154_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-02T13:53+05:30"
@@ -511,6 +524,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf802d53-4321-450b-b5b8-d07edc2054c6.pdf",
 "t": "2026-12-03T13:26+05:30"
 },
+"BSE:500371": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e6a88ab-5511-4e20-9933-13b67840f3d1.pdf",
+"t": "2026-12-08T17:41+05:30"
+},
 "BSE:507938": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d078170-cfec-4c32-9c33-ddea93cfccad.pdf",
 "t": "2026-12-02T16:42+05:30"
@@ -547,6 +564,10 @@
 "BSE:530095": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
 "t": "2026-12-04T02:02+05:30"
+},
+"BSE:531265": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
+"t": "2026-12-08T17:38+05:30"
 },
 "BSE:531647": {
 "c": 1,
@@ -729,6 +750,10 @@
 "INE421A01028": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ABAN_08122026165334_Uplodfys.pdf",
 "t": "2026-12-08T16:56+05:30"
+},
+"INE421E01012": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
+"t": "2026-12-08T17:38+05:30"
 },
 "INE449G01018": {
 "t": "2026-12-03T10:59+05:30"
@@ -1002,6 +1027,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
 "t": "2026-12-04T02:02+05:30"
 },
+"N:PROGREXVENTURES": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
+"t": "2026-12-08T17:38+05:30"
+},
 "N:PTCINDIAFINANCIALSERVICES": {
 "t": "2026-12-07T12:11+05:30"
 },
@@ -1022,6 +1051,10 @@
 },
 "N:SAJHOTELS": {
 "t": "2026-12-07T12:13+05:30"
+},
+"N:SAMTELINDIA": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e6a88ab-5511-4e20-9933-13b67840f3d1.pdf",
+"t": "2026-12-08T17:41+05:30"
 },
 "N:SECMARKCONSULTANCY": {
 "t": "2026-12-07T12:14+05:30"
@@ -1175,6 +1208,10 @@
 "t": "2026-12-07T21:29+05:30",
 "v": 148.6
 },
+"BSE:500371": {
+"t": "2026-12-08T17:44+05:30",
+"v": 28.3
+},
 "BSE:523204": {
 "t": "2026-12-08T16:42+05:30",
 "v": 82.9
@@ -1182,6 +1219,10 @@
 "BSE:526407": {
 "t": "2026-12-07T18:17+05:30",
 "v": 191.9
+},
+"BSE:531265": {
+"t": "2026-12-08T17:44+05:30",
+"v": 9.0
 },
 "BSE:541337": {
 "t": "2026-12-07T11:44+05:30",
@@ -1238,24 +1279,7 @@
 },
 "pdfper": {},
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml": {
-"company": "Diamines & Chemicals Ltd-$",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "500120",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-08T15:39+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -4896,7 +4920,7 @@
 "v": "INE153A01019"
 },
 "500120": {
-"t": "2026-12-08T16:01+05:30",
+"t": "2026-12-08T17:44+05:30",
 "v": "INE591D01014"
 },
 "500125": {
@@ -18726,7 +18750,7 @@
 "v": 56184500
 },
 "INE591D01014": {
-"t": "2026-12-08T16:01+05:30",
+"t": "2026-12-08T17:44+05:30",
 "v": 10055500
 },
 "INE593O01017": {
