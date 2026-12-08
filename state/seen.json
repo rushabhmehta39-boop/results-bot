@@ -1,5 +1,13 @@
 {
 "alerts": {
+"BSE:545031": {
+"d": "2026-12-08",
+"mcap": 4194.5,
+"mid": 984,
+"n": "CRYSTALCROPPROTECTION",
+"pdf": 6,
+"t": "2026-12-08T18:30+05:30"
+},
 "CLEAN": {
 "d": "2026-12-07",
 "mcap": 7196.0,
@@ -252,6 +260,9 @@
 "BANN-60f1dcb0-bef9-42c0-8d6f-179593fe224d": {
 "t": "2026-12-07T18:17+05:30"
 },
+"BANN-af3f4765-6b51-462c-ad8b-bb834c14c38c": {
+"t": "2026-12-08T18:30+05:30"
+},
 "BANN-da60bd9a-b726-4e46-9399-030601bd4420": {
 "t": "2026-12-07T11:44+05:30"
 },
@@ -452,6 +463,14 @@
 "s": "small",
 "t": "2026-12-08T16:01+05:30"
 },
+"NSE-equities-IF-218122": {
+"s": "superseded",
+"t": "2026-12-08T18:30+05:30"
+},
+"NSE-equities-IF-218124": {
+"s": "bad",
+"t": "2026-12-08T18:30+05:30"
+},
 "NSE-sme-IF-217120": {
 "s": "small",
 "t": "2026-12-01T22:10+05:30"
@@ -508,6 +527,12 @@
 },
 "BSE|542924|2026-03-31": {
 "t": "2026-12-07T14:15+05:30"
+},
+"BSE|545031|2026-09-30": {
+"t": "2026-12-08T18:30+05:30"
+},
+"NSE|CRYSTALCP|2026-09-30": {
+"t": "2026-12-08T18:30+05:30"
 },
 "NSE|DIAMINESQ|2026-09-30": {
 "t": "2026-12-08T15:39+05:30"
@@ -626,6 +651,11 @@
 "BSE:544983": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a4430d2f-d340-48cb-909f-9632a7b2bccd.pdf",
 "t": "2026-12-02T18:15+05:30"
+},
+"BSE:545031": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5bbe82b4-9f25-4e96-bc09-00b649b1d6ce.pdf",
+"t": "2026-12-08T18:26+05:30"
 },
 "CLEAN": {
 "t": "2026-12-07T11:00+05:30"
@@ -939,6 +969,11 @@
 },
 "N:CREDITACCESSGRAMEEN": {
 "t": "2026-12-07T10:36+05:30"
+},
+"N:CRYSTALCROPPROTECTION": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5bbe82b4-9f25-4e96-bc09-00b649b1d6ce.pdf",
+"t": "2026-12-08T18:26+05:30"
 },
 "N:DIAMINESANDCHEMICALS": {
 "t": "2026-12-07T12:15+05:30"
@@ -1262,6 +1297,10 @@
 "t": "2026-12-07T11:44+05:30",
 "v": 20.3
 },
+"BSE:545031": {
+"t": "2026-12-08T18:30+05:30",
+"v": 4194.5
+},
 "CLEAN": {
 "t": "2026-12-07T11:05+05:30",
 "v": 7196.0
@@ -1311,7 +1350,37 @@
 "v": 953.9
 }
 },
-"pdfper": {},
+"pdfper": {
+"BSE:545031|2026-09-30|C": {
+"p": {
+"2025-07-01_2025-09-30": {
+"depreciation": 49.363,
+"finance": 26.501,
+"other_income": 7.004,
+"pat": 35.674,
+"pbe": 52.274,
+"pbt": 52.2,
+"revenue": 864.095,
+"tax": 16.526,
+"total_expenses": 818.825,
+"total_income": 871.099
+},
+"2026-04-01_2026-06-30": {
+"depreciation": 50.802,
+"finance": 20.637,
+"other_income": 12.062,
+"pat": 135.783,
+"pbe": 182.399,
+"pbt": 182.297,
+"revenue": 1197.149,
+"tax": 46.514,
+"total_expenses": 1026.812,
+"total_income": 1209.211
+}
+},
+"t": "2026-12-08T18:30+05:30"
+}
+},
 "pdfq": {},
 "pending": {
 "BSE-Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml": {
@@ -1329,6 +1398,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml": {
+"company": "Crystal Crop Protection Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545031",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-08T18:30+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml"
 }
 },
 "posted": {
@@ -1569,6 +1654,16 @@
 "rev": 154.15,
 "src": "pdf",
 "t": "2026-11-14T18:45+05:30"
+},
+"BSE:545031|2026-09-30|C": {
+"b": "C",
+"mid": 985,
+"n": "CRYSTALCROPPROTECTION",
+"pat": 56.426,
+"pe": "2026-09-30",
+"rev": 976.74,
+"src": "pdf",
+"t": "2026-12-08T18:30+05:30"
 },
 "INE00CE01017|2026-09-30|C": {
 "b": "C",
