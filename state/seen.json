@@ -448,6 +448,9 @@
 "ANN-equities-106882491-ESDS": {
 "t": "2026-12-09T13:05+05:30"
 },
+"ANN-equities-106882492-CANDC": {
+"t": "2026-12-09T13:11+05:30"
+},
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
 },
@@ -984,19 +987,19 @@
 "t": "2026-12-08T21:33+05:30"
 },
 "NSE-sme-IF-218194": {
-"n": 5,
-"s": "retry_mcap",
-"t": "2026-12-09T13:05+05:30"
+"n": 6,
+"s": "failed",
+"t": "2026-12-09T13:11+05:30"
 },
 "NSE-sme-IF-218202": {
-"n": 3,
-"s": "retry",
-"t": "2026-12-09T13:05+05:30"
+"n": 4,
+"s": "retry_mcap",
+"t": "2026-12-09T13:11+05:30"
 },
 "NSE-sme-IF-218205": {
-"n": 1,
-"s": "retry",
-"t": "2026-12-09T13:05+05:30"
+"n": 2,
+"s": "retry_mcap",
+"t": "2026-12-09T13:11+05:30"
 }
 },
 "first_seen": {
@@ -1186,6 +1189,9 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5bbe82b4-9f25-4e96-bc09-00b649b1d6ce.pdf",
 "t": "2026-12-08T18:26+05:30"
+},
+"CANDC": {
+"t": "2026-12-09T13:06+05:30"
 },
 "CLEAN": {
 "t": "2026-12-07T11:00+05:30"
@@ -1483,6 +1489,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
 "t": "2026-12-03T16:18+05:30"
 },
+"INE874H01015": {
+"t": "2026-12-09T13:06+05:30"
+},
 "INE878H01016": {
 "t": "2026-12-09T13:00+05:30"
 },
@@ -1597,6 +1606,9 @@
 "N:BKMINDUSTRIES": {
 "c": 1,
 "t": "2026-12-04T19:54+05:30"
+},
+"N:CANDCCONSTRUCTIONS": {
+"t": "2026-12-09T13:06+05:30"
 },
 "N:CLEANSCIENCEANDTECHNOLOGY": {
 "t": "2026-12-07T11:00+05:30"
@@ -2226,22 +2238,6 @@
 "uid": "NSE-equities-IF-218187",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218187_09122026112248_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764282_09122026112248_WEB.xml"
-},
-"NSE-sme-IF-218194": {
-"company": "Opal Luxury Time Products Limited",
-"consolidated": false,
-"filed_at": "2026-12-09T12:04:11+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2025-03-31",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "OPAL",
-"t": "2026-12-09T12:07+05:30",
-"uid": "NSE-sme-IF-218194",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218194_09122026120409_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764289_09122026120409_WEB.xml"
 },
 "NSE-sme-IF-218202": {
 "company": "Opal Luxury Time Products Limited",
@@ -5876,7 +5872,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-09T13:05+05:30",
+"t": "2026-12-09T13:11+05:30",
 "v": "INE520N01012"
 },
 "123456": {
@@ -19354,8 +19350,8 @@
 "v": 39450000
 },
 "INE520N01012": {
-"t": "2026-12-09T13:05+05:30",
-"v": 1560000
+"t": "2026-12-09T13:11+05:30",
+"v": 156000000000
 },
 "INE522D01027": {
 "t": "2026-11-12T21:51+05:30",
