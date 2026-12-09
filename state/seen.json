@@ -599,6 +599,12 @@
 "BANN-3db7e7fc-3c33-493c-8e6d-ca72833c1306": {
 "t": "2026-12-08T16:42+05:30"
 },
+"BANN-5136e9fe-dced-4aca-953c-e6d7ec011dca": {
+"t": "2026-12-09T20:54+05:30"
+},
+"BANN-5a9f0b60-9eb8-4fba-bbe2-865dd5929440": {
+"t": "2026-12-09T20:54+05:30"
+},
 "BANN-60f1dcb0-bef9-42c0-8d6f-179593fe224d": {
 "t": "2026-12-07T18:17+05:30"
 },
@@ -1325,6 +1331,11 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fac4ea83-9879-4ac6-924e-f6a0056d33f7.pdf",
 "t": "2026-12-03T15:28+05:30"
+},
+"BSE:531885": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/484fadf3-9c20-4131-b195-594e0846979c.pdf",
+"t": "2026-12-09T20:53+05:30"
 },
 "BSE:532694": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
@@ -2060,6 +2071,11 @@
 "N:SURANISTEELTUBES": {
 "t": "2026-12-07T12:28+05:30"
 },
+"N:SVAINDIA": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/484fadf3-9c20-4131-b195-594e0846979c.pdf",
+"t": "2026-12-09T20:53+05:30"
+},
 "N:SVPGLOBALTEXTILES": {
 "c": 1,
 "t": "2026-12-08T20:22+05:30"
@@ -2296,6 +2312,10 @@
 "BSE:531265": {
 "t": "2026-12-08T17:44+05:30",
 "v": 9.0
+},
+"BSE:531885": {
+"t": "2026-12-09T20:54+05:30",
+"v": 2.7
 },
 "BSE:540696": {
 "t": "2026-12-09T19:27+05:30",
