@@ -106,12 +106,26 @@
 "n": "BELDINGINDIA",
 "t": "2026-12-09T09:57+05:30"
 },
+"INE366I01010": {
+"d": "2026-12-09",
+"mcap": 5633.0,
+"mid": 997,
+"n": "VRLLOGISTICS",
+"t": "2026-12-09T12:47+05:30"
+},
 "INE373A01013": {
 "d": "2026-12-09",
 "mcap": 13190.2,
 "mid": 992,
 "n": "BASFINDIA",
 "t": "2026-12-09T09:57+05:30"
+},
+"INE500L01026": {
+"d": "2026-12-09",
+"mcap": 1944.1,
+"mid": 998,
+"n": "SHKELKARANDCOMPANY",
+"t": "2026-12-09T12:47+05:30"
 },
 "INE522F01014": {
 "d": "2026-12-07",
@@ -169,6 +183,13 @@
 "n": "PTCINDIAFINANCIALSERVICES",
 "t": "2026-12-07T12:12+05:30"
 },
+"SHK": {
+"d": "2026-12-09",
+"mcap": 1944.1,
+"mid": 998,
+"n": "SHKELKARANDCOMPANY",
+"t": "2026-12-09T12:47+05:30"
+},
 "SIGMAADV": {
 "d": "2026-12-08",
 "mcap": 20056.5,
@@ -182,6 +203,13 @@
 "mid": 972,
 "n": "UNICOMMERCEESOLUTIONS",
 "t": "2026-12-07T10:25+05:30"
+},
+"VRLLOG": {
+"d": "2026-12-09",
+"mcap": 5633.0,
+"mid": 997,
+"n": "VRLLOGISTICS",
+"t": "2026-12-09T12:47+05:30"
 },
 "ZYDUSLIFE": {
 "d": "2026-12-09",
@@ -293,6 +321,12 @@
 },
 "ANN-equities-106882243-BFUTILITIE": {
 "t": "2026-12-09T10:09+05:30"
+},
+"ANN-equities-106882439-VRLLOG": {
+"t": "2026-12-09T12:47+05:30"
+},
+"ANN-equities-106882441-SHK": {
+"t": "2026-12-09T12:47+05:30"
 },
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
@@ -826,9 +860,9 @@
 "t": "2026-12-08T21:33+05:30"
 },
 "NSE-sme-IF-218194": {
-"n": 1,
+"n": 2,
 "s": "retry_mcap",
-"t": "2026-12-09T12:42+05:30"
+"t": "2026-12-09T12:47+05:30"
 }
 },
 "first_seen": {
@@ -867,6 +901,9 @@
 },
 "NSE SME|OPAL|2025-09-30": {
 "t": "2026-12-09T12:41+05:30"
+},
+"NSE SME|OPAL|2026-03-31": {
+"t": "2026-12-09T12:47+05:30"
 },
 "NSE SME|WATRANA|2026-09-30": {
 "t": "2026-12-08T19:27+05:30"
@@ -1065,9 +1102,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf",
 "t": "2026-12-03T10:24+05:30"
 },
-"IDENTICAL": {
-"t": "2026-12-02T12:47+05:30"
-},
 "IL&FSENGG": {
 "t": "2026-12-09T09:54+05:30"
 },
@@ -1182,6 +1216,9 @@
 "INE363L01045": {
 "t": "2026-12-09T09:49+05:30"
 },
+"INE366I01010": {
+"t": "2026-12-09T12:41+05:30"
+},
 "INE369I01014": {
 "t": "2026-12-09T09:54+05:30"
 },
@@ -1202,6 +1239,9 @@
 },
 "INE449G01018": {
 "t": "2026-12-03T10:59+05:30"
+},
+"INE500L01026": {
+"t": "2026-12-09T12:43+05:30"
 },
 "INE503B01013": {
 "t": "2026-12-09T09:57+05:30"
@@ -1427,9 +1467,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/88addc18-6b71-400b-8217-1f4125b2022c.pdf",
 "t": "2026-12-05T13:44+05:30"
 },
-"N:IDENTICALBRAINSSTUDIOS": {
-"t": "2026-12-02T12:47+05:30"
-},
 "N:ILANDFSENGINEERINGANDCONSTRUCTIONCOMPANY": {
 "t": "2026-12-09T09:54+05:30"
 },
@@ -1540,6 +1577,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SHIVALIC_07122026093525_FINANCIALRESULTS_30092026.pdf",
 "t": "2026-12-07T10:42+05:30"
 },
+"N:SHKELKARANDCOMPANY": {
+"t": "2026-12-09T12:43+05:30"
+},
 "N:SIGMAADVANCEDSYSTEMS": {
 "t": "2026-12-08T11:47+05:30"
 },
@@ -1588,6 +1628,9 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f36fce94-4fa8-4e20-aeca-c82ad0443f0f.pdf",
 "t": "2026-12-03T11:48+05:30"
+},
+"N:VRLLOGISTICS": {
+"t": "2026-12-09T12:41+05:30"
 },
 "N:WATRANARENTALS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf",
@@ -1640,6 +1683,9 @@
 "SECMARK": {
 "t": "2026-12-07T12:14+05:30"
 },
+"SHK": {
+"t": "2026-12-09T12:43+05:30"
+},
 "SIGMAADV": {
 "t": "2026-12-08T11:47+05:30"
 },
@@ -1679,6 +1725,9 @@
 "VICTORYEV": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
 "t": "2026-12-04T19:08+05:30"
+},
+"VRLLOG": {
+"t": "2026-12-09T12:41+05:30"
 },
 "WATRANA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf",
@@ -1753,6 +1802,10 @@
 "t": "2026-12-09T09:57+05:30",
 "v": 460.9
 },
+"SHK": {
+"t": "2026-12-09T12:47+05:30",
+"v": 1944.1
+},
 "SIGMAADV": {
 "t": "2026-12-08T11:53+05:30",
 "v": 20056.5
@@ -1760,6 +1813,10 @@
 "SVPGLOB": {
 "t": "2026-12-08T20:24+05:30",
 "v": 40.5
+},
+"VRLLOG": {
+"t": "2026-12-09T12:47+05:30",
+"v": 5633.0
 },
 "ZYDUSLIFE": {
 "t": "2026-12-09T09:57+05:30",
@@ -1939,6 +1996,22 @@
 "uid": "NSE-sme-IF-218202",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218202_09122026123750_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764298_09122026123750_WEB.xml"
+},
+"NSE-sme-IF-218205": {
+"company": "Opal Luxury Time Products Limited",
+"consolidated": false,
+"filed_at": "2026-12-09T12:47:28+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "OPAL",
+"t": "2026-12-09T12:47+05:30",
+"uid": "NSE-sme-IF-218205",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218205_09122026124728_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764300_09122026124728_WEB.xml"
 }
 },
 "posted": {
@@ -5541,7 +5614,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-09T12:42+05:30",
+"t": "2026-12-09T12:47+05:30",
 "v": "INE520N01012"
 },
 "123456": {
@@ -19019,7 +19092,7 @@
 "v": 39450000
 },
 "INE520N01012": {
-"t": "2026-12-09T12:42+05:30",
+"t": "2026-12-09T12:47+05:30",
 "v": 1560000
 },
 "INE522D01027": {
