@@ -1006,6 +1006,11 @@
 "n": 6,
 "s": "failed",
 "t": "2026-12-09T13:34+05:30"
+},
+"NSE-sme-IF-218240": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-09T15:45+05:30"
 }
 },
 "first_seen": {
@@ -2315,6 +2320,22 @@
 "uid": "NSE-sme-IF-218236",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218236_09122026153921_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764355_09122026033921_WEB.xml"
+},
+"NSE-sme-IF-218240": {
+"company": "Radiowalla Network Limited",
+"consolidated": true,
+"filed_at": "2026-12-09T15:45:18+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "RADIOWALLA",
+"t": "2026-12-09T15:45+05:30",
+"uid": "NSE-sme-IF-218240",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218240_09122026154517_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764358_09122026034517_WEB.xml"
 }
 },
 "posted": {
