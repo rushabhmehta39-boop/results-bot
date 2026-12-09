@@ -1161,6 +1161,9 @@
 "BSE|542924|2026-03-31": {
 "t": "2026-12-07T14:15+05:30"
 },
+"BSE|543464|2026-09-30": {
+"t": "2026-12-09T20:25+05:30"
+},
 "BSE|543644|2026-09-30": {
 "t": "2026-12-09T18:59+05:30"
 },
@@ -2461,6 +2464,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-IFOtherthan_543464_9122026202142_IFOtherthan.xml": {
+"company": "Maruti Interior Products Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "543464",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-09T20:25+05:30",
+"uid": "BSE-IFOtherthan_543464_9122026202142_IFOtherthan.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_543464_9122026202142_IFOtherthan.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_543464_9122026202142_IFOtherthan.xml"
+},
 "BSE-Integrated_Finance_Ind_As_532430_9122026112148_IFIndAs.xml": {
 "company": "BF Utilities Ltd-$",
 "consolidated": false,
