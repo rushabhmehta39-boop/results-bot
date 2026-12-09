@@ -471,6 +471,12 @@
 "ANN-equities-106882504-AEROPLANE": {
 "t": "2026-12-09T13:23+05:30"
 },
+"ANN-equities-106882544-ABCIND": {
+"t": "2026-12-09T14:37+05:30"
+},
+"ANN-equities-106882546-AAREYDRUGS": {
+"t": "2026-12-09T14:37+05:30"
+},
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
 },
@@ -1070,9 +1076,15 @@
 }
 },
 "fresh": {
+"AAREYDRUGS": {
+"t": "2026-12-09T14:33+05:30"
+},
 "ABAN": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ABAN_08122026165334_Uplodfys.pdf",
 "t": "2026-12-08T16:56+05:30"
+},
+"ABCIND": {
+"t": "2026-12-09T14:32+05:30"
 },
 "AEROPLANE": {
 "t": "2026-12-09T13:19+05:30"
@@ -1304,6 +1316,9 @@
 "INE089A01023": {
 "t": "2026-12-07T10:34+05:30"
 },
+"INE08PH01015": {
+"t": "2026-12-09T14:32+05:30"
+},
 "INE0BTM01013": {
 "t": "2026-12-07T12:14+05:30"
 },
@@ -1350,6 +1365,9 @@
 "INE191N01012": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0985ce1f-53d6-40ea-8cf6-5c8230017cba.pdf",
 "t": "2026-12-03T19:46+05:30"
+},
+"INE198H01019": {
+"t": "2026-12-09T14:33+05:30"
 },
 "INE1QJA01015": {
 "t": "2026-12-02T16:00+05:30"
@@ -1575,9 +1593,15 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOLITHISCH_17112026125656_Reply_to_clarification_sought_24102026.pdf",
 "t": "2026-12-04T11:30+05:30"
 },
+"N:AAREYDRUGSANDPHARMACEUTICALS": {
+"t": "2026-12-09T14:33+05:30"
+},
 "N:ABANOFFSHORE": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1cdba0f6-c302-4cd7-a288-9b892994f6ca.pdf",
 "t": "2026-12-08T16:41+05:30"
+},
+"N:ABCINDUSTRIESINDIA": {
+"t": "2026-12-09T14:32+05:30"
 },
 "N:AGRITECHINDIA": {
 "t": "2026-12-03T10:59+05:30"
@@ -2022,9 +2046,17 @@
 }
 },
 "mcap": {
+"AAREYDRUGS": {
+"t": "2026-12-09T14:37+05:30",
+"v": 315.3
+},
 "ABAN": {
 "t": "2026-12-08T16:59+05:30",
 "v": 82.9
+},
+"ABCIND": {
+"t": "2026-12-09T14:37+05:30",
+"v": 362.9
 },
 "AEROPLANE": {
 "t": "2026-12-09T13:23+05:30",
