@@ -690,6 +690,10 @@
 "s": "superseded",
 "t": "2026-12-09T18:31+05:30"
 },
+"BSE-Integrated_Finance_NBFC_540268_9122026192716_IFNBFC.xml": {
+"s": "small",
+"t": "2026-12-09T21:34+05:30"
+},
 "BSE-Integrated_Finance_NBFC_542911_412202619274_IFNBFC.xml": {
 "s": "small",
 "t": "2026-12-04T20:05+05:30"
@@ -2286,10 +2290,6 @@
 "t": "2026-12-08T18:13+05:30",
 "v": 53.8
 },
-"ASMS": {
-"t": "2026-12-07T21:29+05:30",
-"v": 148.6
-},
 "BASF": {
 "t": "2026-12-09T09:57+05:30",
 "v": 13190.2
@@ -2572,22 +2572,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_NBFC_540268_9122026192716_IFNBFC.xml": {
-"company": "TruCap Finance Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "540268",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-09T19:33+05:30",
-"uid": "BSE-Integrated_Finance_NBFC_540268_9122026192716_IFNBFC.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_540268_9122026192716_IFNBFC.xml",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_540268_9122026192716_IFNBFC.xml"
 },
 "NSE-equities-IF-218187": {
 "company": "BF Utilities Limited",
@@ -11640,7 +11624,7 @@
 "v": "INE835U01027"
 },
 "540268": {
-"t": "2026-12-09T19:33+05:30",
+"t": "2026-12-09T21:34+05:30",
 "v": "INE615R01029"
 },
 "540269": {
@@ -20378,7 +20362,7 @@
 "v": 134650000
 },
 "INE615R01029": {
-"t": "2026-12-09T19:33+05:30",
+"t": "2026-12-09T21:34+05:30",
 "v": 119762000
 },
 "INE615W01011": {
