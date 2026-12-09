@@ -773,6 +773,11 @@
 "s": "superseded",
 "t": "2026-12-09T11:05+05:30"
 },
+"NSE-equities-IF-218192": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-09T11:51+05:30"
+},
 "NSE-sme-IF-217320": {
 "s": "old",
 "t": "2026-12-03T05:38+05:30"
@@ -834,6 +839,9 @@
 "BSE|532430|2026-09-30": {
 "t": "2026-12-09T11:28+05:30"
 },
+"BSE|532867|2026-09-30": {
+"t": "2026-12-09T11:50+05:30"
+},
 "BSE|542924|2025-03-31": {
 "t": "2026-12-07T15:00+05:30"
 },
@@ -860,6 +868,9 @@
 },
 "NSE|DIAMINESQ|2026-09-30": {
 "t": "2026-12-08T15:39+05:30"
+},
+"NSE|V2RETAIL|2026-09-30": {
+"t": "2026-12-09T11:50+05:30"
 }
 },
 "fresh": {
@@ -1871,6 +1882,22 @@
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532430_9122026112148_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532430_9122026112148_IFIndAs.xml"
 },
+"BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml": {
+"company": "V2 Retail Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "532867",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-09T11:50+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml": {
 "company": "Crystal Crop Protection Ltd",
 "consolidated": false,
@@ -1902,6 +1929,38 @@
 "uid": "NSE-equities-IF-218187",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218187_09122026112248_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764282_09122026112248_WEB.xml"
+},
+"NSE-equities-IF-218191": {
+"company": "V2 Retail Limited",
+"consolidated": false,
+"filed_at": "2026-12-09T11:46:23+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "V2RETAIL",
+"t": "2026-12-09T11:50+05:30",
+"uid": "NSE-equities-IF-218191",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218191_09122026114622_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764285_09122026114622_WEB.xml"
+},
+"NSE-equities-IF-218192": {
+"company": "V2 Retail Limited",
+"consolidated": true,
+"filed_at": "2026-12-09T11:47:16+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "V2RETAIL",
+"t": "2026-12-09T11:50+05:30",
+"uid": "NSE-equities-IF-218192",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218192_09122026114716_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764286_09122026114716_WEB.xml"
 }
 },
 "posted": {
