@@ -652,6 +652,10 @@
 "s": "small",
 "t": "2026-12-09T19:56+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_540696_9122026195333_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-09T20:14+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-03T19:24+05:30"
@@ -2484,22 +2488,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_540696_9122026195333_IFIndAs.xml": {
-"company": "KCD Industries India Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-06-30",
-"revised": false,
-"scrip": "540696",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-09T19:56+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_540696_9122026195333_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_540696_9122026195333_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_540696_9122026195333_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_540696_912202620111_IFIndAs.xml": {
 "company": "KCD Industries India Ltd",
@@ -11728,7 +11716,7 @@
 "v": "INE236W01016"
 },
 "540696": {
-"t": "2026-12-09T19:56+05:30",
+"t": "2026-12-09T20:14+05:30",
 "v": "INE185U01035"
 },
 "540701": {
@@ -17130,7 +17118,7 @@
 "v": 23775000
 },
 "INE185U01035": {
-"t": "2026-12-09T19:56+05:30",
+"t": "2026-12-09T20:14+05:30",
 "v": 25289000
 },
 "INE186A01019": {
