@@ -977,6 +977,14 @@
 "s": "posted",
 "t": "2026-12-09T17:05+05:30"
 },
+"NSE-equities-IF-218295": {
+"s": "posted",
+"t": "2026-12-09T18:19+05:30"
+},
+"NSE-equities-IF-218296": {
+"s": "superseded",
+"t": "2026-12-09T18:19+05:30"
+},
 "NSE-sme-IF-217320": {
 "s": "old",
 "t": "2026-12-03T05:38+05:30"
@@ -1070,6 +1078,9 @@
 "BSE|542924|2026-03-31": {
 "t": "2026-12-07T14:15+05:30"
 },
+"BSE|543669|2026-09-30": {
+"t": "2026-12-09T18:19+05:30"
+},
 "BSE|545031|2026-09-30": {
 "t": "2026-12-08T18:30+05:30"
 },
@@ -1105,6 +1116,9 @@
 },
 "NSE|JAINREC|2026-09-30": {
 "t": "2026-12-09T17:05+05:30"
+},
+"NSE|RUSTOMJEE|2026-09-30": {
+"t": "2026-12-09T18:19+05:30"
 },
 "NSE|V2RETAIL|2026-09-30": {
 "t": "2026-12-09T11:50+05:30"
@@ -1239,10 +1253,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf",
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T18:08+05:30"
-},
-"BSE:544983": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a4430d2f-d340-48cb-909f-9632a7b2bccd.pdf",
-"t": "2026-12-02T18:15+05:30"
 },
 "BSE:545031": {
 "c": 1,
@@ -1927,10 +1937,6 @@
 "c": 1,
 "t": "2026-12-08T20:22+05:30"
 },
-"N:TNASOLUTIONS": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a4430d2f-d340-48cb-909f-9632a7b2bccd.pdf",
-"t": "2026-12-02T18:15+05:30"
-},
 "N:TRUCAPFINANCE": {
 "t": "2026-12-09T16:09+05:30"
 },
@@ -2160,10 +2166,6 @@
 "t": "2026-12-08T16:42+05:30",
 "v": 82.9
 },
-"BSE:526407": {
-"t": "2026-12-07T18:17+05:30",
-"v": 191.9
-},
 "BSE:531265": {
 "t": "2026-12-08T17:44+05:30",
 "v": 9.0
@@ -2354,6 +2356,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml": {
+"company": "Keystone Realtors Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "543669",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-09T18:19+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml": {
 "company": "Crystal Crop Protection Ltd",
@@ -4266,6 +4284,14 @@
 "n": "OLECTRAGREENTECH",
 "pe": "2026-09-30",
 "t": "2026-11-09T22:43+05:30"
+},
+"INE263M01029|2026-09-30|C": {
+"b": "C",
+"mid": 1008,
+"n": "KEYSTONEREALTORS",
+"pe": "2026-09-30",
+"span": 6,
+"t": "2026-12-09T18:19+05:30"
 },
 "INE271B01025|2026-09-30|C": {
 "b": "C",
@@ -12114,6 +12140,10 @@
 "t": "2026-11-16T08:27+05:30",
 "v": "INE01EE01011"
 },
+"543669": {
+"t": "2026-12-09T18:19+05:30",
+"v": "INE263M01029"
+},
 "543670": {
 "t": "2026-11-07T22:08+05:30",
 "v": "INE343X01026"
@@ -17751,6 +17781,10 @@
 "INE263B01022": {
 "t": "2026-11-14T11:39+05:30",
 "v": 134906000
+},
+"INE263M01029": {
+"t": "2026-12-09T18:19+05:30",
+"v": 126320000
 },
 "INE263W01010": {
 "t": "2026-11-06T23:15+05:30",
