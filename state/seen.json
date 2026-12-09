@@ -506,6 +506,9 @@
 "ANN-equities-106882745-SANWARIA": {
 "t": "2026-12-09T17:28+05:30"
 },
+"ANN-equities-106882947-MADHUCON": {
+"t": "2026-12-09T19:22+05:30"
+},
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
 },
@@ -1000,6 +1003,14 @@
 "s": "posted",
 "t": "2026-12-09T18:59+05:30"
 },
+"NSE-equities-IF-218330": {
+"s": "dup",
+"t": "2026-12-09T19:22+05:30"
+},
+"NSE-equities-IF-218332": {
+"s": "superseded",
+"t": "2026-12-09T19:22+05:30"
+},
 "NSE-sme-IF-217320": {
 "s": "old",
 "t": "2026-12-03T05:38+05:30"
@@ -1074,6 +1085,14 @@
 "NSE-sme-IF-218320": {
 "s": "dup",
 "t": "2026-12-09T18:59+05:30"
+},
+"NSE-sme-IF-218330": {
+"s": "dup",
+"t": "2026-12-09T19:22+05:30"
+},
+"NSE-sme-IF-218332": {
+"s": "superseded",
+"t": "2026-12-09T19:22+05:30"
 }
 },
 "first_seen": {
@@ -1506,6 +1525,10 @@
 "INE373A01013": {
 "t": "2026-12-09T09:47+05:30"
 },
+"INE378D01032": {
+"c": 1,
+"t": "2026-12-09T19:19+05:30"
+},
 "INE421A01028": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1cdba0f6-c302-4cd7-a288-9b892994f6ca.pdf",
 "t": "2026-12-08T16:56+05:30"
@@ -1650,6 +1673,10 @@
 },
 "LRRPL": {
 "t": "2026-12-08T08:20+05:30"
+},
+"MADHUCON": {
+"c": 1,
+"t": "2026-12-09T19:19+05:30"
 },
 "MANBA": {
 "t": "2026-12-07T10:29+05:30"
@@ -1830,6 +1857,10 @@
 },
 "N:LEADRECLAIMANDRUBBERPRODUCTS": {
 "t": "2026-12-08T08:20+05:30"
+},
+"N:MADHUCONPROJECTS": {
+"c": 1,
+"t": "2026-12-09T19:19+05:30"
 },
 "N:MANBAFINANCE": {
 "t": "2026-12-07T10:29+05:30"
@@ -2247,6 +2278,10 @@
 "t": "2026-12-09T12:59+05:30",
 "v": 9465.7
 },
+"MADHUCON": {
+"t": "2026-12-09T19:22+05:30",
+"v": 31.0
+},
 "MERCURYEV": {
 "t": "2026-12-09T12:59+05:30",
 "v": 668.3
@@ -2413,6 +2448,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_543644_9122026191450_IFIndAs.xml": {
+"company": "Infobeans Technologies Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "543644",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-09T19:22+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_543644_9122026191450_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543644_9122026191450_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543644_9122026191450_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml": {
 "company": "Keystone Realtors Ltd",
