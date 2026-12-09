@@ -989,6 +989,14 @@
 "s": "superseded",
 "t": "2026-12-09T18:19+05:30"
 },
+"NSE-equities-IF-218318": {
+"s": "superseded",
+"t": "2026-12-09T18:59+05:30"
+},
+"NSE-equities-IF-218320": {
+"s": "posted",
+"t": "2026-12-09T18:59+05:30"
+},
 "NSE-sme-IF-217320": {
 "s": "old",
 "t": "2026-12-03T05:38+05:30"
@@ -1055,6 +1063,14 @@
 "NSE-sme-IF-218240": {
 "s": "small",
 "t": "2026-12-09T16:02+05:30"
+},
+"NSE-sme-IF-218318": {
+"s": "superseded",
+"t": "2026-12-09T18:59+05:30"
+},
+"NSE-sme-IF-218320": {
+"s": "dup",
+"t": "2026-12-09T18:59+05:30"
 }
 },
 "first_seen": {
@@ -1082,6 +1098,9 @@
 "BSE|542924|2026-03-31": {
 "t": "2026-12-07T14:15+05:30"
 },
+"BSE|543644|2026-09-30": {
+"t": "2026-12-09T18:59+05:30"
+},
 "BSE|543669|2026-09-30": {
 "t": "2026-12-09T18:19+05:30"
 },
@@ -1090,6 +1109,9 @@
 },
 "NSE SME|FWSTC|2026-09-30": {
 "t": "2026-12-08T19:21+05:30"
+},
+"NSE SME|INFOBEAN|2026-09-30": {
+"t": "2026-12-09T18:59+05:30"
 },
 "NSE SME|OPAL|2025-03-31": {
 "t": "2026-12-09T12:07+05:30"
@@ -1117,6 +1139,9 @@
 },
 "NSE|DIAMINESQ|2026-09-30": {
 "t": "2026-12-08T15:39+05:30"
+},
+"NSE|INFOBEAN|2026-09-30": {
+"t": "2026-12-09T18:59+05:30"
 },
 "NSE|JAINREC|2026-09-30": {
 "t": "2026-12-09T17:05+05:30"
@@ -2360,6 +2385,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml": {
+"company": "Infobeans Technologies Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "543644",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-09T18:59+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml": {
 "company": "Keystone Realtors Ltd",
@@ -4524,6 +4565,13 @@
 "n": "ZFCOMMERCIALVEHICLECONTROLSYSTEMSINDIA",
 "pe": "2026-09-30",
 "t": "2026-11-13T18:31+05:30"
+},
+"INE344S01016|2026-09-30|C": {
+"b": "C",
+"mid": 1009,
+"n": "INFOBEANSTECHNO",
+"pe": "2026-09-30",
+"t": "2026-12-09T18:59+05:30"
 },
 "INE345A01011|2026-09-30|C": {
 "b": "C",
@@ -12104,6 +12152,10 @@
 "t": "2026-11-23T08:04+05:30",
 "v": "INE0KY201021"
 },
+"543644": {
+"t": "2026-12-09T18:59+05:30",
+"v": "INE344S01016"
+},
 "543645": {
 "t": "2026-11-06T22:39+05:30",
 "v": "INE05X901010"
@@ -18365,6 +18417,10 @@
 "INE344I01017": {
 "t": "2026-11-14T13:35+05:30",
 "v": 6061000
+},
+"INE344S01016": {
+"t": "2026-12-09T18:59+05:30",
+"v": 96974800
 },
 "INE344X01016": {
 "t": "2026-11-14T18:14+05:30",
