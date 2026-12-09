@@ -765,6 +765,11 @@
 "s": "old",
 "t": "2026-12-09T05:34+05:30"
 },
+"NSE-equities-IF-218177": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-09T10:54+05:30"
+},
 "NSE-sme-IF-217320": {
 "s": "old",
 "t": "2026-12-03T05:38+05:30"
@@ -817,6 +822,9 @@
 "BSE|500371|2026-09-30": {
 "t": "2026-12-08T17:49+05:30"
 },
+"BSE|523204|2026-09-30": {
+"t": "2026-12-09T10:54+05:30"
+},
 "BSE|526407|2026-06-30": {
 "t": "2026-12-07T19:25+05:30"
 },
@@ -834,6 +842,9 @@
 },
 "NSE SME|WATRANA|2026-09-30": {
 "t": "2026-12-08T19:27+05:30"
+},
+"NSE|ABAN|2026-09-30": {
+"t": "2026-12-09T10:54+05:30"
 },
 "NSE|CRYSTALCP|2026-09-30": {
 "t": "2026-12-08T18:30+05:30"
@@ -1831,6 +1842,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.xml": {
+"company": "Aban Offshore Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "523204",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-09T10:54+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml": {
 "company": "Crystal Crop Protection Ltd",
 "consolidated": false,
@@ -1846,6 +1873,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml"
+},
+"NSE-equities-IF-218177": {
+"company": "Aban Offshore Limited",
+"consolidated": true,
+"filed_at": "2026-12-09T10:53:03+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "ABAN",
+"t": "2026-12-09T10:54+05:30",
+"uid": "NSE-equities-IF-218177",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218177_09122026105302_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764272_09122026105302_WEB.xml"
+},
+"NSE-equities-IF-218178": {
+"company": "Aban Offshore Limited",
+"consolidated": false,
+"filed_at": "2026-12-09T10:53:10+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "ABAN",
+"t": "2026-12-09T10:54+05:30",
+"uid": "NSE-equities-IF-218178",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218178_09122026105310_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764273_09122026105310_WEB.xml"
 }
 },
 "posted": {
