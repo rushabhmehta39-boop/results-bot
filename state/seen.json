@@ -578,6 +578,9 @@
 "ANN-sme-106882749-UTKAL": {
 "t": "2026-12-09T17:33+05:30"
 },
+"BANN-15a28860-56f5-4e1e-a431-6d74b517f59d": {
+"t": "2026-12-09T19:10+05:30"
+},
 "BANN-1b9d98f4-4e90-47ef-92be-9edf66a09e57": {
 "t": "2026-12-08T17:44+05:30"
 },
@@ -1274,6 +1277,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7ed726b-599a-4fbc-b580-c5574e0c44d6.pdf",
 "t": "2026-12-05T13:33+05:30"
 },
+"BSE:543464": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a8ac79b-9473-4452-bab1-0f86c4119353.pdf",
+"t": "2026-12-09T19:10+05:30"
+},
 "BSE:544686": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e58f6d6e-7ac0-47ae-8d09-8d04338e5f66.pdf",
 "t": "2026-12-09T17:25+05:30"
@@ -1826,6 +1834,11 @@
 "N:MANBAFINANCE": {
 "t": "2026-12-07T10:29+05:30"
 },
+"N:MARUTIINTERIORPRODUCTS": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a8ac79b-9473-4452-bab1-0f86c4119353.pdf",
+"t": "2026-12-09T19:10+05:30"
+},
 "N:MELSTARINFORMATIONTECHNOLOGIES": {
 "t": "2026-12-03T11:00+05:30"
 },
@@ -2193,6 +2206,10 @@
 "BSE:531265": {
 "t": "2026-12-08T17:44+05:30",
 "v": 9.0
+},
+"BSE:543464": {
+"t": "2026-12-09T19:10+05:30",
+"v": 197.2
 },
 "BSE:544686": {
 "t": "2026-12-09T17:28+05:30",
