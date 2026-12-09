@@ -78,6 +78,27 @@
 "n": "ZYDUSLIFESCIENCES",
 "t": "2026-12-09T09:57+05:30"
 },
+"INE0HLU01028": {
+"d": "2026-12-09",
+"mcap": 1733.0,
+"mid": 1001,
+"n": "ONEMOBIKWIKSYSTEMS",
+"t": "2026-12-09T12:59+05:30"
+},
+"INE0YD401026": {
+"d": "2026-12-09",
+"mcap": 9465.7,
+"mid": 1002,
+"n": "JAINRESOURCERECYCLING",
+"t": "2026-12-09T12:59+05:30"
+},
+"INE16NZ01023": {
+"d": "2026-12-09",
+"mcap": 7477.6,
+"mid": 1000,
+"n": "ORKLAINDIA",
+"t": "2026-12-09T12:59+05:30"
+},
 "INE227W01023": {
 "d": "2026-12-07",
 "mcap": 7196.0,
@@ -182,6 +203,27 @@
 "mid": 973,
 "n": "INFOBEANSTECHNOLOGIES",
 "t": "2026-12-07T10:31+05:30"
+},
+"JAINREC": {
+"d": "2026-12-09",
+"mcap": 9465.7,
+"mid": 1002,
+"n": "JAINRESOURCERECYCLING",
+"t": "2026-12-09T12:59+05:30"
+},
+"MOBIKWIK": {
+"d": "2026-12-09",
+"mcap": 1733.0,
+"mid": 1001,
+"n": "ONEMOBIKWIKSYSTEMS",
+"t": "2026-12-09T12:59+05:30"
+},
+"ORKLAINDIA": {
+"d": "2026-12-09",
+"mcap": 7477.6,
+"mid": 1000,
+"n": "ORKLAINDIA",
+"t": "2026-12-09T12:59+05:30"
 },
 "PFS": {
 "d": "2026-12-07",
@@ -354,6 +396,21 @@
 "ANN-equities-106882447-RUSTOMJEE": {
 "t": "2026-12-09T12:53+05:30"
 },
+"ANN-equities-106882451-ORKLAINDIA": {
+"t": "2026-12-09T12:59+05:30"
+},
+"ANN-equities-106882454-MOBIKWIK": {
+"t": "2026-12-09T12:59+05:30"
+},
+"ANN-equities-106882456-MERCURYEV": {
+"t": "2026-12-09T12:59+05:30"
+},
+"ANN-equities-106882457-JAINREC": {
+"t": "2026-12-09T12:59+05:30"
+},
+"ANN-equities-106882481-ZEELEARN": {
+"t": "2026-12-09T12:59+05:30"
+},
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
 },
@@ -452,6 +509,10 @@
 "BSE-Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-03T21:47+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-09T12:59+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_523782_5122026171524_IFIndAs.xml": {
 "s": "small",
@@ -886,14 +947,14 @@
 "t": "2026-12-08T21:33+05:30"
 },
 "NSE-sme-IF-218194": {
-"n": 3,
+"n": 4,
 "s": "retry_mcap",
-"t": "2026-12-09T12:53+05:30"
+"t": "2026-12-09T12:59+05:30"
 },
 "NSE-sme-IF-218202": {
-"n": 1,
+"n": 2,
 "s": "retry",
-"t": "2026-12-09T12:53+05:30"
+"t": "2026-12-09T12:59+05:30"
 }
 },
 "first_seen": {
@@ -1172,9 +1233,15 @@
 "INE0BTM01013": {
 "t": "2026-12-07T12:14+05:30"
 },
+"INE0HLU01028": {
+"t": "2026-12-09T12:54+05:30"
+},
 "INE0ITO01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ESSEN_06112026144050_Clarification.pdf",
 "t": "2026-12-04T11:23+05:30"
+},
+"INE0YD401026": {
+"t": "2026-12-09T12:56+05:30"
 },
 "INE101P01016": {
 "c": 1,
@@ -1195,6 +1262,9 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9251307e-d0df-4c52-b598-c26e39d73f9b.pdf",
 "t": "2026-12-04T19:26+05:30"
+},
+"INE16NZ01023": {
+"t": "2026-12-09T12:53+05:30"
 },
 "INE187A01017": {
 "c": 1,
@@ -1308,6 +1378,9 @@
 "INE560K01014": {
 "t": "2026-12-07T12:11+05:30"
 },
+"INE565L01011": {
+"t": "2026-12-09T12:58+05:30"
+},
 "INE591D01014": {
 "t": "2026-12-07T12:15+05:30"
 },
@@ -1326,6 +1399,9 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f36fce94-4fa8-4e20-aeca-c82ad0443f0f.pdf",
 "t": "2026-12-03T11:48+05:30"
+},
+"INE763M01028": {
+"t": "2026-12-09T12:55+05:30"
 },
 "INE773I01017": {
 "t": "2026-12-03T11:03+05:30"
@@ -1374,6 +1450,9 @@
 "INFOBEAN": {
 "t": "2026-12-07T10:31+05:30"
 },
+"JAINREC": {
+"t": "2026-12-09T12:56+05:30"
+},
 "JBFIND": {
 "c": 1,
 "t": "2026-12-07T12:33+05:30"
@@ -1396,6 +1475,12 @@
 },
 "MELSTAR": {
 "t": "2026-12-03T11:00+05:30"
+},
+"MERCURYEV": {
+"t": "2026-12-09T12:55+05:30"
+},
+"MOBIKWIK": {
+"t": "2026-12-09T12:54+05:30"
 },
 "MONOLITH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOLITHISCH_17112026125656_Reply_to_clarification_sought_24102026.pdf",
@@ -1516,6 +1601,9 @@
 "N:INFOBEANSTECHNOLOGIES": {
 "t": "2026-12-07T10:31+05:30"
 },
+"N:JAINRESOURCERECYCLING": {
+"t": "2026-12-09T12:56+05:30"
+},
 "N:JBFINDUSTRIES": {
 "c": 1,
 "t": "2026-12-07T12:33+05:30"
@@ -1550,6 +1638,9 @@
 "N:MELSTARINFORMATIONTECHNOLOGIES": {
 "t": "2026-12-03T11:00+05:30"
 },
+"N:MERCURYEVTECH": {
+"t": "2026-12-09T12:55+05:30"
+},
 "N:MILESTONEFURNITURE": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7289ee8c-f12f-49cc-8575-87dacf1a782f.pdf",
 "t": "2026-12-07T11:41+05:30"
@@ -1569,9 +1660,15 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
 "t": "2026-12-03T15:46+05:30"
 },
+"N:ONEMOBIKWIKSYSTEMS": {
+"t": "2026-12-09T12:54+05:30"
+},
 "N:OPALLUXURYTIMEPRODUCTS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/OPAL_08122026114512_Outcome_of_financial_Opal.pdf",
 "t": "2026-12-07T18:32+05:30"
+},
+"N:ORKLAINDIA": {
+"t": "2026-12-09T12:53+05:30"
 },
 "N:PARAMOUNTCOMMUNICATIONS": {
 "c": 1,
@@ -1695,6 +1792,9 @@
 "N:WOMANCART": {
 "t": "2026-12-07T12:18+05:30"
 },
+"N:ZEELEARN": {
+"t": "2026-12-09T12:58+05:30"
+},
 "N:ZYDUSLIFESCIENCES": {
 "t": "2026-12-09T09:46+05:30"
 },
@@ -1708,6 +1808,9 @@
 "OPAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/OPAL_08122026114512_Outcome_of_financial_Opal.pdf",
 "t": "2026-12-07T18:32+05:30"
+},
+"ORKLAINDIA": {
+"t": "2026-12-09T12:53+05:30"
 },
 "PARACABLES": {
 "c": 1,
@@ -1804,6 +1907,9 @@
 "WOMANCART": {
 "t": "2026-12-07T12:18+05:30"
 },
+"ZEELEARN": {
+"t": "2026-12-09T12:58+05:30"
+},
 "ZYDUSLIFE": {
 "t": "2026-12-09T09:46+05:30"
 }
@@ -1869,6 +1975,22 @@
 "t": "2026-12-09T09:57+05:30",
 "v": 460.9
 },
+"JAINREC": {
+"t": "2026-12-09T12:59+05:30",
+"v": 9465.7
+},
+"MERCURYEV": {
+"t": "2026-12-09T12:59+05:30",
+"v": 668.3
+},
+"MOBIKWIK": {
+"t": "2026-12-09T12:59+05:30",
+"v": 1733.0
+},
+"ORKLAINDIA": {
+"t": "2026-12-09T12:59+05:30",
+"v": 7477.6
+},
 "RUSTOMJEE": {
 "t": "2026-12-09T12:53+05:30",
 "v": 4718.1
@@ -1892,6 +2014,10 @@
 "VRLLOG": {
 "t": "2026-12-09T12:47+05:30",
 "v": 5633.0
+},
+"ZEELEARN": {
+"t": "2026-12-09T12:59+05:30",
+"v": 194.2
 },
 "ZYDUSLIFE": {
 "t": "2026-12-09T09:57+05:30",
@@ -1960,22 +2086,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.xml": {
-"company": "Aban Offshore Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "523204",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-09T10:54+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_532430_9122026112148_IFIndAs.xml": {
 "company": "BF Utilities Ltd-$",
 "consolidated": false,
@@ -5689,7 +5799,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-09T12:53+05:30",
+"t": "2026-12-09T12:59+05:30",
 "v": "INE520N01012"
 },
 "123456": {
@@ -7829,7 +7939,7 @@
 "v": "INE00FM01013"
 },
 "523204": {
-"t": "2026-12-09T11:05+05:30",
+"t": "2026-12-09T12:59+05:30",
 "v": "INE421A01028"
 },
 "523209": {
@@ -18579,7 +18689,7 @@
 "v": 313707000
 },
 "INE421A01028": {
-"t": "2026-12-09T11:05+05:30",
+"t": "2026-12-09T12:59+05:30",
 "v": 58365000
 },
 "INE421C01016": {
@@ -19167,7 +19277,7 @@
 "v": 39450000
 },
 "INE520N01012": {
-"t": "2026-12-09T12:53+05:30",
+"t": "2026-12-09T12:59+05:30",
 "v": 1560000
 },
 "INE522D01027": {
