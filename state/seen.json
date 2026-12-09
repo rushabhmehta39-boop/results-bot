@@ -773,10 +773,13 @@
 "s": "superseded",
 "t": "2026-12-09T11:05+05:30"
 },
+"NSE-equities-IF-218191": {
+"s": "superseded",
+"t": "2026-12-09T12:08+05:30"
+},
 "NSE-equities-IF-218192": {
-"n": 3,
-"s": "retry",
-"t": "2026-12-09T12:02+05:30"
+"s": "posted",
+"t": "2026-12-09T12:08+05:30"
 },
 "NSE-sme-IF-217320": {
 "s": "old",
@@ -853,6 +856,9 @@
 },
 "NSE SME|FWSTC|2026-09-30": {
 "t": "2026-12-08T19:21+05:30"
+},
+"NSE SME|OPAL|2025-03-31": {
+"t": "2026-12-09T12:07+05:30"
 },
 "NSE SME|WATRANA|2026-09-30": {
 "t": "2026-12-08T19:27+05:30"
@@ -1930,37 +1936,21 @@
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218187_09122026112248_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764282_09122026112248_WEB.xml"
 },
-"NSE-equities-IF-218191": {
-"company": "V2 Retail Limited",
+"NSE-sme-IF-218194": {
+"company": "Opal Luxury Time Products Limited",
 "consolidated": false,
-"filed_at": "2026-12-09T11:46:23+05:30",
-"index": "equities",
+"filed_at": "2026-12-09T12:04:11+05:30",
+"index": "sme",
 "isin": null,
-"period_end": "2026-09-30",
-"revised": true,
+"period_end": "2025-03-31",
+"revised": false,
 "scrip": "",
-"source": "NSE",
-"symbol": "V2RETAIL",
-"t": "2026-12-09T11:50+05:30",
-"uid": "NSE-equities-IF-218191",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218191_09122026114622_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764285_09122026114622_WEB.xml"
-},
-"NSE-equities-IF-218192": {
-"company": "V2 Retail Limited",
-"consolidated": true,
-"filed_at": "2026-12-09T11:47:16+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "V2RETAIL",
-"t": "2026-12-09T11:50+05:30",
-"uid": "NSE-equities-IF-218192",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218192_09122026114716_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764286_09122026114716_WEB.xml"
+"source": "NSE SME",
+"symbol": "OPAL",
+"t": "2026-12-09T12:07+05:30",
+"uid": "NSE-sme-IF-218194",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218194_09122026120409_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764289_09122026120409_WEB.xml"
 }
 },
 "posted": {
@@ -5375,6 +5365,13 @@
 "n": "PREV",
 "pe": "2026-09-30",
 "t": "2026-11-14T20:33+05:30"
+},
+"INE945H01021|2026-09-30|C": {
+"b": "C",
+"mid": 996,
+"n": "V2RETAIL",
+"pe": "2026-09-30",
+"t": "2026-12-09T12:08+05:30"
 },
 "INE947A01014|2026-09-30|C": {
 "b": "C",
@@ -9846,6 +9843,10 @@
 "532855": {
 "t": "2026-11-13T19:17+05:30",
 "v": "INE928H01019"
+},
+"532867": {
+"t": "2026-12-09T12:08+05:30",
+"v": "INE945H01021"
 },
 "532869": {
 "t": "2026-11-16T08:25+05:30",
@@ -21680,6 +21681,10 @@
 "INE945F01025": {
 "t": "2026-11-14T20:31+05:30",
 "v": 200970000
+},
+"INE945H01021": {
+"t": "2026-12-09T12:08+05:30",
+"v": 364638000
 },
 "INE945J01027": {
 "t": "2026-11-13T18:19+05:30",
