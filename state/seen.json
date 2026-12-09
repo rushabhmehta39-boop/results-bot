@@ -766,9 +766,12 @@
 "t": "2026-12-09T05:34+05:30"
 },
 "NSE-equities-IF-218177": {
-"n": 2,
-"s": "retry",
-"t": "2026-12-09T11:00+05:30"
+"s": "small",
+"t": "2026-12-09T11:05+05:30"
+},
+"NSE-equities-IF-218178": {
+"s": "superseded",
+"t": "2026-12-09T11:05+05:30"
 },
 "NSE-sme-IF-217320": {
 "s": "old",
@@ -1731,14 +1734,6 @@
 "t": "2026-12-08T18:30+05:30",
 "v": 4194.5
 },
-"CLEAN": {
-"t": "2026-12-07T11:05+05:30",
-"v": 7196.0
-},
-"COALINDIA": {
-"t": "2026-12-07T11:05+05:30",
-"v": 240346.4
-},
 "DIAMINESQ": {
 "t": "2026-12-07T12:18+05:30",
 "v": 226.5
@@ -1873,38 +1868,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml"
-},
-"NSE-equities-IF-218177": {
-"company": "Aban Offshore Limited",
-"consolidated": true,
-"filed_at": "2026-12-09T10:53:03+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "ABAN",
-"t": "2026-12-09T10:54+05:30",
-"uid": "NSE-equities-IF-218177",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218177_09122026105302_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764272_09122026105302_WEB.xml"
-},
-"NSE-equities-IF-218178": {
-"company": "Aban Offshore Limited",
-"consolidated": false,
-"filed_at": "2026-12-09T10:53:10+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "ABAN",
-"t": "2026-12-09T10:54+05:30",
-"uid": "NSE-equities-IF-218178",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218178_09122026105310_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764273_09122026105310_WEB.xml"
 }
 },
 "posted": {
@@ -7638,6 +7601,10 @@
 "523186": {
 "t": "2026-11-13T21:29+05:30",
 "v": "INE00FM01013"
+},
+"523204": {
+"t": "2026-12-09T11:05+05:30",
+"v": "INE421A01028"
 },
 "523209": {
 "t": "2026-11-13T17:26+05:30",
@@ -18380,6 +18347,10 @@
 "INE419M01035": {
 "t": "2026-11-12T17:55+05:30",
 "v": 313707000
+},
+"INE421A01028": {
+"t": "2026-12-09T11:05+05:30",
+"v": 58365000
 },
 "INE421C01016": {
 "t": "2026-11-14T17:37+05:30",
