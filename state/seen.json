@@ -587,6 +587,9 @@
 "BANN-1b9d98f4-4e90-47ef-92be-9edf66a09e57": {
 "t": "2026-12-08T17:44+05:30"
 },
+"BANN-1e4d60ff-1899-4b7f-be6d-533b656439b4": {
+"t": "2026-12-09T19:27+05:30"
+},
 "BANN-3db7e7fc-3c33-493c-8e6d-ca72833c1306": {
 "t": "2026-12-08T16:42+05:30"
 },
@@ -1114,6 +1117,9 @@
 "BSE|532867|2026-09-30": {
 "t": "2026-12-09T11:50+05:30"
 },
+"BSE|540696|2026-03-31": {
+"t": "2026-12-09T19:27+05:30"
+},
 "BSE|542924|2025-03-31": {
 "t": "2026-12-07T15:00+05:30"
 },
@@ -1282,6 +1288,10 @@
 "BSE:532694": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
 "t": "2026-12-03T16:18+05:30"
+},
+"BSE:540696": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4cde10a6-be3b-410b-8033-0eddf1fb8260.pdf",
+"t": "2026-12-09T19:22+05:30"
 },
 "BSE:541337": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7289ee8c-f12f-49cc-8575-87dacf1a782f.pdf",
@@ -1852,6 +1862,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccbfe0c1-070b-4010-8b0b-904bc898ee64.pdf",
 "t": "2026-12-04T19:10+05:30"
 },
+"N:KCDINDUSTRIESINDIA": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4cde10a6-be3b-410b-8033-0eddf1fb8260.pdf",
+"t": "2026-12-09T19:22+05:30"
+},
 "N:KEYSTONEREALTORS": {
 "t": "2026-12-09T12:52+05:30"
 },
@@ -2238,6 +2252,10 @@
 "t": "2026-12-08T17:44+05:30",
 "v": 9.0
 },
+"BSE:540696": {
+"t": "2026-12-09T19:27+05:30",
+"v": 6.5
+},
 "BSE:543464": {
 "t": "2026-12-09T19:10+05:30",
 "v": 197.2
@@ -2432,6 +2450,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_540696_9122026192433_IFIndAs.xml": {
+"company": "KCD Industries India Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "540696",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-09T19:27+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_540696_9122026192433_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_540696_9122026192433_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_540696_9122026192433_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml": {
 "company": "Infobeans Technologies Ltd",
