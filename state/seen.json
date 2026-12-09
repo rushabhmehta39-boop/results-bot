@@ -120,6 +120,13 @@
 "n": "ESDSSOFTWARESOLUTION",
 "t": "2026-12-09T13:05+05:30"
 },
+"INE0H9F01037": {
+"d": "2026-12-09",
+"mcap": 2090.3,
+"mid": 1006,
+"n": "SAIPARENTERALS",
+"t": "2026-12-09T16:02+05:30"
+},
 "INE0HLU01028": {
 "d": "2026-12-09",
 "mcap": 1733.0,
@@ -280,6 +287,13 @@
 "mid": 999,
 "n": "KEYSTONEREALTORS",
 "t": "2026-12-09T12:53+05:30"
+},
+"SAIPARENT": {
+"d": "2026-12-09",
+"mcap": 2090.3,
+"mid": 1006,
+"n": "SAIPARENTERALS",
+"t": "2026-12-09T16:02+05:30"
 },
 "SHK": {
 "d": "2026-12-09",
@@ -476,6 +490,12 @@
 },
 "ANN-equities-106882546-AAREYDRUGS": {
 "t": "2026-12-09T14:37+05:30"
+},
+"ANN-equities-106882617-SAIPARENT": {
+"t": "2026-12-09T16:02+05:30"
+},
+"ANN-equities-106882623-BILVYAPAR": {
+"t": "2026-12-09T16:02+05:30"
 },
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
@@ -1007,10 +1027,13 @@
 "s": "failed",
 "t": "2026-12-09T13:34+05:30"
 },
+"NSE-sme-IF-218236": {
+"s": "superseded",
+"t": "2026-12-09T16:02+05:30"
+},
 "NSE-sme-IF-218240": {
-"n": 3,
-"s": "retry",
-"t": "2026-12-09T15:57+05:30"
+"s": "small",
+"t": "2026-12-09T16:02+05:30"
 }
 },
 "first_seen": {
@@ -1118,6 +1141,9 @@
 "BFUTILITIE": {
 "c": 1,
 "t": "2026-12-09T10:05+05:30"
+},
+"BILVYAPAR": {
+"t": "2026-12-09T16:01+05:30"
 },
 "BKMINDST": {
 "c": 1,
@@ -1325,6 +1351,9 @@
 "INE0DRI01029": {
 "t": "2026-12-09T13:05+05:30"
 },
+"INE0H9F01037": {
+"t": "2026-12-09T15:56+05:30"
+},
 "INE0HLU01028": {
 "t": "2026-12-09T12:54+05:30"
 },
@@ -1368,9 +1397,6 @@
 },
 "INE198H01019": {
 "t": "2026-12-09T14:33+05:30"
-},
-"INE1QJA01015": {
-"t": "2026-12-02T16:00+05:30"
 },
 "INE211501023": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
@@ -1837,6 +1863,9 @@
 "c": 1,
 "t": "2026-12-07T12:34+05:30"
 },
+"N:SAIPARENTERALS": {
+"t": "2026-12-09T15:56+05:30"
+},
 "N:SAJHOTELS": {
 "t": "2026-12-07T12:13+05:30"
 },
@@ -1889,9 +1918,6 @@
 "N:SVPGLOBALTEXTILES": {
 "c": 1,
 "t": "2026-12-08T20:22+05:30"
-},
-"N:SWASTIKAINFRA": {
-"t": "2026-12-02T16:00+05:30"
 },
 "N:TNASOLUTIONS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a4430d2f-d340-48cb-909f-9632a7b2bccd.pdf",
@@ -1969,6 +1995,9 @@
 "c": 1,
 "t": "2026-12-07T12:34+05:30"
 },
+"SAIPARENT": {
+"t": "2026-12-09T15:56+05:30"
+},
 "SAJHOTELS": {
 "t": "2026-12-07T12:13+05:30"
 },
@@ -2013,9 +2042,6 @@
 "SVPGLOB": {
 "c": 1,
 "t": "2026-12-08T20:22+05:30"
-},
-"SWASTIKAIN": {
-"t": "2026-12-02T16:00+05:30"
 },
 "UNIECOM": {
 "t": "2026-12-07T10:25+05:30"
@@ -2081,6 +2107,10 @@
 "BFUTILITIE": {
 "t": "2026-12-09T10:09+05:30",
 "v": 1749.3
+},
+"BILVYAPAR": {
+"t": "2026-12-09T16:02+05:30",
+"v": 12.6
 },
 "BLBLIMITED": {
 "t": "2026-12-09T13:17+05:30",
@@ -2149,6 +2179,10 @@
 "RUSTOMJEE": {
 "t": "2026-12-09T12:53+05:30",
 "v": 4718.1
+},
+"SAIPARENT": {
+"t": "2026-12-09T16:02+05:30",
+"v": 2090.3
 },
 "SHANKARA": {
 "t": "2026-12-09T12:53+05:30",
@@ -2304,38 +2338,6 @@
 "uid": "NSE-equities-IF-218187",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218187_09122026112248_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764282_09122026112248_WEB.xml"
-},
-"NSE-sme-IF-218236": {
-"company": "Radiowalla Network Limited",
-"consolidated": false,
-"filed_at": "2026-12-09T15:39:21+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "RADIOWALLA",
-"t": "2026-12-09T15:39+05:30",
-"uid": "NSE-sme-IF-218236",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218236_09122026153921_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764355_09122026033921_WEB.xml"
-},
-"NSE-sme-IF-218240": {
-"company": "Radiowalla Network Limited",
-"consolidated": true,
-"filed_at": "2026-12-09T15:45:18+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "RADIOWALLA",
-"t": "2026-12-09T15:45+05:30",
-"uid": "NSE-sme-IF-218240",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218240_09122026154517_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764358_09122026034517_WEB.xml"
 }
 },
 "posted": {
@@ -5938,8 +5940,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-09T13:34+05:30",
-"v": "INE520N01012"
+"t": "2026-12-09T16:02+05:30",
+"v": "INE430U01019"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -18878,6 +18880,10 @@
 "INE430N01022": {
 "t": "2026-11-14T19:22+05:30",
 "v": 217827500
+},
+"INE430U01019": {
+"t": "2026-12-09T16:02+05:30",
+"v": 7048200
 },
 "INE431C01023": {
 "t": "2026-11-13T21:49+05:30",
