@@ -1,5 +1,12 @@
 {
 "alerts": {
+"AEROPLANE": {
+"d": "2026-12-09",
+"mcap": 2801.6,
+"mid": 1005,
+"n": "AMIRCHANDJAGDISHKUMAREXPORTS",
+"t": "2026-12-09T13:23+05:30"
+},
 "BASF": {
 "d": "2026-12-09",
 "mcap": 13190.2,
@@ -98,6 +105,13 @@
 "mid": 991,
 "n": "ZYDUSLIFESCIENCES",
 "t": "2026-12-09T09:57+05:30"
+},
+"INE05TO01019": {
+"d": "2026-12-09",
+"mcap": 2801.6,
+"mid": 1005,
+"n": "AMIRCHANDJAGDISHKUMAREXPORTS",
+"t": "2026-12-09T13:23+05:30"
 },
 "INE0DRI01029": {
 "d": "2026-12-09",
@@ -453,6 +467,9 @@
 },
 "ANN-equities-106882497-BLBLIMITED": {
 "t": "2026-12-09T13:17+05:30"
+},
+"ANN-equities-106882504-AEROPLANE": {
+"t": "2026-12-09T13:23+05:30"
 },
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
@@ -987,14 +1004,14 @@
 "t": "2026-12-09T13:11+05:30"
 },
 "NSE-sme-IF-218202": {
-"n": 5,
-"s": "retry_mcap",
-"t": "2026-12-09T13:17+05:30"
+"n": 6,
+"s": "failed",
+"t": "2026-12-09T13:23+05:30"
 },
 "NSE-sme-IF-218205": {
-"n": 3,
+"n": 4,
 "s": "retry_mcap",
-"t": "2026-12-09T13:17+05:30"
+"t": "2026-12-09T13:23+05:30"
 }
 },
 "first_seen": {
@@ -1060,6 +1077,9 @@
 "ABAN": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ABAN_08122026165334_Uplodfys.pdf",
 "t": "2026-12-08T16:56+05:30"
+},
+"AEROPLANE": {
+"t": "2026-12-09T13:19+05:30"
 },
 "AFIL": {
 "t": "2026-12-07T11:01+05:30"
@@ -1268,6 +1288,9 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f2148f4-958f-457b-9b97-62ebbf776ebb.pdf",
 "t": "2026-12-02T19:05+05:30"
+},
+"INE05TO01019": {
+"t": "2026-12-09T13:19+05:30"
 },
 "INE071A01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf802d53-4321-450b-b5b8-d07edc2054c6.pdf",
@@ -1572,6 +1595,9 @@
 },
 "N:ALKALIMETALS": {
 "t": "2026-12-03T11:03+05:30"
+},
+"N:AMIRCHANDJAGDISHKUMAREXPORTS": {
+"t": "2026-12-09T13:19+05:30"
 },
 "N:ANSALPROPERTIESANDINFRASTRUCTURE": {
 "c": 1,
@@ -2004,6 +2030,10 @@
 "t": "2026-12-08T16:59+05:30",
 "v": 82.9
 },
+"AEROPLANE": {
+"t": "2026-12-09T13:23+05:30",
+"v": 2801.6
+},
 "ANSALAPI": {
 "t": "2026-12-08T18:13+05:30",
 "v": 53.8
@@ -2246,22 +2276,6 @@
 "uid": "NSE-equities-IF-218187",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218187_09122026112248_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764282_09122026112248_WEB.xml"
-},
-"NSE-sme-IF-218202": {
-"company": "Opal Luxury Time Products Limited",
-"consolidated": false,
-"filed_at": "2026-12-09T12:37:51+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2025-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "OPAL",
-"t": "2026-12-09T12:41+05:30",
-"uid": "NSE-sme-IF-218202",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218202_09122026123750_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764298_09122026123750_WEB.xml"
 },
 "NSE-sme-IF-218205": {
 "company": "Opal Luxury Time Products Limited",
@@ -5880,7 +5894,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-09T13:17+05:30",
+"t": "2026-12-09T13:23+05:30",
 "v": "INE520N01012"
 },
 "123456": {
@@ -19358,7 +19372,7 @@
 "v": 39450000
 },
 "INE520N01012": {
-"t": "2026-12-09T13:17+05:30",
+"t": "2026-12-09T13:23+05:30",
 "v": 156000000000
 },
 "INE522D01027": {
