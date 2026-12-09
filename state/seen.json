@@ -503,6 +503,9 @@
 "ANN-equities-106882638-TRU": {
 "t": "2026-12-09T16:14+05:30"
 },
+"ANN-equities-106882745-SANWARIA": {
+"t": "2026-12-09T17:28+05:30"
+},
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
 },
@@ -580,6 +583,9 @@
 },
 "BANN-60f1dcb0-bef9-42c0-8d6f-179593fe224d": {
 "t": "2026-12-07T18:17+05:30"
+},
+"BANN-7056196f-32b2-40d5-b03e-513b96b5d3f0": {
+"t": "2026-12-09T17:28+05:30"
 },
 "BANN-af3f4765-6b51-462c-ad8b-bb834c14c38c": {
 "t": "2026-12-08T18:30+05:30"
@@ -1243,6 +1249,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7ed726b-599a-4fbc-b580-c5574e0c44d6.pdf",
 "t": "2026-12-05T13:33+05:30"
 },
+"BSE:544686": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e58f6d6e-7ac0-47ae-8d09-8d04338e5f66.pdf",
+"t": "2026-12-09T17:25+05:30"
+},
 "BSE:544956": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf",
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
@@ -1579,6 +1589,10 @@
 "INE878H01016": {
 "t": "2026-12-09T13:00+05:30"
 },
+"INE890C01046": {
+"c": 1,
+"t": "2026-12-09T17:23+05:30"
+},
 "INE916Y01019": {
 "t": "2026-12-07T11:01+05:30"
 },
@@ -1892,6 +1906,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e6a88ab-5511-4e20-9933-13b67840f3d1.pdf",
 "t": "2026-12-08T17:41+05:30"
 },
+"N:SANWARIACONSUMER": {
+"c": 1,
+"t": "2026-12-09T17:23+05:30"
+},
 "N:SECMARKCONSULTANCY": {
 "t": "2026-12-07T12:14+05:30"
 },
@@ -1903,6 +1921,10 @@
 },
 "N:SHAREINDIASECURITIES": {
 "t": "2026-12-09T12:48+05:30"
+},
+"N:SHAYONAENGINEERING": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e58f6d6e-7ac0-47ae-8d09-8d04338e5f66.pdf",
+"t": "2026-12-09T17:25+05:30"
 },
 "N:SHIVALICPOWERCONTROL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SHIVALIC_07122026093525_FINANCIALRESULTS_30092026.pdf",
@@ -2028,6 +2050,10 @@
 },
 "SAJHOTELS": {
 "t": "2026-12-07T12:13+05:30"
+},
+"SANWARIA": {
+"c": 1,
+"t": "2026-12-09T17:23+05:30"
 },
 "SECMARK": {
 "t": "2026-12-07T12:14+05:30"
@@ -2169,6 +2195,10 @@
 "t": "2026-12-08T17:44+05:30",
 "v": 9.0
 },
+"BSE:544686": {
+"t": "2026-12-09T17:28+05:30",
+"v": 86.3
+},
 "BSE:545031": {
 "t": "2026-12-08T18:30+05:30",
 "v": 4194.5
@@ -2220,6 +2250,10 @@
 "SAIPARENT": {
 "t": "2026-12-09T16:02+05:30",
 "v": 2090.3
+},
+"SANWARIA": {
+"t": "2026-12-09T17:28+05:30",
+"v": 36.1
 },
 "SHANKARA": {
 "t": "2026-12-09T12:53+05:30",
