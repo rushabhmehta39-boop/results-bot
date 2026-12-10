@@ -719,6 +719,10 @@
 "s": "small",
 "t": "2026-12-09T20:59+05:30"
 },
+"BSE-IFOtherthan_544686_1012202613516_IFOtherthan.xml": {
+"s": "small",
+"t": "2026-12-10T15:09+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-08T17:44+05:30"
@@ -2926,22 +2930,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-IFOtherthan_544686_1012202613516_IFOtherthan.xml": {
-"company": "Shayona Engineering Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "544686",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-10T13:08+05:30",
-"uid": "BSE-IFOtherthan_544686_1012202613516_IFOtherthan.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544686_1012202613516_IFOtherthan.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544686_1012202613516_IFOtherthan.xml"
-},
 "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml": {
 "company": "SVA India Ltd",
 "consolidated": false,
@@ -13673,6 +13661,10 @@
 "t": "2026-11-06T23:11+05:30",
 "v": "INE121R01077"
 },
+"544686": {
+"t": "2026-12-10T15:09+05:30",
+"v": "INE0UCL01011"
+},
 "544693": {
 "t": "2026-11-14T20:59+05:30",
 "v": "INE163401016"
@@ -16602,6 +16594,10 @@
 "INE0U9D01019": {
 "t": "2026-11-13T19:58+05:30",
 "v": 23405000
+},
+"INE0UCL01011": {
+"t": "2026-12-10T15:09+05:30",
+"v": 3892300
 },
 "INE0UH001016": {
 "t": "2026-11-14T22:39+05:30",
