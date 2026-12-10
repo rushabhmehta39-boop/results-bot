@@ -710,9 +710,6 @@
 "BANN-5a9f0b60-9eb8-4fba-bbe2-865dd5929440": {
 "t": "2026-12-09T20:54+05:30"
 },
-"BANN-60f1dcb0-bef9-42c0-8d6f-179593fe224d": {
-"t": "2026-12-07T18:17+05:30"
-},
 "BANN-7056196f-32b2-40d5-b03e-513b96b5d3f0": {
 "t": "2026-12-09T17:28+05:30"
 },
@@ -790,6 +787,10 @@
 "BSE-Integrated_Finance_Ind_As_540696_912202620111_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-09T20:19+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-10T18:17+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml": {
 "s": "small",
@@ -2684,10 +2685,6 @@
 "t": "2026-12-09T13:23+05:30",
 "v": 2801.6
 },
-"ANSALAPI": {
-"t": "2026-12-08T18:13+05:30",
-"v": 53.8
-},
 "ATLANTAA": {
 "t": "2026-12-09T21:51+05:30",
 "v": 265.8
@@ -2942,22 +2939,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.xml": {
-"company": "Dhruv Consultancy Services Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "541302",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-10T16:12+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml": {
 "company": "Vikas Lifecare Ltd",
@@ -12321,7 +12302,7 @@
 "v": "INE626Z01029"
 },
 "541302": {
-"t": "2026-12-10T16:12+05:30",
+"t": "2026-12-10T18:17+05:30",
 "v": "INE506Z01015"
 },
 "541347": {
@@ -20171,7 +20152,7 @@
 "v": 309138000
 },
 "INE506Z01015": {
-"t": "2026-12-10T16:12+05:30",
+"t": "2026-12-10T18:17+05:30",
 "v": 18966600
 },
 "INE507D01010": {
