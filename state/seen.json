@@ -707,6 +707,9 @@
 "ANN-sme-106883477-ICELCO": {
 "t": "2026-12-10T10:59+05:30"
 },
+"ANN-sme-106883481-MOBILISE": {
+"t": "2026-12-10T11:04+05:30"
+},
 "BANN-0079cc5f-3442-41a9-b6a2-2476f680f9b1": {
 "t": "2026-12-09T20:01+05:30"
 },
@@ -1430,9 +1433,6 @@
 "AFIL": {
 "t": "2026-12-07T11:01+05:30"
 },
-"ALKALI": {
-"t": "2026-12-03T11:03+05:30"
-},
 "ANSALAPI": {
 "c": 1,
 "t": "2026-12-08T18:11+05:30"
@@ -1452,9 +1452,6 @@
 },
 "BCSSL": {
 "t": "2026-12-10T10:33+05:30"
-},
-"BDR": {
-"t": "2026-12-03T11:04+05:30"
 },
 "BELDING": {
 "t": "2026-12-09T09:49+05:30"
@@ -1904,17 +1901,11 @@
 "INE763M01028": {
 "t": "2026-12-09T12:55+05:30"
 },
-"INE773I01017": {
-"t": "2026-12-03T11:03+05:30"
-},
 "INE791A01024": {
 "t": "2026-12-09T13:10+05:30"
 },
 "INE802C01017": {
 "t": "2026-12-07T10:26+05:30"
-},
-"INE817A01019": {
-"t": "2026-12-03T11:00+05:30"
 },
 "INE831Q01016": {
 "c": 1,
@@ -2002,14 +1993,14 @@
 "MANBA": {
 "t": "2026-12-07T10:29+05:30"
 },
-"MELSTAR": {
-"t": "2026-12-03T11:00+05:30"
-},
 "MERCURYEV": {
 "t": "2026-12-09T12:55+05:30"
 },
 "MOBIKWIK": {
 "t": "2026-12-09T12:54+05:30"
+},
+"MOBILISE": {
+"t": "2026-12-10T11:03+05:30"
 },
 "MONOLITH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOLITHISCH_17112026125656_Reply_to_clarification_sought_24102026.pdf",
@@ -2031,9 +2022,6 @@
 "N:ALEXANDERSTAMPSANDCOIN": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0985ce1f-53d6-40ea-8cf6-5c8230017cba.pdf",
 "t": "2026-12-03T19:46+05:30"
-},
-"N:ALKALIMETALS": {
-"t": "2026-12-03T11:03+05:30"
 },
 "N:AMIRCHANDJAGDISHKUMAREXPORTS": {
 "t": "2026-12-09T13:19+05:30"
@@ -2060,9 +2048,6 @@
 },
 "N:BASFINDIA": {
 "t": "2026-12-09T09:47+05:30"
-},
-"N:BDRBUILDCON": {
-"t": "2026-12-03T11:04+05:30"
 },
 "N:BELDINGINDIA": {
 "t": "2026-12-09T09:49+05:30"
@@ -2232,9 +2217,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a8ac79b-9473-4452-bab1-0f86c4119353.pdf",
 "t": "2026-12-09T19:10+05:30"
 },
-"N:MELSTARINFORMATIONTECHNOLOGIES": {
-"t": "2026-12-03T11:00+05:30"
-},
 "N:MERCURYEVTECH": {
 "t": "2026-12-09T12:55+05:30"
 },
@@ -2245,6 +2227,9 @@
 "N:MITSHIINDIA": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
 "t": "2026-12-05T17:14+05:30"
+},
+"N:MOBILISEAPPLAB": {
+"t": "2026-12-10T11:03+05:30"
 },
 "N:MONOLITHISCHINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOLITHISCH_17112026125656_Reply_to_clarification_sought_24102026.pdf",
