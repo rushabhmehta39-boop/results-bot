@@ -707,6 +707,9 @@
 "ANN-sme-106883481-MOBILISE": {
 "t": "2026-12-10T11:04+05:30"
 },
+"ANN-sme-106883523-GANGABATH": {
+"t": "2026-12-10T11:55+05:30"
+},
 "BANN-0079cc5f-3442-41a9-b6a2-2476f680f9b1": {
 "t": "2026-12-09T20:01+05:30"
 },
@@ -780,6 +783,10 @@
 "BSE-Integrated_Finance_Ind_As_532694_312202617166_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-03T19:24+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml": {
+"s": "superseded",
+"t": "2026-12-10T11:55+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_540210_2122026174450_IFIndAs.xml": {
 "s": "small",
@@ -1619,6 +1626,9 @@
 "GABRIEL": {
 "t": "2026-12-09T09:48+05:30"
 },
+"GANGABATH": {
+"t": "2026-12-10T11:53+05:30"
+},
 "GANGOTRI": {
 "t": "2026-12-08T22:47+05:30"
 },
@@ -2122,6 +2132,9 @@
 },
 "N:GABRIELINDIA": {
 "t": "2026-12-09T09:48+05:30"
+},
+"N:GANGABATHFITTINGS": {
+"t": "2026-12-10T11:53+05:30"
 },
 "N:GANGOTRITEXTILES": {
 "t": "2026-12-08T22:47+05:30"
@@ -2836,10 +2849,6 @@
 "t": "2026-12-09T12:47+05:30",
 "v": 1944.1
 },
-"SIGMAADV": {
-"t": "2026-12-08T11:53+05:30",
-"v": 20056.5
-},
 "SVPGLOB": {
 "t": "2026-12-08T20:24+05:30",
 "v": 40.5
@@ -2946,22 +2955,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml": {
-"company": "V2 Retail Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "532867",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-09T11:50+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml": {
 "company": "Infobeans Technologies Ltd",
