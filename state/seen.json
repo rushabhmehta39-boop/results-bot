@@ -1242,6 +1242,14 @@
 "s": "posted",
 "t": "2026-12-10T13:26+05:30"
 },
+"NSE-equities-IF-218417": {
+"s": "superseded",
+"t": "2026-12-10T16:12+05:30"
+},
+"NSE-equities-IF-218419": {
+"s": "small",
+"t": "2026-12-10T16:12+05:30"
+},
 "NSE-sme-IF-217520": {
 "s": "superseded",
 "t": "2026-12-03T17:08+05:30"
@@ -1363,6 +1371,9 @@
 "BSE|540696|2026-09-30": {
 "t": "2026-12-09T20:01+05:30"
 },
+"BSE|541302|2026-09-30": {
+"t": "2026-12-10T16:12+05:30"
+},
 "BSE|543464|2026-09-30": {
 "t": "2026-12-09T20:25+05:30"
 },
@@ -1416,6 +1427,9 @@
 },
 "NSE|CRYSTALCP|2026-09-30": {
 "t": "2026-12-08T18:30+05:30"
+},
+"NSE|DHRUV|2026-09-30": {
+"t": "2026-12-10T16:12+05:30"
 },
 "NSE|DIAMINESQ|2026-09-30": {
 "t": "2026-12-08T15:39+05:30"
@@ -2940,6 +2954,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.xml": {
+"company": "Dhruv Consultancy Services Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "541302",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-10T16:12+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml": {
 "company": "Infobeans Technologies Ltd",
@@ -12269,7 +12299,7 @@
 "v": "INE626Z01029"
 },
 "541302": {
-"t": "2026-11-06T23:16+05:30",
+"t": "2026-12-10T16:12+05:30",
 "v": "INE506Z01015"
 },
 "541347": {
@@ -20099,7 +20129,7 @@
 "v": 309138000
 },
 "INE506Z01015": {
-"t": "2026-11-06T23:16+05:30",
+"t": "2026-12-10T16:12+05:30",
 "v": 18966600
 },
 "INE507D01010": {
