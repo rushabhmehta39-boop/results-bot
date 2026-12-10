@@ -1211,6 +1211,14 @@
 "s": "small",
 "t": "2026-12-09T19:33+05:30"
 },
+"NSE-equities-IF-218375": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
+"NSE-equities-IF-218376": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
 "NSE-equities-IF-218381": {
 "s": "superseded",
 "t": "2026-12-10T13:26+05:30"
@@ -1222,6 +1230,22 @@
 "NSE-equities-IF-218383": {
 "s": "posted",
 "t": "2026-12-10T13:26+05:30"
+},
+"NSE-equities-IF-218384": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
+"NSE-equities-IF-218385": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
+"NSE-equities-IF-218388": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
+"NSE-equities-IF-218389": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
 },
 "NSE-equities-IF-218417": {
 "s": "superseded",
@@ -1239,6 +1263,14 @@
 "s": "posted",
 "t": "2026-12-10T17:09+05:30"
 },
+"NSE-equities-IF-218428": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
+"NSE-equities-IF-218429": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
 "NSE-equities-IF-218430": {
 "s": "small",
 "t": "2026-12-10T17:09+05:30"
@@ -1246,6 +1278,18 @@
 "NSE-equities-IF-218431": {
 "s": "superseded",
 "t": "2026-12-10T17:09+05:30"
+},
+"NSE-equities-IF-218432": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
+"NSE-equities-IF-218438": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
+},
+"NSE-equities-IF-218461": {
+"s": "old",
+"t": "2026-12-11T02:30+05:30"
 },
 "NSE-sme-IF-217766": {
 "s": "superseded",
@@ -1531,10 +1575,6 @@
 "BSE:526407": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca65919b-5eb9-4382-b212-475b428c3338.pdf",
 "t": "2026-12-07T18:13+05:30"
-},
-"BSE:530095": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
-"t": "2026-12-04T02:02+05:30"
 },
 "BSE:531265": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
@@ -2261,10 +2301,6 @@
 "N:PARAMOUNTDYETEC": {
 "t": "2026-12-10T10:34+05:30"
 },
-"N:PRADHIN": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
-"t": "2026-12-04T02:02+05:30"
-},
 "N:PRAMODINIMEDICARE": {
 "t": "2026-12-10T10:41+05:30"
 },
@@ -2772,10 +2808,6 @@
 "GABRIEL": {
 "t": "2026-12-09T09:57+05:30",
 "v": 29210.8
-},
-"GANGOTRI": {
-"t": "2026-12-08T22:52+05:30",
-"v": 2.0
 },
 "HALDER": {
 "t": "2026-12-09T09:57+05:30",
