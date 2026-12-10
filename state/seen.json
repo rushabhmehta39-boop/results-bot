@@ -683,6 +683,9 @@
 "BANN-0079cc5f-3442-41a9-b6a2-2476f680f9b1": {
 "t": "2026-12-09T20:01+05:30"
 },
+"BANN-05111842-e013-4957-b3e1-2827242f357b": {
+"t": "2026-12-10T21:49+05:30"
+},
 "BANN-15a28860-56f5-4e1e-a431-6d74b517f59d": {
 "t": "2026-12-09T19:10+05:30"
 },
@@ -743,10 +746,6 @@
 "BSE-Integrated_Finance_Ind_As_500371_8122026174847_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-08T19:50+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_511463_3122026193455_IFIndAs.xml": {
-"s": "small",
-"t": "2026-12-03T21:47+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_523204_9122026105124_IFIndAs.xml": {
 "s": "small",
@@ -1555,7 +1554,7 @@
 "t": "2026-12-09T19:22+05:30"
 },
 "BSE:541337": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7289ee8c-f12f-49cc-8575-87dacf1a782f.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4320e65f-07f3-463b-bcff-267844c52c85.pdf",
 "t": "2026-12-07T11:41+05:30"
 },
 "BSE:542655": {
@@ -2220,7 +2219,7 @@
 "t": "2026-12-09T12:55+05:30"
 },
 "N:MILESTONEFURNITURE": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7289ee8c-f12f-49cc-8575-87dacf1a782f.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4320e65f-07f3-463b-bcff-267844c52c85.pdf",
 "t": "2026-12-07T11:41+05:30"
 },
 "N:MITSHIINDIA": {
@@ -2733,6 +2732,10 @@
 "BSE:540696": {
 "t": "2026-12-09T19:27+05:30",
 "v": 6.5
+},
+"BSE:541337": {
+"t": "2026-12-10T21:49+05:30",
+"v": 18.3
 },
 "BSE:542655": {
 "t": "2026-12-10T16:58+05:30",
