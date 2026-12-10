@@ -536,6 +536,9 @@
 "ANN-equities-106883488-SWASTIKAIN": {
 "t": "2026-12-10T11:15+05:30"
 },
+"ANN-equities-106883820-KSERASERA": {
+"t": "2026-12-10T16:18+05:30"
+},
 "ANN-sme-106880548-OPAL": {
 "t": "2026-12-07T18:34+05:30"
 },
@@ -1250,6 +1253,10 @@
 "s": "small",
 "t": "2026-12-10T16:12+05:30"
 },
+"NSE-equities-IF-218420": {
+"s": "posted",
+"t": "2026-12-10T16:18+05:30"
+},
 "NSE-sme-IF-217520": {
 "s": "superseded",
 "t": "2026-12-03T17:08+05:30"
@@ -1443,6 +1450,9 @@
 "NSE|KRISHIVAL|2026-09-30": {
 "t": "2026-12-10T13:26+05:30"
 },
+"NSE|OMNI|2026-09-30": {
+"t": "2026-12-10T16:18+05:30"
+},
 "NSE|RUSTOMJEE|2026-09-30": {
 "t": "2026-12-09T18:19+05:30"
 },
@@ -1550,10 +1560,6 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/484fadf3-9c20-4131-b195-594e0846979c.pdf",
 "t": "2026-12-09T20:53+05:30"
-},
-"BSE:532694": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
-"t": "2026-12-03T16:18+05:30"
 },
 "BSE:540696": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4cde10a6-be3b-410b-8033-0eddf1fb8260.pdf",
@@ -1796,6 +1802,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SWASTIKAINFRA_05122026162432_JUNE_QUARTER_RESULT_WITH_CLARIFICATION_LETTER.pdf",
 "t": "2026-12-10T11:11+05:30"
 },
+"INE216D01018": {
+"c": 1,
+"t": "2026-12-10T16:14+05:30"
+},
 "INE224M01013": {
 "t": "2026-12-10T09:57+05:30"
 },
@@ -1934,11 +1944,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
 "t": "2026-12-05T17:14+05:30"
 },
-"INE855F01042": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
-"t": "2026-12-03T16:18+05:30"
-},
 "INE874H01015": {
 "t": "2026-12-09T13:06+05:30"
 },
@@ -1998,6 +2003,10 @@
 },
 "KRISHIVAL": {
 "t": "2026-12-09T21:50+05:30"
+},
+"KSERASERA": {
+"c": 1,
+"t": "2026-12-10T16:14+05:30"
 },
 "LOANFRONT": {
 "t": "2026-12-10T10:53+05:30"
@@ -2059,11 +2068,6 @@
 },
 "N:ATLANTAA": {
 "t": "2026-12-09T21:48+05:30"
-},
-"N:AVIOSMARTMARKETSTACK": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08bccdc9-31e5-4c6f-b895-ba4b107613a5.pdf",
-"t": "2026-12-03T16:18+05:30"
 },
 "N:BASFINDIA": {
 "t": "2026-12-09T09:47+05:30"
@@ -2222,6 +2226,10 @@
 },
 "N:KRISHIVALFOODS": {
 "t": "2026-12-09T21:50+05:30"
+},
+"N:KSS": {
+"c": 1,
+"t": "2026-12-10T16:14+05:30"
 },
 "N:LEADRECLAIMANDRUBBERPRODUCTS": {
 "t": "2026-12-08T08:20+05:30"
@@ -4231,6 +4239,13 @@
 "n": "SOLARWORLDENERGYSOLUTIONS",
 "pe": "2026-09-30",
 "t": "2026-11-13T20:51+05:30"
+},
+"INE0UH301010|2026-09-30|C": {
+"b": "C",
+"mid": 1018,
+"n": "PREV",
+"pe": "2026-09-30",
+"t": "2026-12-10T16:18+05:30"
 },
 "INE0VCK01011|2026-09-30|C": {
 "b": "C",
@@ -13706,6 +13721,10 @@
 "t": "2026-11-13T21:31+05:30",
 "v": "INE1C3F01018"
 },
+"544720": {
+"t": "2026-12-10T16:18+05:30",
+"v": "INE0UH301010"
+},
 "544732": {
 "t": "2026-11-14T21:30+05:30",
 "v": "INE0ADB01012"
@@ -16611,6 +16630,10 @@
 "INE0UH001016": {
 "t": "2026-11-14T22:39+05:30",
 "v": 12535000
+},
+"INE0UH301010": {
+"t": "2026-12-10T16:18+05:30",
+"v": 123666000
 },
 "INE0UL701015": {
 "t": "2026-11-16T08:06+05:30",
