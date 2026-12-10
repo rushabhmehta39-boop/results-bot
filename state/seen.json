@@ -1215,6 +1215,18 @@
 "s": "small",
 "t": "2026-12-09T19:33+05:30"
 },
+"NSE-equities-IF-218381": {
+"s": "superseded",
+"t": "2026-12-10T13:26+05:30"
+},
+"NSE-equities-IF-218382": {
+"s": "posted",
+"t": "2026-12-10T13:26+05:30"
+},
+"NSE-equities-IF-218383": {
+"s": "posted",
+"t": "2026-12-10T13:26+05:30"
+},
 "NSE-sme-IF-217520": {
 "s": "superseded",
 "t": "2026-12-03T17:08+05:30"
@@ -1289,6 +1301,10 @@
 "NSE-sme-IF-218332": {
 "s": "superseded",
 "t": "2026-12-09T19:22+05:30"
+},
+"NSE-sme-IF-218383": {
+"s": "dup",
+"t": "2026-12-10T13:26+05:30"
 }
 },
 "first_seen": {
@@ -1355,6 +1371,9 @@
 "NSE SME|INFOBEAN|2026-09-30": {
 "t": "2026-12-09T18:59+05:30"
 },
+"NSE SME|KRISHIVAL|2026-09-30": {
+"t": "2026-12-10T13:26+05:30"
+},
 "NSE SME|OPAL|2025-03-31": {
 "t": "2026-12-09T12:07+05:30"
 },
@@ -1390,6 +1409,9 @@
 },
 "NSE|JAINREC|2026-09-30": {
 "t": "2026-12-09T17:05+05:30"
+},
+"NSE|KRISHIVAL|2026-09-30": {
+"t": "2026-12-10T13:26+05:30"
 },
 "NSE|RUSTOMJEE|2026-09-30": {
 "t": "2026-12-09T18:19+05:30"
@@ -1457,10 +1479,6 @@
 },
 "BLBLIMITED": {
 "t": "2026-12-09T13:10+05:30"
-},
-"BSE:500059": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf802d53-4321-450b-b5b8-d07edc2054c6.pdf",
-"t": "2026-12-03T13:26+05:30"
 },
 "BSE:500371": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e6a88ab-5511-4e20-9933-13b67840f3d1.pdf",
@@ -1649,10 +1667,6 @@
 },
 "INE05TO01019": {
 "t": "2026-12-09T13:19+05:30"
-},
-"INE071A01013": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf802d53-4321-450b-b5b8-d07edc2054c6.pdf",
-"t": "2026-12-03T13:26+05:30"
 },
 "INE074B01023": {
 "c": 1,
@@ -2040,10 +2054,6 @@
 },
 "N:BHARATIYAGLOBALINFOMEDIA": {
 "t": "2026-12-10T09:57+05:30"
-},
-"N:BILVYAPAR": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf802d53-4321-450b-b5b8-d07edc2054c6.pdf",
-"t": "2026-12-03T13:26+05:30"
 },
 "N:BKMINDUSTRIES": {
 "c": 1,
@@ -3011,22 +3021,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml"
-},
-"NSE-equities-IF-218381": {
-"company": "Coal India Limited",
-"consolidated": false,
-"filed_at": "2026-12-10T13:19:48+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "COALINDIA",
-"t": "2026-12-10T13:20+05:30",
-"uid": "NSE-equities-IF-218381",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218381_10122026131948_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764551_10122026011947_WEB.xml"
 }
 },
 "posted": {
@@ -3828,6 +3822,13 @@
 "n": "PREV",
 "pe": "2026-09-30",
 "t": "2026-11-14T19:33+05:30"
+},
+"INE0GGO01015|2026-09-30|C": {
+"b": "C",
+"mid": 1017,
+"n": "KRISHIVALFOODS",
+"pe": "2026-09-30",
+"t": "2026-12-10T13:26+05:30"
 },
 "INE0GMR01016|2026-09-30|C": {
 "b": "C",
@@ -5568,6 +5569,13 @@
 "n": "MANAPPURAMFINANCE",
 "pe": "2026-09-30",
 "t": "2026-11-12T21:51+05:30"
+},
+"INE522F01014|2026-09-30|C": {
+"b": "C",
+"mid": 1016,
+"n": "PREV",
+"pe": "2026-09-30",
+"t": "2026-12-10T13:26+05:30"
 },
 "INE525F01025|2026-09-30|S": {
 "b": "S",
@@ -11209,6 +11217,10 @@
 "t": "2026-11-16T08:25+05:30",
 "v": "INE482J01021"
 },
+"533278": {
+"t": "2026-12-10T13:26+05:30",
+"v": "INE522F01014"
+},
 "533284": {
 "t": "2026-11-14T18:57+05:30",
 "v": "INE324L01013"
@@ -13357,6 +13369,10 @@
 "t": "2026-11-07T22:07+05:30",
 "v": "INE0BX301013"
 },
+"544416": {
+"t": "2026-12-10T13:26+05:30",
+"v": "INE0GGO01015"
+},
 "544417": {
 "t": "2026-11-14T19:22+05:30",
 "v": "INE0XCV01014"
@@ -15286,6 +15302,10 @@
 "INE0GAO01018": {
 "t": "2026-11-13T18:31+05:30",
 "v": 12003000
+},
+"INE0GGO01015": {
+"t": "2026-12-10T13:26+05:30",
+"v": 24538400
 },
 "INE0GIU01018": {
 "t": "2026-11-14T22:13+05:30",
@@ -20198,6 +20218,10 @@
 "INE522D01027": {
 "t": "2026-11-12T21:51+05:30",
 "v": 939350000
+},
+"INE522F01014": {
+"t": "2026-12-10T13:26+05:30",
+"v": 6162730000
 },
 "INE524D01015": {
 "t": "2026-11-13T22:27+05:30",
