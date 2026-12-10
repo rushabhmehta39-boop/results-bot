@@ -1340,6 +1340,9 @@
 "BSE|543669|2026-09-30": {
 "t": "2026-12-09T18:19+05:30"
 },
+"BSE|544686|2026-09-30": {
+"t": "2026-12-10T13:08+05:30"
+},
 "BSE|545031|2026-09-30": {
 "t": "2026-12-08T18:30+05:30"
 },
@@ -2907,6 +2910,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-IFOtherthan_544686_1012202613516_IFOtherthan.xml": {
+"company": "Shayona Engineering Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "544686",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-10T13:08+05:30",
+"uid": "BSE-IFOtherthan_544686_1012202613516_IFOtherthan.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544686_1012202613516_IFOtherthan.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544686_1012202613516_IFOtherthan.xml"
+},
 "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml": {
 "company": "SVA India Ltd",
 "consolidated": false,
