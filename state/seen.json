@@ -1320,6 +1320,11 @@
 "NSE-sme-IF-218383": {
 "s": "dup",
 "t": "2026-12-10T13:26+05:30"
+},
+"NSE-sme-IF-218415": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-10T15:55+05:30"
 }
 },
 "first_seen": {
@@ -1394,6 +1399,9 @@
 },
 "NSE SME|RADIOWALLA|2026-09-30": {
 "t": "2026-12-09T15:39+05:30"
+},
+"NSE SME|VELS|2026-09-30": {
+"t": "2026-12-10T15:55+05:30"
 },
 "NSE SME|WATRANA|2026-09-30": {
 "t": "2026-12-08T19:27+05:30"
@@ -2981,6 +2989,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml"
+},
+"NSE-sme-IF-218415": {
+"company": "Vels Film International Limited",
+"consolidated": true,
+"filed_at": "2026-12-10T15:53:18+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "VELS",
+"t": "2026-12-10T15:55+05:30",
+"uid": "NSE-sme-IF-218415",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218415_10122026155317_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764612_10122026035317_WEB.xml"
 }
 },
 "posted": {
