@@ -716,6 +716,9 @@
 "BANN-af3f4765-6b51-462c-ad8b-bb834c14c38c": {
 "t": "2026-12-08T18:30+05:30"
 },
+"BANN-bf1f7f2b-b98f-4c91-89ee-cfe9849a11bb": {
+"t": "2026-12-10T16:58+05:30"
+},
 "BANN-eebde1e4-4c06-4b51-bc48-1bf8bdbfac8e": {
 "t": "2026-12-08T17:44+05:30"
 }
@@ -1257,6 +1260,11 @@
 "s": "posted",
 "t": "2026-12-10T16:18+05:30"
 },
+"NSE-equities-IF-218427": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-10T16:58+05:30"
+},
 "NSE-sme-IF-217520": {
 "s": "superseded",
 "t": "2026-12-03T17:08+05:30"
@@ -1456,6 +1464,9 @@
 "NSE|RUSTOMJEE|2026-09-30": {
 "t": "2026-12-09T18:19+05:30"
 },
+"NSE|SHAILY|2026-09-30": {
+"t": "2026-12-10T16:58+05:30"
+},
 "NSE|TRU|2026-09-30": {
 "t": "2026-12-09T19:33+05:30"
 },
@@ -1568,6 +1579,10 @@
 "BSE:541337": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7289ee8c-f12f-49cc-8575-87dacf1a782f.pdf",
 "t": "2026-12-07T11:41+05:30"
+},
+"BSE:542655": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31e1061-4666-412b-8030-2cfd472b23a4.pdf",
+"t": "2026-12-10T16:56+05:30"
 },
 "BSE:542911": {
 "c": 1,
@@ -2454,6 +2469,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
 "t": "2026-12-04T19:08+05:30"
 },
+"N:VIKASLIFECARE": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31e1061-4666-412b-8030-2cfd472b23a4.pdf",
+"t": "2026-12-10T16:56+05:30"
+},
 "N:VISIONINFRAEQUIPMENTSOLUTIONS": {
 "t": "2026-12-10T10:51+05:30"
 },
@@ -2756,6 +2775,10 @@
 "t": "2026-12-09T19:27+05:30",
 "v": 6.5
 },
+"BSE:542655": {
+"t": "2026-12-10T16:58+05:30",
+"v": 217.3
+},
 "BSE:543464": {
 "t": "2026-12-09T19:10+05:30",
 "v": 197.2
@@ -3022,6 +3045,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml"
+},
+"NSE-equities-IF-218427": {
+"company": "Shaily Engineering Plastics Limited",
+"consolidated": true,
+"filed_at": "2026-12-10T16:56:41+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "SHAILY",
+"t": "2026-12-10T16:58+05:30",
+"uid": "NSE-equities-IF-218427",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218427_10122026165641_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764639_10122026045641_WEB.xml"
 }
 },
 "posted": {
