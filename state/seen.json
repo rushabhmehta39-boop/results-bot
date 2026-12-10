@@ -374,15 +374,6 @@
 }
 },
 "ann": {
-"ANN-equities-106879998-GNA": {
-"t": "2026-12-07T10:37+05:30"
-},
-"ANN-equities-106879999-DRREDDY": {
-"t": "2026-12-07T10:37+05:30"
-},
-"ANN-equities-106880000-CREDITACC": {
-"t": "2026-12-07T10:37+05:30"
-},
 "ANN-equities-106880014-COALINDIA": {
 "t": "2026-12-07T11:05+05:30"
 },
@@ -664,6 +655,18 @@
 },
 "ANN-sme-106883452-RTL": {
 "t": "2026-12-10T10:35+05:30"
+},
+"ANN-sme-106883454-SHETHJI": {
+"t": "2026-12-10T10:41+05:30"
+},
+"ANN-sme-106883455-READYMIX": {
+"t": "2026-12-10T10:41+05:30"
+},
+"ANN-sme-106883456-VELS": {
+"t": "2026-12-10T10:41+05:30"
+},
+"ANN-sme-106883457-RFBL": {
+"t": "2026-12-10T10:41+05:30"
 },
 "BANN-0079cc5f-3442-41a9-b6a2-2476f680f9b1": {
 "t": "2026-12-09T20:01+05:30"
@@ -2259,9 +2262,15 @@
 "N:RAMATELECOM": {
 "t": "2026-12-10T10:35+05:30"
 },
+"N:READYMIXCONSTRUCTIONMACHINERY": {
+"t": "2026-12-10T10:38+05:30"
+},
 "N:RENOLPOLYCHEM": {
 "c": 1,
 "t": "2026-12-08T17:36+05:30"
+},
+"N:RFBLFLEXIPACK": {
+"t": "2026-12-10T10:40+05:30"
 },
 "N:SAAKSHIMEDTECHANDPANELS": {
 "c": 1,
@@ -2303,6 +2312,9 @@
 },
 "N:SHKELKARANDCOMPANY": {
 "t": "2026-12-09T12:43+05:30"
+},
+"N:SHREEJIGLOBALFMCG": {
+"t": "2026-12-10T10:37+05:30"
 },
 "N:SIGMAADVANCEDSYSTEMS": {
 "t": "2026-12-08T11:47+05:30"
@@ -2353,6 +2365,9 @@
 },
 "N:V2RETAIL": {
 "t": "2026-12-09T09:52+05:30"
+},
+"N:VELSFILMINTERNATIONAL": {
+"t": "2026-12-10T10:39+05:30"
 },
 "N:VICTORYELECTRICVEHICLESINTERNATIONAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
@@ -2427,6 +2442,12 @@
 "RADIOWALLA": {
 "t": "2026-12-07T12:19+05:30"
 },
+"READYMIX": {
+"t": "2026-12-10T10:38+05:30"
+},
+"RFBL": {
+"t": "2026-12-10T10:40+05:30"
+},
 "RNPL": {
 "c": 1,
 "t": "2026-12-08T17:36+05:30"
@@ -2462,6 +2483,9 @@
 },
 "SHAREINDIA": {
 "t": "2026-12-09T12:48+05:30"
+},
+"SHETHJI": {
+"t": "2026-12-10T10:37+05:30"
 },
 "SHK": {
 "t": "2026-12-09T12:43+05:30"
@@ -2510,6 +2534,9 @@
 },
 "V2RETAIL": {
 "t": "2026-12-09T09:52+05:30"
+},
+"VELS": {
+"t": "2026-12-10T10:39+05:30"
 },
 "VICTORYEV": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
