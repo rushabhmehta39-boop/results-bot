@@ -795,6 +795,10 @@
 "s": "small",
 "t": "2026-12-10T18:17+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-10T19:14+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_542924_212202619177_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-03T19:24+05:30"
@@ -2970,22 +2974,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml": {
-"company": "Vikas Lifecare Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-06-30",
-"revised": false,
-"scrip": "542655",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-10T17:09+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml"
 }
 },
 "posted": {
@@ -12413,7 +12401,7 @@
 "v": "INE415G01027"
 },
 "542655": {
-"t": "2026-12-10T17:09+05:30",
+"t": "2026-12-10T19:14+05:30",
 "v": "INE161L01027"
 },
 "542670": {
@@ -17415,7 +17403,7 @@
 "v": 3000100
 },
 "INE161L01027": {
-"t": "2026-12-10T17:09+05:30",
+"t": "2026-12-10T19:14+05:30",
 "v": 1859836000
 },
 "INE162701010": {
