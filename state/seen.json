@@ -831,14 +831,6 @@
 "s": "old",
 "t": "2026-12-04T08:03+05:30"
 },
-"NSE-equities-IF-217520": {
-"s": "superseded",
-"t": "2026-12-03T17:08+05:30"
-},
-"NSE-equities-IF-217522": {
-"s": "small",
-"t": "2026-12-03T17:08+05:30"
-},
 "NSE-equities-IF-217524": {
 "s": "superseded",
 "t": "2026-12-03T17:19+05:30"
@@ -1264,17 +1256,16 @@
 "t": "2026-12-10T16:18+05:30"
 },
 "NSE-equities-IF-218427": {
-"n": 2,
-"s": "retry",
-"t": "2026-12-10T17:03+05:30"
+"s": "posted",
+"t": "2026-12-10T17:09+05:30"
 },
-"NSE-sme-IF-217520": {
-"s": "superseded",
-"t": "2026-12-03T17:08+05:30"
-},
-"NSE-sme-IF-217522": {
+"NSE-equities-IF-218430": {
 "s": "small",
-"t": "2026-12-03T17:08+05:30"
+"t": "2026-12-10T17:09+05:30"
+},
+"NSE-equities-IF-218431": {
+"s": "superseded",
+"t": "2026-12-10T17:09+05:30"
 },
 "NSE-sme-IF-217766": {
 "s": "superseded",
@@ -1392,6 +1383,9 @@
 "BSE|541302|2026-09-30": {
 "t": "2026-12-10T16:12+05:30"
 },
+"BSE|542655|2026-06-30": {
+"t": "2026-12-10T17:09+05:30"
+},
 "BSE|543464|2026-09-30": {
 "t": "2026-12-09T20:25+05:30"
 },
@@ -1475,6 +1469,9 @@
 },
 "NSE|V2RETAIL|2026-09-30": {
 "t": "2026-12-09T11:50+05:30"
+},
+"NSE|VIKASLIFE|2026-06-30": {
+"t": "2026-12-10T17:09+05:30"
 }
 },
 "fresh": {
@@ -3009,6 +3006,22 @@
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541302_10122026041003_IFIndAs.xml"
 },
+"BSE-Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml": {
+"company": "Vikas Lifecare Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-06-30",
+"revised": false,
+"scrip": "542655",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-10T17:09+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_543644_09122026065626_IFIndAs.xml": {
 "company": "Infobeans Technologies Ltd",
 "consolidated": false,
@@ -3056,22 +3069,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml"
-},
-"NSE-equities-IF-218427": {
-"company": "Shaily Engineering Plastics Limited",
-"consolidated": true,
-"filed_at": "2026-12-10T16:56:41+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "SHAILY",
-"t": "2026-12-10T16:58+05:30",
-"uid": "NSE-equities-IF-218427",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218427_10122026165641_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764639_10122026045641_WEB.xml"
 }
 },
 "posted": {
@@ -4511,6 +4508,13 @@
 "n": "RAMATELECOM",
 "pe": "2026-09-30",
 "t": "2026-11-14T16:10+05:30"
+},
+"INE151G10208|2026-09-30|C": {
+"b": "C",
+"mid": 1019,
+"n": "SHAILYENGINEERINGPLASTICS",
+"pe": "2026-09-30",
+"t": "2026-12-10T17:09+05:30"
 },
 "INE152M01016|2026-09-30|C": {
 "b": "C",
@@ -7074,6 +7078,10 @@
 "501421": {
 "t": "2026-11-14T20:18+05:30",
 "v": "INE314H01012"
+},
+"501423": {
+"t": "2026-12-10T17:09+05:30",
+"v": "INE151G10208"
 },
 "501425": {
 "t": "2026-11-13T14:13+05:30",
@@ -12487,6 +12495,10 @@
 "t": "2026-11-12T21:47+05:30",
 "v": "INE415G01027"
 },
+"542655": {
+"t": "2026-12-10T17:09+05:30",
+"v": "INE161L01027"
+},
 "542670": {
 "t": "2026-11-13T21:31+05:30",
 "v": "INE757T01025"
@@ -17393,6 +17405,10 @@
 "t": "2026-11-14T20:18+05:30",
 "v": 133200000
 },
+"INE151G10208": {
+"t": "2026-12-10T17:09+05:30",
+"v": 46000000
+},
 "INE152M01016": {
 "t": "2026-11-11T19:42+05:30",
 "v": 318000000
@@ -17480,6 +17496,10 @@
 "INE160F01013": {
 "t": "2026-11-14T20:45+05:30",
 "v": 3000100
+},
+"INE161L01027": {
+"t": "2026-12-10T17:09+05:30",
+"v": 1859836000
 },
 "INE162701010": {
 "t": "2026-11-14T21:10+05:30",
