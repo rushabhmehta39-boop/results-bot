@@ -545,6 +545,12 @@
 "ANN-equities-106883448-BCSSL": {
 "t": "2026-12-10T10:35+05:30"
 },
+"ANN-equities-106883486-SWASTIKAIN": {
+"t": "2026-12-10T11:15+05:30"
+},
+"ANN-equities-106883488-SWASTIKAIN": {
+"t": "2026-12-10T11:15+05:30"
+},
 "ANN-sme-106880107-SUNREST": {
 "t": "2026-12-07T12:12+05:30"
 },
@@ -1754,6 +1760,10 @@
 "INE198H01019": {
 "t": "2026-12-09T14:33+05:30"
 },
+"INE1QJA01015": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SWASTIKAINFRA_05122026162432_JUNE_QUARTER_RESULT_WITH_CLARIFICATION_LETTER.pdf",
+"t": "2026-12-10T11:11+05:30"
+},
 "INE211501023": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
 "t": "2026-12-03T15:46+05:30"
@@ -2399,6 +2409,10 @@
 "c": 1,
 "t": "2026-12-08T20:22+05:30"
 },
+"N:SWASTIKAINFRA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SWASTIKAINFRA_05122026162432_JUNE_QUARTER_RESULT_WITH_CLARIFICATION_LETTER.pdf",
+"t": "2026-12-10T11:11+05:30"
+},
 "N:TRUCAPFINANCE": {
 "t": "2026-12-09T16:09+05:30"
 },
@@ -2603,6 +2617,10 @@
 "SVPGLOB": {
 "c": 1,
 "t": "2026-12-08T20:22+05:30"
+},
+"SWASTIKAIN": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SWASTIKAINFRA_05122026162432_JUNE_QUARTER_RESULT_WITH_CLARIFICATION_LETTER.pdf",
+"t": "2026-12-10T11:11+05:30"
 },
 "TRU": {
 "t": "2026-12-09T16:09+05:30"
@@ -2835,6 +2853,10 @@
 "SVPGLOB": {
 "t": "2026-12-08T20:24+05:30",
 "v": 40.5
+},
+"SWASTIKAIN": {
+"t": "2026-12-10T11:15+05:30",
+"v": 645.0
 },
 "TRU": {
 "t": "2026-12-09T16:14+05:30",
