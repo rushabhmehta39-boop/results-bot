@@ -374,21 +374,6 @@
 }
 },
 "ann": {
-"ANN-equities-106879978-SSWL": {
-"t": "2026-12-07T10:31+05:30"
-},
-"ANN-equities-106879979-SONAMLTD": {
-"t": "2026-12-07T10:31+05:30"
-},
-"ANN-equities-106879995-NESCO": {
-"t": "2026-12-07T10:31+05:30"
-},
-"ANN-equities-106879996-MANBA": {
-"t": "2026-12-07T10:31+05:30"
-},
-"ANN-equities-106879997-INFOBEAN": {
-"t": "2026-12-07T10:31+05:30"
-},
 "ANN-equities-106879998-GNA": {
 "t": "2026-12-07T10:37+05:30"
 },
@@ -575,6 +560,9 @@
 "ANN-equities-106883439-XTRANET": {
 "t": "2026-12-10T10:29+05:30"
 },
+"ANN-equities-106883448-BCSSL": {
+"t": "2026-12-10T10:35+05:30"
+},
 "ANN-sme-106880002-SPCL": {
 "t": "2026-12-07T10:43+05:30"
 },
@@ -652,6 +640,30 @@
 },
 "ANN-sme-106883438-SMARTEN": {
 "t": "2026-12-10T10:29+05:30"
+},
+"ANN-sme-106883442-PRIMECAB": {
+"t": "2026-12-10T10:35+05:30"
+},
+"ANN-sme-106883444-VICTORYEV": {
+"t": "2026-12-10T10:35+05:30"
+},
+"ANN-sme-106883445-KDL": {
+"t": "2026-12-10T10:35+05:30"
+},
+"ANN-sme-106883446-C2C": {
+"t": "2026-12-10T10:35+05:30"
+},
+"ANN-sme-106883447-HGSINDIALT": {
+"t": "2026-12-10T10:35+05:30"
+},
+"ANN-sme-106883450-PARAMOUNT": {
+"t": "2026-12-10T10:35+05:30"
+},
+"ANN-sme-106883451-KONTOR": {
+"t": "2026-12-10T10:35+05:30"
+},
+"ANN-sme-106883452-RTL": {
+"t": "2026-12-10T10:35+05:30"
 },
 "BANN-0079cc5f-3442-41a9-b6a2-2476f680f9b1": {
 "t": "2026-12-09T20:01+05:30"
@@ -1399,6 +1411,9 @@
 "BASF": {
 "t": "2026-12-09T09:47+05:30"
 },
+"BCSSL": {
+"t": "2026-12-10T10:33+05:30"
+},
 "BDR": {
 "t": "2026-12-03T11:04+05:30"
 },
@@ -1517,6 +1532,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5bbe82b4-9f25-4e96-bc09-00b649b1d6ce.pdf",
 "t": "2026-12-08T18:26+05:30"
 },
+"C2C": {
+"t": "2026-12-10T10:32+05:30"
+},
 "CANDC": {
 "t": "2026-12-09T13:06+05:30"
 },
@@ -1579,6 +1597,9 @@
 },
 "HALDER": {
 "t": "2026-12-09T09:50+05:30"
+},
+"HGSINDIALT": {
+"t": "2026-12-10T10:33+05:30"
 },
 "IL&FSENGG": {
 "t": "2026-12-09T09:54+05:30"
@@ -1652,6 +1673,9 @@
 },
 "INE0UH301010": {
 "t": "2026-12-09T21:55+05:30"
+},
+"INE0XFY01011": {
+"t": "2026-12-10T10:33+05:30"
 },
 "INE0YD401026": {
 "t": "2026-12-09T12:56+05:30"
@@ -1914,6 +1938,12 @@
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13dba15c-4091-47c8-8cfe-60d96faef35a.pdf|C|6",
 "t": "2026-12-03T17:54+05:30"
 },
+"KDL": {
+"t": "2026-12-10T10:31+05:30"
+},
+"KONTOR": {
+"t": "2026-12-10T10:34+05:30"
+},
 "KRISHIVAL": {
 "t": "2026-12-09T21:50+05:30"
 },
@@ -2013,6 +2043,12 @@
 "N:BLB": {
 "t": "2026-12-09T13:10+05:30"
 },
+"N:BOMBAYCOATEDANDSPECIALSTEELS": {
+"t": "2026-12-10T10:33+05:30"
+},
+"N:C2CADVANCEDSYSTEMS": {
+"t": "2026-12-10T10:32+05:30"
+},
 "N:CANDCCONSTRUCTIONS": {
 "t": "2026-12-09T13:06+05:30"
 },
@@ -2080,6 +2116,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca65919b-5eb9-4382-b212-475b428c3338.pdf",
 "t": "2026-12-07T18:13+05:30"
 },
+"N:HGSINDIA": {
+"t": "2026-12-10T10:33+05:30"
+},
 "N:HINDUSTANADHESIVES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/88addc18-6b71-400b-8217-1f4125b2022c.pdf",
 "t": "2026-12-05T13:44+05:30"
@@ -2120,6 +2159,12 @@
 },
 "N:KEYSTONEREALTORS": {
 "t": "2026-12-09T12:52+05:30"
+},
+"N:KONTORSPACE": {
+"t": "2026-12-10T10:34+05:30"
+},
+"N:KOREDIGITAL": {
+"t": "2026-12-10T10:31+05:30"
 },
 "N:KRISHIVALFOODS": {
 "t": "2026-12-09T21:50+05:30"
@@ -2182,6 +2227,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PARACABLES_19112026132943_NSEREPLY.pdf",
 "t": "2026-12-04T11:33+05:30"
 },
+"N:PARAMOUNTDYETEC": {
+"t": "2026-12-10T10:34+05:30"
+},
 "N:PRABHATAMINFRAVENTURE": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fac4ea83-9879-4ac6-924e-f6a0056d33f7.pdf",
@@ -2190,6 +2238,9 @@
 "N:PRADHIN": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
 "t": "2026-12-04T02:02+05:30"
+},
+"N:PRIMECABLEINDUSTRIES": {
+"t": "2026-12-10T10:30+05:30"
 },
 "N:PROGREXVENTURES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
@@ -2204,6 +2255,9 @@
 },
 "N:RADIOWALLANETWORK": {
 "t": "2026-12-07T12:19+05:30"
+},
+"N:RAMATELECOM": {
+"t": "2026-12-10T10:35+05:30"
 },
 "N:RENOLPOLYCHEM": {
 "c": 1,
@@ -2357,8 +2411,14 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PARACABLES_19112026132943_NSEREPLY.pdf",
 "t": "2026-12-04T11:33+05:30"
 },
+"PARAMOUNT": {
+"t": "2026-12-10T10:34+05:30"
+},
 "PFS": {
 "t": "2026-12-07T12:11+05:30"
+},
+"PRIMECAB": {
+"t": "2026-12-10T10:30+05:30"
 },
 "PVP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
@@ -2370,6 +2430,9 @@
 "RNPL": {
 "c": 1,
 "t": "2026-12-08T17:36+05:30"
+},
+"RTL": {
+"t": "2026-12-10T10:35+05:30"
 },
 "RUSTOMJEE": {
 "t": "2026-12-09T12:52+05:30"
@@ -2507,6 +2570,10 @@
 "BASF": {
 "t": "2026-12-09T09:57+05:30",
 "v": 13190.2
+},
+"BCSSL": {
+"t": "2026-12-10T10:35+05:30",
+"v": 505.6
 },
 "BELDING": {
 "t": "2026-12-09T09:57+05:30",
