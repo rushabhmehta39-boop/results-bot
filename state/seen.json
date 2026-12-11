@@ -1470,6 +1470,9 @@
 "NSE SME|SATECH|2026-09-30": {
 "t": "2026-12-11T12:49+05:30"
 },
+"NSE SME|SDREAMS|2026-09-30": {
+"t": "2026-12-11T13:40+05:30"
+},
 "NSE SME|VELS|2026-09-30": {
 "t": "2026-12-10T15:55+05:30"
 },
@@ -3068,7 +3071,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"NSE-sme-IF-218541": {
+"company": "S D Retail Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T13:38:24+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "SDREAMS",
+"t": "2026-12-11T13:40+05:30",
+"uid": "NSE-sme-IF-218541",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218541_11122026133823_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764827_11122026013823_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
