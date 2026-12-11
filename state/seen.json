@@ -702,6 +702,12 @@
 "ANN-sme-106884581-SATECH": {
 "t": "2026-12-11T11:19+05:30"
 },
+"ANN-sme-106884586-REXPIPES": {
+"t": "2026-12-11T11:25+05:30"
+},
+"ANN-sme-106884587-TECHERA": {
+"t": "2026-12-11T11:25+05:30"
+},
 "BANN-0079cc5f-3442-41a9-b6a2-2476f680f9b1": {
 "t": "2026-12-09T20:01+05:30"
 },
@@ -1680,10 +1686,6 @@
 "ESDS": {
 "t": "2026-12-09T13:05+05:30"
 },
-"ESFL": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ESSEN_06112026144050_Clarification.pdf",
-"t": "2026-12-04T11:23+05:30"
-},
 "ESSARSHPNG": {
 "t": "2026-12-09T21:52+05:30"
 },
@@ -1782,10 +1784,6 @@
 },
 "INE0HLU01028": {
 "t": "2026-12-09T12:54+05:30"
-},
-"INE0ITO01014": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ESSEN_06112026144050_Clarification.pdf",
-"t": "2026-12-04T11:23+05:30"
 },
 "INE0JSJ01014": {
 "c": 1,
@@ -2192,10 +2190,6 @@
 "N:ESSARSHIPPING": {
 "t": "2026-12-09T21:52+05:30"
 },
-"N:ESSENSPECIALITYFILMS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ESSEN_06112026144050_Clarification.pdf",
-"t": "2026-12-04T11:23+05:30"
-},
 "N:FCSSOFTWARESOLUTIONS": {
 "t": "2026-12-09T21:54+05:30"
 },
@@ -2401,6 +2395,9 @@
 "c": 1,
 "t": "2026-12-08T17:36+05:30"
 },
+"N:REXPIPESANDCABLESINDUSTRIES": {
+"t": "2026-12-11T11:24+05:30"
+},
 "N:RFBLFLEXIPACK": {
 "t": "2026-12-10T10:40+05:30"
 },
@@ -2543,6 +2540,9 @@
 },
 "N:TBICORN": {
 "t": "2026-12-11T10:55+05:30"
+},
+"N:TECHERAENGINEERINGINDIA": {
+"t": "2026-12-11T11:24+05:30"
 },
 "N:TEJASCARGOINDIA": {
 "t": "2026-12-11T10:37+05:30"
@@ -2687,6 +2687,9 @@
 "REPL": {
 "t": "2026-12-11T10:43+05:30"
 },
+"REXPIPES": {
+"t": "2026-12-11T11:24+05:30"
+},
 "RFBL": {
 "t": "2026-12-10T10:40+05:30"
 },
@@ -2819,6 +2822,9 @@
 },
 "TBI": {
 "t": "2026-12-11T10:55+05:30"
+},
+"TECHERA": {
+"t": "2026-12-11T11:24+05:30"
 },
 "TEJASCARGO": {
 "t": "2026-12-11T10:37+05:30"
