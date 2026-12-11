@@ -1454,6 +1454,9 @@
 "NSE SME|RADIOWALLA|2026-09-30": {
 "t": "2026-12-09T15:39+05:30"
 },
+"NSE SME|SATECH|2026-09-30": {
+"t": "2026-12-11T12:49+05:30"
+},
 "NSE SME|VELS|2026-09-30": {
 "t": "2026-12-10T15:55+05:30"
 },
@@ -3010,10 +3013,6 @@
 "t": "2026-12-11T11:19+05:30",
 "v": 738.0
 },
-"SHK": {
-"t": "2026-12-09T12:47+05:30",
-"v": 1944.1
-},
 "SWASTIKAIN": {
 "t": "2026-12-10T11:15+05:30",
 "v": 645.0
@@ -3029,10 +3028,6 @@
 "VIKASLIFE": {
 "t": "2026-12-11T11:59+05:30",
 "v": 208.1
-},
-"VRLLOG": {
-"t": "2026-12-09T12:47+05:30",
-"v": 5633.0
 },
 "XTRANET": {
 "t": "2026-12-10T10:29+05:30",
@@ -3120,6 +3115,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_539118_1112202611278_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_539118_1112202611278_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_539118_1112202611278_IFIndAs.xml"
+},
+"NSE-sme-IF-218525": {
+"company": "S A Tech Software India Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T12:46:42+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "SATECH",
+"t": "2026-12-11T12:49+05:30",
+"uid": "NSE-sme-IF-218525",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218525_11122026124641_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764810_11122026124641_WEB.xml"
+},
+"NSE-sme-IF-218527": {
+"company": "S A Tech Software India Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T12:48:58+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "SATECH",
+"t": "2026-12-11T12:49+05:30",
+"uid": "NSE-sme-IF-218527",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218527_11122026124858_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764811_11122026124858_WEB.xml"
 }
 },
 "posted": {
