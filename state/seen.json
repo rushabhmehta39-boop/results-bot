@@ -1300,6 +1300,11 @@
 "s": "posted",
 "t": "2026-12-11T12:04+05:30"
 },
+"NSE-equities-IF-218578": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-11T15:52+05:30"
+},
 "NSE-sme-IF-217766": {
 "s": "superseded",
 "t": "2026-12-05T08:00+05:30"
@@ -1406,6 +1411,11 @@
 "NSE-sme-IF-218552": {
 "s": "small",
 "t": "2026-12-11T15:06+05:30"
+},
+"NSE-sme-IF-218578": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-11T15:52+05:30"
 }
 },
 "first_seen": {
@@ -1466,6 +1476,9 @@
 "BSE|545031|2026-09-30": {
 "t": "2026-12-08T18:30+05:30"
 },
+"NSE SME|ABCIND|2026-09-30": {
+"t": "2026-12-11T15:52+05:30"
+},
 "NSE SME|FWSTC|2026-09-30": {
 "t": "2026-12-08T19:21+05:30"
 },
@@ -1507,6 +1520,9 @@
 },
 "NSE|ABAN|2026-09-30": {
 "t": "2026-12-09T10:54+05:30"
+},
+"NSE|ABCIND|2026-09-30": {
+"t": "2026-12-11T15:52+05:30"
 },
 "NSE|BFUTILITIE|2026-09-30": {
 "t": "2026-12-09T11:28+05:30"
@@ -3102,6 +3118,70 @@
 "uid": "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml"
+},
+"NSE-equities-IF-218577": {
+"company": "ABC Industries India Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T15:41:32+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "ABCIND",
+"t": "2026-12-11T15:52+05:30",
+"uid": "NSE-equities-IF-218577",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218577_11122026154131_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764895_11122026034131_WEB.xml"
+},
+"NSE-equities-IF-218578": {
+"company": "ABC Industries India Limited",
+"consolidated": true,
+"filed_at": "2026-12-11T15:42:09+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "ABCIND",
+"t": "2026-12-11T15:52+05:30",
+"uid": "NSE-equities-IF-218578",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218578_11122026154209_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764896_11122026034209_WEB.xml"
+},
+"NSE-sme-IF-218577": {
+"company": "ABC Industries India Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T15:41:32+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "ABCIND",
+"t": "2026-12-11T15:52+05:30",
+"uid": "NSE-sme-IF-218577",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218577_11122026154131_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764895_11122026034131_WEB.xml"
+},
+"NSE-sme-IF-218578": {
+"company": "ABC Industries India Limited",
+"consolidated": true,
+"filed_at": "2026-12-11T15:42:09+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "ABCIND",
+"t": "2026-12-11T15:52+05:30",
+"uid": "NSE-sme-IF-218578",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218578_11122026154209_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764896_11122026034209_WEB.xml"
 }
 },
 "posted": {
