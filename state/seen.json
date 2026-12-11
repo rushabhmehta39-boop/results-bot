@@ -304,21 +304,6 @@
 }
 },
 "ann": {
-"ANN-equities-106881560-ABAN": {
-"t": "2026-12-08T16:59+05:30"
-},
-"ANN-equities-106881727-ANSALAPI": {
-"t": "2026-12-08T18:13+05:30"
-},
-"ANN-equities-106881795-CRYSTALCP": {
-"t": "2026-12-08T18:53+05:30"
-},
-"ANN-equities-106881878-SVPGLOB": {
-"t": "2026-12-08T20:24+05:30"
-},
-"ANN-equities-106881958-GANGOTRI": {
-"t": "2026-12-08T22:52+05:30"
-},
 "ANN-equities-106882184-ZYDUSLIFE": {
 "t": "2026-12-09T09:57+05:30"
 },
@@ -489,30 +474,6 @@
 },
 "ANN-equities-106884604-VIKASLIFE": {
 "t": "2026-12-11T11:59+05:30"
-},
-"ANN-sme-106881568-WATRANA": {
-"t": "2026-12-08T17:04+05:30"
-},
-"ANN-sme-106881610-OPAL": {
-"t": "2026-12-08T17:27+05:30"
-},
-"ANN-sme-106881629-RNPL": {
-"t": "2026-12-08T17:38+05:30"
-},
-"ANN-sme-106881637-OPAL": {
-"t": "2026-12-08T17:44+05:30"
-},
-"ANN-sme-106881649-OPAL": {
-"t": "2026-12-08T17:50+05:30"
-},
-"ANN-sme-106881655-OPAL": {
-"t": "2026-12-08T17:55+05:30"
-},
-"ANN-sme-106881719-OPAL": {
-"t": "2026-12-08T18:13+05:30"
-},
-"ANN-sme-106881726-OPAL": {
-"t": "2026-12-08T18:13+05:30"
 },
 "ANN-sme-106882642-YASHOPTICS": {
 "t": "2026-12-09T16:14+05:30"
@@ -694,17 +655,11 @@
 "BANN-15a28860-56f5-4e1e-a431-6d74b517f59d": {
 "t": "2026-12-09T19:10+05:30"
 },
-"BANN-1b9d98f4-4e90-47ef-92be-9edf66a09e57": {
-"t": "2026-12-08T17:44+05:30"
-},
 "BANN-1e4d60ff-1899-4b7f-be6d-533b656439b4": {
 "t": "2026-12-09T19:27+05:30"
 },
 "BANN-36e137c5-d456-41dd-bb01-898a611bb5ca": {
 "t": "2026-12-09T19:56+05:30"
-},
-"BANN-3db7e7fc-3c33-493c-8e6d-ca72833c1306": {
-"t": "2026-12-08T16:42+05:30"
 },
 "BANN-4cb99852-ac33-41c3-819d-f73a6e2fdb2e": {
 "t": "2026-12-10T15:44+05:30"
@@ -721,14 +676,8 @@
 "BANN-96c6c46f-34fe-4b2f-8976-994e9b38c5ac": {
 "t": "2026-12-10T18:29+05:30"
 },
-"BANN-af3f4765-6b51-462c-ad8b-bb834c14c38c": {
-"t": "2026-12-08T18:30+05:30"
-},
 "BANN-bf1f7f2b-b98f-4c91-89ee-cfe9849a11bb": {
 "t": "2026-12-10T16:58+05:30"
-},
-"BANN-eebde1e4-4c06-4b51-bc48-1bf8bdbfac8e": {
-"t": "2026-12-08T17:44+05:30"
 }
 },
 "filings": {
@@ -824,10 +773,6 @@
 "s": "superseded",
 "t": "2026-12-10T18:23+05:30"
 },
-"BSE-Integrated_Finance_Ind_As_544956_3122026184134_IFIndAs.xml": {
-"s": "superseded",
-"t": "2026-12-04T18:50+05:30"
-},
 "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-09T18:31+05:30"
@@ -835,10 +780,6 @@
 "BSE-Integrated_Finance_NBFC_540268_9122026192716_IFNBFC.xml": {
 "s": "small",
 "t": "2026-12-09T21:34+05:30"
-},
-"BSE-Integrated_Finance_NBFC_542911_412202619274_IFNBFC.xml": {
-"s": "small",
-"t": "2026-12-04T20:05+05:30"
 },
 "NSE-equities-IF-217772": {
 "s": "old",
@@ -1425,9 +1366,6 @@
 }
 },
 "first_seen": {
-"BSE|500371|2026-09-30": {
-"t": "2026-12-08T17:49+05:30"
-},
 "BSE|523204|2026-09-30": {
 "t": "2026-12-09T10:54+05:30"
 },
@@ -1436,6 +1374,9 @@
 },
 "BSE|532430|2026-09-30": {
 "t": "2026-12-09T11:28+05:30"
+},
+"BSE|532771|2026-09-30": {
+"t": "2026-12-11T23:22+05:30"
 },
 "BSE|532867|2026-09-30": {
 "t": "2026-12-09T11:50+05:30"
@@ -1458,8 +1399,14 @@
 "BSE|540696|2026-09-30": {
 "t": "2026-12-09T20:01+05:30"
 },
+"BSE|541299|2026-09-30": {
+"t": "2026-12-11T23:22+05:30"
+},
 "BSE|541302|2026-09-30": {
 "t": "2026-12-10T16:12+05:30"
+},
+"BSE|541337|2026-03-31": {
+"t": "2026-12-11T23:22+05:30"
 },
 "BSE|542655|2026-06-30": {
 "t": "2026-12-10T17:09+05:30"
@@ -1479,17 +1426,14 @@
 "BSE|544686|2026-09-30": {
 "t": "2026-12-10T13:08+05:30"
 },
-"BSE|545031|2026-09-30": {
-"t": "2026-12-08T18:30+05:30"
-},
 "NSE SME|ABCIND|2026-09-30": {
 "t": "2026-12-11T15:52+05:30"
 },
-"NSE SME|FWSTC|2026-09-30": {
-"t": "2026-12-08T19:21+05:30"
-},
 "NSE SME|INFOBEAN|2026-09-30": {
 "t": "2026-12-09T18:59+05:30"
+},
+"NSE SME|KONTOR|2026-09-30": {
+"t": "2026-12-11T23:22+05:30"
 },
 "NSE SME|KRISHIVAL|2026-09-30": {
 "t": "2026-12-10T13:26+05:30"
@@ -1521,9 +1465,6 @@
 "NSE SME|VELS|2026-09-30": {
 "t": "2026-12-10T15:55+05:30"
 },
-"NSE SME|WATRANA|2026-09-30": {
-"t": "2026-12-08T19:27+05:30"
-},
 "NSE|ABAN|2026-09-30": {
 "t": "2026-12-09T10:54+05:30"
 },
@@ -1536,9 +1477,6 @@
 "NSE|COALINDIA|2026-09-30": {
 "t": "2026-12-10T13:20+05:30"
 },
-"NSE|CRYSTALCP|2026-09-30": {
-"t": "2026-12-08T18:30+05:30"
-},
 "NSE|DHRUV|2026-09-30": {
 "t": "2026-12-10T16:12+05:30"
 },
@@ -1547,6 +1485,9 @@
 },
 "NSE|JAINREC|2026-09-30": {
 "t": "2026-12-09T17:05+05:30"
+},
+"NSE|JHS|2026-09-30": {
+"t": "2026-12-11T23:22+05:30"
 },
 "NSE|KRISHIVAL|2026-09-30": {
 "t": "2026-12-10T13:26+05:30"
@@ -1599,10 +1540,14 @@
 },
 "ASMS": {
 "c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BARTRONICS1_11122026104040_NSE_reply_on_financial_result.pdf",
 "t": "2026-12-07T21:28+05:30"
 },
 "ATLANTAA": {
 "t": "2026-12-09T21:48+05:30"
+},
+"BAHETI": {
+"t": "2026-12-11T19:51+05:30"
 },
 "BASF": {
 "t": "2026-12-09T09:47+05:30"
@@ -1623,20 +1568,12 @@
 "BILVYAPAR": {
 "t": "2026-12-09T16:01+05:30"
 },
-"BKMINDST": {
-"c": 1,
-"t": "2026-12-04T19:54+05:30"
-},
 "BLBLIMITED": {
 "t": "2026-12-09T13:10+05:30"
 },
 "BSE:500371": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad8a7a68-0a10-4293-ae31-031772aa7b39.pdf",
 "t": "2026-12-08T17:41+05:30"
-},
-"BSE:511060": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccbfe0c1-070b-4010-8b0b-904bc898ee64.pdf",
-"t": "2026-12-04T19:10+05:30"
 },
 "BSE:514428": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/88addc18-6b71-400b-8217-1f4125b2022c.pdf",
@@ -1663,6 +1600,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/484fadf3-9c20-4131-b195-594e0846979c.pdf",
 "t": "2026-12-09T20:53+05:30"
 },
+"BSE:538351": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd8a3a07-0a1b-46d3-ab12-5ce86057b32f.pdf",
+"t": "2026-12-11T17:17+05:30"
+},
 "BSE:539917": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/722678da-4b03-42c6-9c2e-523540daf69f.pdf",
 "t": "2026-12-10T18:26+05:30"
@@ -1670,6 +1611,10 @@
 "BSE:540696": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4cde10a6-be3b-410b-8033-0eddf1fb8260.pdf",
 "t": "2026-12-09T19:22+05:30"
+},
+"BSE:541299": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c40aff-d528-4518-969d-b5050a1c5f8d.pdf",
+"t": "2026-12-11T21:36+05:30"
 },
 "BSE:541337": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4320e65f-07f3-463b-bcff-267844c52c85.pdf",
@@ -1679,11 +1624,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31e1061-4666-412b-8030-2cfd472b23a4.pdf",
 "t": "2026-12-10T16:56+05:30"
 },
-"BSE:542911": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9251307e-d0df-4c52-b598-c26e39d73f9b.pdf",
-"t": "2026-12-04T19:26+05:30"
-},
 "BSE:543065": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7ed726b-599a-4fbc-b580-c5574e0c44d6.pdf",
 "t": "2026-12-05T13:33+05:30"
@@ -1692,6 +1632,11 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a8ac79b-9473-4452-bab1-0f86c4119353.pdf",
 "t": "2026-12-09T19:10+05:30"
+},
+"BSE:544607": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7c40121-a8f6-45e4-94c0-063552205fe8.pdf",
+"t": "2026-12-11T18:14+05:30"
 },
 "BSE:544686": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e58f6d6e-7ac0-47ae-8d09-8d04338e5f66.pdf",
@@ -1704,6 +1649,9 @@
 },
 "C2C": {
 "t": "2026-12-10T10:32+05:30"
+},
+"CALSOFT": {
+"t": "2026-12-11T18:43+05:30"
 },
 "CANDC": {
 "t": "2026-12-09T13:06+05:30"
@@ -1719,6 +1667,9 @@
 },
 "COALINDIA": {
 "t": "2026-12-07T11:00+05:30"
+},
+"CREATIVEYE": {
+"t": "2026-12-11T19:03+05:30"
 },
 "CREDITACC": {
 "t": "2026-12-07T10:36+05:30"
@@ -1736,6 +1687,9 @@
 },
 "DRREDDY": {
 "t": "2026-12-07T10:34+05:30"
+},
+"DSSL": {
+"t": "2026-12-11T18:44+05:30"
 },
 "ESDS": {
 "t": "2026-12-09T13:05+05:30"
@@ -1773,8 +1727,14 @@
 "HALDER": {
 "t": "2026-12-09T09:50+05:30"
 },
+"HEROMOTORS": {
+"t": "2026-12-11T18:42+05:30"
+},
 "HGSINDIALT": {
 "t": "2026-12-10T10:33+05:30"
+},
+"HINDWAREAP": {
+"t": "2026-12-11T19:01+05:30"
 },
 "ICELCO": {
 "t": "2026-12-10T10:57+05:30"
@@ -1797,11 +1757,23 @@
 "INE010B01027": {
 "t": "2026-12-09T09:46+05:30"
 },
+"INE012G01022": {
+"t": "2026-12-11T18:42+05:30"
+},
 "INE024L01019": {
 "t": "2026-12-07T12:12+05:30"
 },
+"INE029Q01017": {
+"t": "2026-12-11T19:51+05:30"
+},
 "INE039B01026": {
 "t": "2026-12-09T16:09+05:30"
+},
+"INE03V001013": {
+"t": "2026-12-11T18:47+05:30"
+},
+"INE05AN01011": {
+"t": "2026-12-11T19:01+05:30"
 },
 "INE05TO01019": {
 "t": "2026-12-09T13:19+05:30"
@@ -1829,6 +1801,7 @@
 "t": "2026-12-09T21:50+05:30"
 },
 "INE0H9F01037": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_10122026114202_ClarificationFR.pdf",
 "t": "2026-12-09T15:56+05:30"
 },
 "INE0HLU01028": {
@@ -1860,15 +1833,14 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/crystalcrop_08122026184932_Outcome_of_Board_Meeting.pdf",
 "t": "2026-12-08T18:50+05:30"
 },
+"INE108E01023": {
+"t": "2026-12-11T19:03+05:30"
+},
 "INE115S01010": {
 "t": "2026-12-09T09:50+05:30"
 },
 "INE122M01019": {
 "t": "2026-12-09T21:52+05:30"
-},
-"INE122N01017": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccbfe0c1-070b-4010-8b0b-904bc898ee64.pdf",
-"t": "2026-12-04T19:10+05:30"
 },
 "INE151G01010": {
 "t": "2026-12-09T12:51+05:30"
@@ -1876,11 +1848,6 @@
 "INE161L01027": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31e1061-4666-412b-8030-2cfd472b23a4.pdf",
 "t": "2026-12-10T17:00+05:30"
-},
-"INE165G01010": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9251307e-d0df-4c52-b598-c26e39d73f9b.pdf",
-"t": "2026-12-04T19:26+05:30"
 },
 "INE16NZ01023": {
 "t": "2026-12-09T12:53+05:30"
@@ -1910,9 +1877,15 @@
 "INE227W01023": {
 "t": "2026-12-07T11:00+05:30"
 },
+"INE230B01021": {
+"t": "2026-12-11T19:03+05:30"
+},
 "INE243D01012": {
 "c": 1,
 "t": "2026-12-09T10:05+05:30"
+},
+"INE248A01017": {
+"t": "2026-12-11T19:02+05:30"
 },
 "INE263M01029": {
 "t": "2026-12-09T12:52+05:30"
@@ -1962,6 +1935,15 @@
 "c": 1,
 "t": "2026-12-09T19:19+05:30"
 },
+"INE388G01026": {
+"t": "2026-12-11T18:58+05:30"
+},
+"INE398A01010": {
+"t": "2026-12-11T19:04+05:30"
+},
+"INE417B01040": {
+"t": "2026-12-11T18:44+05:30"
+},
 "INE421A01028": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1cdba0f6-c302-4cd7-a288-9b892994f6ca.pdf",
 "t": "2026-12-08T16:56+05:30"
@@ -2005,6 +1987,9 @@
 "INE524A01029": {
 "t": "2026-12-09T09:48+05:30"
 },
+"INE526B01014": {
+"t": "2026-12-11T18:43+05:30"
+},
 "INE538C01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad8a7a68-0a10-4293-ae31-031772aa7b39.pdf",
 "t": "2026-12-08T17:41+05:30"
@@ -2025,6 +2010,10 @@
 "INE615R01029": {
 "t": "2026-12-09T16:09+05:30"
 },
+"INE663P01015": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd8a3a07-0a1b-46d3-ab12-5ce86057b32f.pdf",
+"t": "2026-12-11T17:17+05:30"
+},
 "INE670B01028": {
 "t": "2026-12-08T22:47+05:30"
 },
@@ -2037,19 +2026,23 @@
 "INE763M01028": {
 "t": "2026-12-09T12:55+05:30"
 },
+"INE771A01026": {
+"t": "2026-12-11T18:46+05:30"
+},
 "INE791A01024": {
 "t": "2026-12-09T13:10+05:30"
 },
 "INE802C01017": {
 "t": "2026-12-07T10:26+05:30"
 },
-"INE831Q01016": {
-"c": 1,
-"t": "2026-12-04T19:54+05:30"
-},
 "INE844D01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
 "t": "2026-12-05T17:14+05:30"
+},
+"INE855F01042": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BARTRONICS1_11122026104040_NSE_reply_on_financial_result.pdf",
+"t": "2026-12-11T18:06+05:30"
 },
 "INE869Y01010": {
 "t": "2026-12-11T10:40+05:30"
@@ -2087,6 +2080,9 @@
 },
 "INVENTURE": {
 "t": "2026-12-09T13:00+05:30"
+},
+"ITI": {
+"t": "2026-12-11T19:02+05:30"
 },
 "JAINREC": {
 "t": "2026-12-09T12:56+05:30"
@@ -2131,6 +2127,9 @@
 "MERCURYEV": {
 "t": "2026-12-09T12:55+05:30"
 },
+"MIRZAINT": {
+"t": "2026-12-11T18:46+05:30"
+},
 "MOBIKWIK": {
 "t": "2026-12-09T12:54+05:30"
 },
@@ -2147,6 +2146,10 @@
 "N:ABCINDUSTRIESINDIA": {
 "t": "2026-12-09T14:32+05:30"
 },
+"N:AFENTERPRISES": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd8a3a07-0a1b-46d3-ab12-5ce86057b32f.pdf",
+"t": "2026-12-11T17:17+05:30"
+},
 "N:AKMEFINTRADEINDIA": {
 "t": "2026-12-07T11:01+05:30"
 },
@@ -2160,13 +2163,16 @@
 "N:APOLLOHOSPITALSENTERPRISE": {
 "t": "2026-12-09T21:53+05:30"
 },
-"N:ASSAMENTRADE": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9251307e-d0df-4c52-b598-c26e39d73f9b.pdf",
-"t": "2026-12-04T19:26+05:30"
-},
 "N:ATLANTAA": {
 "t": "2026-12-09T21:48+05:30"
+},
+"N:AVIOSMARTMARKETSTACK": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BARTRONICS1_11122026104040_NSE_reply_on_financial_result.pdf",
+"t": "2026-12-11T18:06+05:30"
+},
+"N:BAHETIRECYCLINGINDUSTRIES": {
+"t": "2026-12-11T19:51+05:30"
 },
 "N:BASFINDIA": {
 "t": "2026-12-09T09:47+05:30"
@@ -2184,10 +2190,6 @@
 "N:BILVYAPAR": {
 "t": "2026-12-09T16:01+05:30"
 },
-"N:BKMINDUSTRIES": {
-"c": 1,
-"t": "2026-12-04T19:54+05:30"
-},
 "N:BLB": {
 "t": "2026-12-09T13:10+05:30"
 },
@@ -2196,6 +2198,9 @@
 },
 "N:C2CADVANCEDSYSTEMS": {
 "t": "2026-12-10T10:32+05:30"
+},
+"N:CALIFORNIASOFTWARECOMPANY": {
+"t": "2026-12-11T18:43+05:30"
 },
 "N:CANDCCONSTRUCTIONS": {
 "t": "2026-12-09T13:06+05:30"
@@ -2212,6 +2217,9 @@
 "N:COALINDIA": {
 "t": "2026-12-07T11:00+05:30"
 },
+"N:CREATIVEEYE": {
+"t": "2026-12-11T19:03+05:30"
+},
 "N:CREDITACCESSGRAMEEN": {
 "t": "2026-12-07T10:36+05:30"
 },
@@ -2226,8 +2234,15 @@
 "N:DIAMINESANDCHEMICALS": {
 "t": "2026-12-07T12:15+05:30"
 },
+"N:DRLALCHANDANILABS": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c40aff-d528-4518-969d-b5050a1c5f8d.pdf",
+"t": "2026-12-11T21:36+05:30"
+},
 "N:DRREDDYSLABORATORIES": {
 "t": "2026-12-07T10:34+05:30"
+},
+"N:DYNACONSSYSTEMSANDSOLUTIONS": {
+"t": "2026-12-11T18:44+05:30"
 },
 "N:ESDSSOFTWARESOLUTION": {
 "t": "2026-12-09T13:05+05:30"
@@ -2269,12 +2284,18 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca65919b-5eb9-4382-b212-475b428c3338.pdf",
 "t": "2026-12-07T18:13+05:30"
 },
+"N:HEROMOTORS": {
+"t": "2026-12-11T18:42+05:30"
+},
 "N:HGSINDIA": {
 "t": "2026-12-10T10:33+05:30"
 },
 "N:HINDUSTANADHESIVES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/88addc18-6b71-400b-8217-1f4125b2022c.pdf",
 "t": "2026-12-05T13:44+05:30"
+},
+"N:HINDWAREHOMEINNOVATION": {
+"t": "2026-12-11T19:01+05:30"
 },
 "N:ICELECTRICALSCOMPANY": {
 "t": "2026-12-10T10:57+05:30"
@@ -2291,6 +2312,9 @@
 "N:INVENTUREGROWTHANDSECURITIES": {
 "t": "2026-12-09T13:00+05:30"
 },
+"N:ITI": {
+"t": "2026-12-11T19:02+05:30"
+},
 "N:JAINRESOURCERECYCLING": {
 "t": "2026-12-09T12:56+05:30"
 },
@@ -2301,10 +2325,6 @@
 "N:JHSSVENDGAARDLABORATORIES": {
 "c": 1,
 "t": "2026-12-07T10:21+05:30"
-},
-"N:JUMBOFINANCE": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccbfe0c1-070b-4010-8b0b-904bc898ee64.pdf",
-"t": "2026-12-04T19:10+05:30"
 },
 "N:KCDINDUSTRIESINDIA": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4cde10a6-be3b-410b-8033-0eddf1fb8260.pdf",
@@ -2350,6 +2370,9 @@
 "N:MILESTONEFURNITURE": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4320e65f-07f3-463b-bcff-267844c52c85.pdf",
 "t": "2026-12-07T11:41+05:30"
+},
+"N:MIRZAINTERNATIONAL": {
+"t": "2026-12-11T18:46+05:30"
 },
 "N:MITSHIINDIA": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
@@ -2451,6 +2474,7 @@
 "t": "2026-12-07T12:34+05:30"
 },
 "N:SAIPARENTERALS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_10122026114202_ClarificationFR.pdf",
 "t": "2026-12-09T15:56+05:30"
 },
 "N:SAJHOTELS": {
@@ -2497,6 +2521,11 @@
 "N:SHAYONAENGINEERING": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e58f6d6e-7ac0-47ae-8d09-8d04338e5f66.pdf",
 "t": "2026-12-09T17:25+05:30"
+},
+"N:SHININGTOOLS": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7c40121-a8f6-45e4-94c0-063552205fe8.pdf",
+"t": "2026-12-11T18:14+05:30"
 },
 "N:SHIVALICPOWERCONTROL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SHIVALIC_07122026093525_FINANCIALRESULTS_30092026.pdf",
@@ -2548,6 +2577,9 @@
 "N:STEELSTRIPSWHEELS": {
 "t": "2026-12-07T10:26+05:30"
 },
+"N:SUNDARAMMULTIPAP": {
+"t": "2026-12-11T19:03+05:30"
+},
 "N:SUNRESTLIFESCIENCE": {
 "c": 1,
 "t": "2026-12-07T12:11+05:30"
@@ -2595,11 +2627,17 @@
 "N:TRUCAPFINANCE": {
 "t": "2026-12-09T16:09+05:30"
 },
+"N:TWAMEVCONSTRUCTIONANDINFRASTRUCTURE": {
+"t": "2026-12-11T18:58+05:30"
+},
 "N:UNICOMMERCEESOLUTIONS": {
 "t": "2026-12-07T10:25+05:30"
 },
 "N:UNIINFOTELECOMSERVICES": {
 "t": "2026-12-11T10:37+05:30"
+},
+"N:UNIVERSUSPHOTOIMAGINGS": {
+"t": "2026-12-11T18:47+05:30"
 },
 "N:UTKALSPECIALITYINDUSTRIESINDIA": {
 "t": "2026-12-09T17:29+05:30"
@@ -2616,9 +2654,8 @@
 "N:VELSFILMINTERNATIONAL": {
 "t": "2026-12-10T10:39+05:30"
 },
-"N:VICTORYELECTRICVEHICLESINTERNATIONAL": {
-"pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
-"t": "2026-12-04T19:08+05:30"
+"N:VENKYSINDIA": {
+"t": "2026-12-11T19:04+05:30"
 },
 "N:VIKASLIFECARE": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31e1061-4666-412b-8030-2cfd472b23a4.pdf",
@@ -2748,6 +2785,7 @@
 "t": "2026-12-07T12:34+05:30"
 },
 "SAIPARENT": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_10122026114202_ClarificationFR.pdf",
 "t": "2026-12-09T15:56+05:30"
 },
 "SAJHOTELS": {
@@ -2833,6 +2871,9 @@
 "STEELXIND": {
 "t": "2026-12-09T09:57+05:30"
 },
+"SUNDARAM": {
+"t": "2026-12-11T19:03+05:30"
+},
 "SUNREST": {
 "c": 1,
 "t": "2026-12-07T12:11+05:30"
@@ -2869,6 +2910,9 @@
 "TEMBO": {
 "t": "2026-12-11T10:40+05:30"
 },
+"TICL": {
+"t": "2026-12-11T18:58+05:30"
+},
 "TIRUPATIFL": {
 "t": "2026-12-11T10:51+05:30"
 },
@@ -2880,6 +2924,9 @@
 },
 "UNIINFO": {
 "t": "2026-12-11T10:37+05:30"
+},
+"UNIVPHOTO": {
+"t": "2026-12-11T18:47+05:30"
 },
 "UTKAL": {
 "t": "2026-12-09T17:29+05:30"
@@ -2893,9 +2940,8 @@
 "VELS": {
 "t": "2026-12-10T10:39+05:30"
 },
-"VICTORYEV": {
-"pdf": "https://nsearchives.nseindia.in/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
-"t": "2026-12-04T19:08+05:30"
+"VENKEYS": {
+"t": "2026-12-11T19:04+05:30"
 },
 "VIESL": {
 "t": "2026-12-10T10:51+05:30"
@@ -2938,10 +2984,6 @@
 }
 },
 "mcap": {
-"ATLANTAA": {
-"t": "2026-12-09T21:51+05:30",
-"v": 265.8
-},
 "BCSSL": {
 "t": "2026-12-10T10:35+05:30",
 "v": 505.6
@@ -2954,17 +2996,9 @@
 "t": "2026-12-10T15:44+05:30",
 "v": 30.3
 },
-"BSE:531885": {
-"t": "2026-12-09T20:54+05:30",
-"v": 2.7
-},
 "BSE:539917": {
 "t": "2026-12-10T18:29+05:30",
 "v": 86.1
-},
-"BSE:540696": {
-"t": "2026-12-09T19:27+05:30",
-"v": 6.5
 },
 "BSE:541337": {
 "t": "2026-12-10T21:49+05:30",
@@ -2974,45 +3008,13 @@
 "t": "2026-12-10T16:58+05:30",
 "v": 217.3
 },
-"BSE:543464": {
-"t": "2026-12-09T19:10+05:30",
-"v": 197.2
-},
-"BSE:544686": {
-"t": "2026-12-09T17:28+05:30",
-"v": 86.3
-},
 "DHRUV": {
 "t": "2026-12-10T10:01+05:30",
 "v": 33.9
 },
-"ESSARSHPNG": {
-"t": "2026-12-09T21:56+05:30",
-"v": 327.6
-},
-"FCSSOFT": {
-"t": "2026-12-09T21:56+05:30",
-"v": 227.4
-},
-"KRISHIVAL": {
-"t": "2026-12-09T21:51+05:30",
-"v": 882.8
-},
-"MADHUCON": {
-"t": "2026-12-09T19:22+05:30",
-"v": 31.0
-},
-"OMNI": {
-"t": "2026-12-09T21:56+05:30",
-"v": 7275.3
-},
 "RAJESHEXPO": {
 "t": "2026-12-11T10:40+05:30",
 "v": 1169.2
-},
-"SANWARIA": {
-"t": "2026-12-09T17:28+05:30",
-"v": 36.1
 },
 "SHIVAUM": {
 "t": "2026-12-11T11:19+05:30",
@@ -3097,6 +3099,54 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-IFOtherthan_541299_11122026211644_IFOtherthan.xml": {
+"company": "Dr Lalchandani Labs Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "541299",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-11T23:22+05:30",
+"uid": "BSE-IFOtherthan_541299_11122026211644_IFOtherthan.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_541299_11122026211644_IFOtherthan.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_541299_11122026211644_IFOtherthan.xml"
+},
+"BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml": {
+"company": "JHS Svendgaard Laboratories Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "532771",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-11T23:22+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.xml": {
+"company": "Milestone Furniture Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "541337",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-11T23:22+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml": {
 "company": "ABC Industries India Ltd",
 "consolidated": false,
@@ -3112,6 +3162,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml"
+},
+"NSE-equities-IF-218611": {
+"company": "JHS Svendgaard Laboratories Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T17:15:20+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "JHS",
+"t": "2026-12-11T23:22+05:30",
+"uid": "NSE-equities-IF-218611",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218611_11122026171519_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764960_11122026051518_WEB.xml"
+},
+"NSE-sme-IF-218675": {
+"company": "Kontor Space Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T23:10:13+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "KONTOR",
+"t": "2026-12-11T23:22+05:30",
+"uid": "NSE-sme-IF-218675",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218675_11122026231012_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1765077_11122026111012_WEB.xml"
 }
 },
 "posted": {
