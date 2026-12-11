@@ -759,6 +759,10 @@
 "s": "small",
 "t": "2026-12-07T19:42+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-11T08:04+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_532430_9122026112148_IFIndAs.xml": {
 "s": "dup",
 "t": "2026-12-10T11:32+05:30"
@@ -826,14 +830,6 @@
 "BSE-Integrated_Finance_NBFC_542911_412202619274_IFNBFC.xml": {
 "s": "small",
 "t": "2026-12-04T20:05+05:30"
-},
-"NSE-equities-IF-217467": {
-"s": "old",
-"t": "2026-12-04T08:03+05:30"
-},
-"NSE-equities-IF-217468": {
-"s": "old",
-"t": "2026-12-04T08:03+05:30"
 },
 "NSE-equities-IF-217772": {
 "s": "old",
@@ -2955,24 +2951,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml": {
-"company": "SVA India Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "531885",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-09T23:29+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -10324,6 +10303,10 @@
 "531866": {
 "t": "2026-11-13T21:29+05:30",
 "v": "INE817D01013"
+},
+"531885": {
+"t": "2026-12-11T08:04+05:30",
+"v": "INE763K01014"
 },
 "531888": {
 "t": "2026-11-13T19:17+05:30",
@@ -21786,6 +21769,10 @@
 "INE762D01011": {
 "t": "2026-11-14T22:12+05:30",
 "v": 3118200
+},
+"INE763K01014": {
+"t": "2026-12-11T08:04+05:30",
+"v": 3302600
 },
 "INE764D01017": {
 "t": "2026-11-06T23:15+05:30",
