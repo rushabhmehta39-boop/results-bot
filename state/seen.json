@@ -1402,6 +1402,11 @@
 "NSE-sme-IF-218544": {
 "s": "small",
 "t": "2026-12-11T14:03+05:30"
+},
+"NSE-sme-IF-218552": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-11T14:49+05:30"
 }
 },
 "first_seen": {
@@ -1491,6 +1496,9 @@
 },
 "NSE SME|SDREAMS|2026-09-30": {
 "t": "2026-12-11T13:40+05:30"
+},
+"NSE SME|SIDDHIKA|2026-09-30": {
+"t": "2026-12-11T14:49+05:30"
 },
 "NSE SME|VELS|2026-09-30": {
 "t": "2026-12-10T15:55+05:30"
@@ -3082,7 +3090,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"NSE-sme-IF-218552": {
+"company": "Siddhika Coatings Limited",
+"consolidated": true,
+"filed_at": "2026-12-11T14:41:59+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "SIDDHIKA",
+"t": "2026-12-11T14:49+05:30",
+"uid": "NSE-sme-IF-218552",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218552_11122026144158_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764847_11122026024158_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
