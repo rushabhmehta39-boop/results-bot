@@ -1388,14 +1388,20 @@
 "t": "2026-12-11T13:06+05:30"
 },
 "NSE-sme-IF-218541": {
-"n": 1,
-"s": "retry",
-"t": "2026-12-11T13:57+05:30"
+"s": "small",
+"t": "2026-12-11T14:03+05:30"
+},
+"NSE-sme-IF-218542": {
+"s": "superseded",
+"t": "2026-12-11T14:03+05:30"
+},
+"NSE-sme-IF-218543": {
+"s": "superseded",
+"t": "2026-12-11T14:03+05:30"
 },
 "NSE-sme-IF-218544": {
-"n": 3,
-"s": "retry",
-"t": "2026-12-11T13:57+05:30"
+"s": "small",
+"t": "2026-12-11T14:03+05:30"
 }
 },
 "first_seen": {
@@ -3084,72 +3090,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"NSE-sme-IF-218541": {
-"company": "S D Retail Limited",
-"consolidated": false,
-"filed_at": "2026-12-11T13:38:24+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "SDREAMS",
-"t": "2026-12-11T13:40+05:30",
-"uid": "NSE-sme-IF-218541",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218541_11122026133823_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764827_11122026013823_WEB.xml"
-},
-"NSE-sme-IF-218542": {
-"company": "P. E. Analytics Limited",
-"consolidated": false,
-"filed_at": "2026-12-11T13:42:17+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "PROPEQUITY",
-"t": "2026-12-11T13:46+05:30",
-"uid": "NSE-sme-IF-218542",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218542_11122026134216_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764828_11122026014216_WEB.xml"
-},
-"NSE-sme-IF-218543": {
-"company": "P. E. Analytics Limited",
-"consolidated": false,
-"filed_at": "2026-12-11T13:42:53+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "PROPEQUITY",
-"t": "2026-12-11T13:46+05:30",
-"uid": "NSE-sme-IF-218543",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218543_11122026134253_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764829_11122026014252_WEB.xml"
-},
-"NSE-sme-IF-218544": {
-"company": "P. E. Analytics Limited",
-"consolidated": true,
-"filed_at": "2026-12-11T13:43:41+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "PROPEQUITY",
-"t": "2026-12-11T13:46+05:30",
-"uid": "NSE-sme-IF-218544",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218544_11122026134340_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764830_11122026014340_WEB.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -6814,8 +6755,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-11T13:06+05:30",
-"v": "INE0BSN01013"
+"t": "2026-12-11T14:03+05:30",
+"v": "INE0KN801013"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -15664,7 +15605,7 @@
 "v": 15015000
 },
 "INE0KN801013": {
-"t": "2026-11-14T14:30+05:30",
+"t": "2026-12-11T14:03+05:30",
 "v": 10879900
 },
 "INE0KNT01012": {
@@ -16906,6 +16847,10 @@
 "INE0WXM01011": {
 "t": "2026-11-14T11:35+05:30",
 "v": 24427000
+},
+"INE0X6F01017": {
+"t": "2026-12-11T14:03+05:30",
+"v": 18722400
 },
 "INE0X6O01027": {
 "t": "2026-11-13T08:05+05:30",
