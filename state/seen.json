@@ -1457,6 +1457,9 @@
 "BSE|543669|2026-09-30": {
 "t": "2026-12-09T18:19+05:30"
 },
+"BSE|544522|2026-09-30": {
+"t": "2026-12-11T15:45+05:30"
+},
 "BSE|544686|2026-09-30": {
 "t": "2026-12-10T13:08+05:30"
 },
@@ -3083,7 +3086,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml": {
+"company": "ABC Industries India Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "544522",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-11T15:45+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
