@@ -1386,6 +1386,11 @@
 "NSE-sme-IF-218530": {
 "s": "small",
 "t": "2026-12-11T13:06+05:30"
+},
+"NSE-sme-IF-218544": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-11T13:46+05:30"
 }
 },
 "first_seen": {
@@ -1463,6 +1468,9 @@
 },
 "NSE SME|OPAL|2026-03-31": {
 "t": "2026-12-09T12:47+05:30"
+},
+"NSE SME|PROPEQUITY|2026-09-30": {
+"t": "2026-12-11T13:46+05:30"
 },
 "NSE SME|RADIOWALLA|2026-09-30": {
 "t": "2026-12-09T15:39+05:30"
@@ -3087,6 +3095,54 @@
 "uid": "NSE-sme-IF-218541",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218541_11122026133823_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764827_11122026013823_WEB.xml"
+},
+"NSE-sme-IF-218542": {
+"company": "P. E. Analytics Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T13:42:17+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "PROPEQUITY",
+"t": "2026-12-11T13:46+05:30",
+"uid": "NSE-sme-IF-218542",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218542_11122026134216_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764828_11122026014216_WEB.xml"
+},
+"NSE-sme-IF-218543": {
+"company": "P. E. Analytics Limited",
+"consolidated": false,
+"filed_at": "2026-12-11T13:42:53+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "PROPEQUITY",
+"t": "2026-12-11T13:46+05:30",
+"uid": "NSE-sme-IF-218543",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218543_11122026134253_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764829_11122026014252_WEB.xml"
+},
+"NSE-sme-IF-218544": {
+"company": "P. E. Analytics Limited",
+"consolidated": true,
+"filed_at": "2026-12-11T13:43:41+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "PROPEQUITY",
+"t": "2026-12-11T13:46+05:30",
+"uid": "NSE-sme-IF-218544",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218544_11122026134340_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764830_11122026014340_WEB.xml"
 }
 },
 "posted": {
