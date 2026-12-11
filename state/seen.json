@@ -1373,6 +1373,11 @@
 "NSE-sme-IF-218415": {
 "s": "small",
 "t": "2026-12-10T16:01+05:30"
+},
+"NSE-sme-IF-218530": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-11T12:55+05:30"
 }
 },
 "first_seen": {
@@ -2993,10 +2998,6 @@
 "t": "2026-12-11T10:40+05:30",
 "v": 1169.2
 },
-"RUSTOMJEE": {
-"t": "2026-12-09T12:53+05:30",
-"v": 4718.1
-},
 "SAIPARENT": {
 "t": "2026-12-09T16:02+05:30",
 "v": 2090.3
@@ -3004,10 +3005,6 @@
 "SANWARIA": {
 "t": "2026-12-09T17:28+05:30",
 "v": 36.1
-},
-"SHANKARA": {
-"t": "2026-12-09T12:53+05:30",
-"v": 250.2
 },
 "SHIVAUM": {
 "t": "2026-12-11T11:19+05:30",
@@ -3147,6 +3144,22 @@
 "uid": "NSE-sme-IF-218527",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218527_11122026124858_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764811_11122026124858_WEB.xml"
+},
+"NSE-sme-IF-218530": {
+"company": "S A Tech Software India Limited",
+"consolidated": true,
+"filed_at": "2026-12-11T12:52:51+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "SATECH",
+"t": "2026-12-11T12:55+05:30",
+"uid": "NSE-sme-IF-218530",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218530_11122026125250_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1764814_11122026125250_WEB.xml"
 }
 },
 "posted": {
