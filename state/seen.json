@@ -632,6 +632,9 @@
 "BANN-71d07be2-b1ad-42fe-b98f-994617357f68": {
 "t": "2026-12-12T08:03+05:30"
 },
+"BANN-79e77a51-814c-4c1f-b17b-a4fc91e07d26": {
+"t": "2026-12-12T15:46+05:30"
+},
 "BANN-96c6c46f-34fe-4b2f-8976-994e9b38c5ac": {
 "t": "2026-12-10T18:29+05:30"
 },
@@ -1538,6 +1541,10 @@
 "BSE:526407": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca65919b-5eb9-4382-b212-475b428c3338.pdf",
 "t": "2026-12-07T18:13+05:30"
+},
+"BSE:526799": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d064d3f-a984-4dd5-ad7b-a85597b24aea.pdf",
+"t": "2026-12-12T15:46+05:30"
 },
 "BSE:531265": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
@@ -2576,6 +2583,10 @@
 "N:UNIINFOTELECOMSERVICES": {
 "t": "2026-12-11T10:37+05:30"
 },
+"N:UNIONQUALITYPLASTICS": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d064d3f-a984-4dd5-ad7b-a85597b24aea.pdf",
+"t": "2026-12-12T15:46+05:30"
+},
 "N:UNIVERSUSPHOTOIMAGINGS": {
 "t": "2026-12-11T18:47+05:30"
 },
@@ -2930,9 +2941,9 @@
 }
 },
 "mcap": {
-"BSE:500371": {
-"t": "2026-12-10T15:44+05:30",
-"v": 30.3
+"BSE:526799": {
+"t": "2026-12-12T15:46+05:30",
+"v": 5.6
 },
 "BSE:539917": {
 "t": "2026-12-10T18:29+05:30",
