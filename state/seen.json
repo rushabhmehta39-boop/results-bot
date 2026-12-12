@@ -1327,9 +1327,9 @@
 "t": "2026-12-12T08:03+05:30"
 },
 "NSE-sme-IF-218699": {
-"n": 5,
-"s": "retry",
-"t": "2026-12-12T17:55+05:30"
+"n": 6,
+"s": "failed",
+"t": "2026-12-12T18:01+05:30"
 }
 },
 "first_seen": {
@@ -3017,22 +3017,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml"
-},
-"NSE-sme-IF-218699": {
-"company": "V.L.Infraprojects Limited",
-"consolidated": false,
-"filed_at": "2026-12-12T15:21:13+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "VLINFRA",
-"t": "2026-12-12T17:32+05:30",
-"uid": "NSE-sme-IF-218699",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218699_12122026152112_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1765109_12122026032111_WEB.xml"
 }
 },
 "posted": {
