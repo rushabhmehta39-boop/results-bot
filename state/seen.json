@@ -475,6 +475,48 @@
 "ANN-equities-106884604-VIKASLIFE": {
 "t": "2026-12-11T11:59+05:30"
 },
+"ANN-equities-106885125-ASMS": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885141-SAIPARENT": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885172-HEROMOTORS": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885173-CALSOFT": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885177-DSSL": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885180-MIRZAINT": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885182-UNIVPHOTO": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885201-TICL": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885206-HINDWAREAP": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885208-ITI": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885209-SUNDARAM": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885211-CREATIVEYE": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885215-VENKEYS": {
+"t": "2026-12-12T08:03+05:30"
+},
+"ANN-equities-106885291-BAHETI": {
+"t": "2026-12-12T08:03+05:30"
+},
 "ANN-sme-106882642-YASHOPTICS": {
 "t": "2026-12-09T16:14+05:30"
 },
@@ -652,8 +694,17 @@
 "BANN-05111842-e013-4957-b3e1-2827242f357b": {
 "t": "2026-12-10T21:49+05:30"
 },
+"BANN-0842761b-39cd-4381-9366-ac8807ea292c": {
+"t": "2026-12-12T08:03+05:30"
+},
+"BANN-14b5e4a1-8089-48c4-8d66-f30993a6713e": {
+"t": "2026-12-12T08:03+05:30"
+},
 "BANN-15a28860-56f5-4e1e-a431-6d74b517f59d": {
 "t": "2026-12-09T19:10+05:30"
+},
+"BANN-1c8c95e0-99fc-4d6b-ab95-0f1dcec1fc9b": {
+"t": "2026-12-12T08:03+05:30"
 },
 "BANN-1e4d60ff-1899-4b7f-be6d-533b656439b4": {
 "t": "2026-12-09T19:27+05:30"
@@ -670,17 +721,30 @@
 "BANN-5a9f0b60-9eb8-4fba-bbe2-865dd5929440": {
 "t": "2026-12-09T20:54+05:30"
 },
+"BANN-68e9ce09-322d-4be6-a60e-723f58b25c97": {
+"t": "2026-12-12T08:03+05:30"
+},
 "BANN-7056196f-32b2-40d5-b03e-513b96b5d3f0": {
 "t": "2026-12-09T17:28+05:30"
+},
+"BANN-71d07be2-b1ad-42fe-b98f-994617357f68": {
+"t": "2026-12-12T08:03+05:30"
 },
 "BANN-96c6c46f-34fe-4b2f-8976-994e9b38c5ac": {
 "t": "2026-12-10T18:29+05:30"
 },
 "BANN-bf1f7f2b-b98f-4c91-89ee-cfe9849a11bb": {
 "t": "2026-12-10T16:58+05:30"
+},
+"BANN-da8a82c3-2fc6-42d3-831e-00b6dd2a2cb0": {
+"t": "2026-12-12T08:03+05:30"
 }
 },
 "filings": {
+"BSE-IFOtherthan_541299_11122026211644_IFOtherthan.xml": {
+"s": "small",
+"t": "2026-12-12T08:03+05:30"
+},
 "BSE-IFOtherthan_543464_9122026202142_IFOtherthan.xml": {
 "s": "small",
 "t": "2026-12-09T20:59+05:30"
@@ -749,6 +813,10 @@
 "s": "small",
 "t": "2026-12-10T18:17+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-12T08:03+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_542655_1012202617425_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-10T19:14+05:30"
@@ -772,6 +840,10 @@
 "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-10T18:23+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-12T08:03+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_545031_8122026182749_IFIndAs.xml": {
 "s": "superseded",
@@ -1241,6 +1313,10 @@
 "s": "posted",
 "t": "2026-12-11T12:04+05:30"
 },
+"NSE-equities-IF-218571": {
+"s": "old",
+"t": "2026-12-12T08:03+05:30"
+},
 "NSE-equities-IF-218577": {
 "s": "superseded",
 "t": "2026-12-11T16:03+05:30"
@@ -1249,13 +1325,13 @@
 "s": "small",
 "t": "2026-12-11T16:03+05:30"
 },
-"NSE-sme-IF-217766": {
-"s": "superseded",
-"t": "2026-12-05T08:00+05:30"
+"NSE-equities-IF-218594": {
+"s": "old",
+"t": "2026-12-12T08:03+05:30"
 },
-"NSE-sme-IF-217767": {
-"s": "small",
-"t": "2026-12-05T08:00+05:30"
+"NSE-equities-IF-218600": {
+"s": "old",
+"t": "2026-12-12T08:03+05:30"
 },
 "NSE-sme-IF-218014": {
 "s": "old",
@@ -1363,6 +1439,10 @@
 "NSE-sme-IF-218578": {
 "s": "small",
 "t": "2026-12-11T16:03+05:30"
+},
+"NSE-sme-IF-218675": {
+"s": "dup",
+"t": "2026-12-12T08:03+05:30"
 }
 },
 "first_seen": {
@@ -1617,7 +1697,7 @@
 "t": "2026-12-11T21:36+05:30"
 },
 "BSE:541337": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4320e65f-07f3-463b-bcff-267844c52c85.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0fcec5c4-3036-49a9-a625-195f5848d624.pdf",
 "t": "2026-12-07T11:41+05:30"
 },
 "BSE:542655": {
@@ -1846,7 +1926,7 @@
 "t": "2026-12-09T12:51+05:30"
 },
 "INE161L01027": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31e1061-4666-412b-8030-2cfd472b23a4.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_11122026115518_VLL_BMoutcome1012626sd.pdf",
 "t": "2026-12-10T17:00+05:30"
 },
 "INE16NZ01023": {
@@ -2368,7 +2448,7 @@
 "t": "2026-12-09T12:55+05:30"
 },
 "N:MILESTONEFURNITURE": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4320e65f-07f3-463b-bcff-267844c52c85.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0fcec5c4-3036-49a9-a625-195f5848d624.pdf",
 "t": "2026-12-07T11:41+05:30"
 },
 "N:MIRZAINTERNATIONAL": {
@@ -2661,7 +2741,7 @@
 "t": "2026-12-10T10:31+05:30"
 },
 "N:VIKASLIFECARE": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31e1061-4666-412b-8030-2cfd472b23a4.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_11122026115518_VLL_BMoutcome1012626sd.pdf",
 "t": "2026-12-10T16:56+05:30"
 },
 "N:VISIONINFRAEQUIPMENTSOLUTIONS": {
@@ -2953,7 +3033,7 @@
 "t": "2026-12-10T10:51+05:30"
 },
 "VIKASLIFE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_10122026165727_VLLBMoutcome10122026sd.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_11122026115518_VLL_BMoutcome1012626sd.pdf",
 "t": "2026-12-10T17:00+05:30"
 },
 "VLINFRA": {
@@ -3105,22 +3185,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-IFOtherthan_541299_11122026211644_IFOtherthan.xml": {
-"company": "Dr Lalchandani Labs Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "541299",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-11T23:22+05:30",
-"uid": "BSE-IFOtherthan_541299_11122026211644_IFOtherthan.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_541299_11122026211644_IFOtherthan.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_541299_11122026211644_IFOtherthan.xml"
-},
 "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml": {
 "company": "JHS Svendgaard Laboratories Ltd",
 "consolidated": false,
@@ -3137,38 +3201,6 @@
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml"
 },
-"BSE-Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.xml": {
-"company": "Milestone Furniture Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-03-31",
-"revised": false,
-"scrip": "541337",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-11T23:22+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_541337_11122026185033_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml": {
-"company": "ABC Industries India Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "544522",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-11T15:45+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml"
-},
 "NSE-equities-IF-218611": {
 "company": "JHS Svendgaard Laboratories Limited",
 "consolidated": false,
@@ -3184,22 +3216,6 @@
 "uid": "NSE-equities-IF-218611",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218611_11122026171519_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764960_11122026051518_WEB.xml"
-},
-"NSE-sme-IF-218675": {
-"company": "Kontor Space Limited",
-"consolidated": false,
-"filed_at": "2026-12-11T23:10:13+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "KONTOR",
-"t": "2026-12-11T23:22+05:30",
-"uid": "NSE-sme-IF-218675",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218675_11122026231012_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1765077_11122026111012_WEB.xml"
 }
 },
 "posted": {
@@ -12513,9 +12529,17 @@
 "t": "2026-11-14T19:44+05:30",
 "v": "INE626Z01029"
 },
+"541299": {
+"t": "2026-12-12T08:03+05:30",
+"v": "INE871Z01013"
+},
 "541302": {
 "t": "2026-12-10T18:17+05:30",
 "v": "INE506Z01015"
+},
+"541337": {
+"t": "2026-12-12T08:03+05:30",
+"v": "INE424Z01011"
 },
 "541347": {
 "t": "2026-11-16T08:26+05:30",
@@ -13730,7 +13754,7 @@
 "v": "INE0TJ801010"
 },
 "544522": {
-"t": "2026-12-11T16:03+05:30",
+"t": "2026-12-12T08:03+05:30",
 "v": "INE08PH01015"
 },
 "544532": {
@@ -15156,7 +15180,7 @@
 "v": 22867500
 },
 "INE08PH01015": {
-"t": "2026-12-11T16:03+05:30",
+"t": "2026-12-12T08:03+05:30",
 "v": 22159600
 },
 "INE08T701025": {
@@ -19879,6 +19903,10 @@
 "t": "2026-11-12T22:04+05:30",
 "v": 3604400
 },
+"INE424Z01011": {
+"t": "2026-12-12T08:03+05:30",
+"v": 9297000
+},
 "INE425B01027": {
 "t": "2026-11-14T21:28+05:30",
 "v": 2018522000
@@ -22702,6 +22730,10 @@
 "INE871H01011": {
 "t": "2026-11-16T08:25+05:30",
 "v": 26156800
+},
+"INE871Z01013": {
+"t": "2026-12-12T08:03+05:30",
+"v": 8637100
 },
 "INE873N01015": {
 "t": "2026-11-12T18:47+05:30",
