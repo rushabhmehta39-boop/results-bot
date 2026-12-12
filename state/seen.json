@@ -1220,6 +1220,10 @@
 "s": "old",
 "t": "2026-12-12T08:03+05:30"
 },
+"NSE-equities-IF-218611": {
+"s": "small",
+"t": "2026-12-12T17:16+05:30"
+},
 "NSE-sme-IF-218014": {
 "s": "old",
 "t": "2026-12-09T05:34+05:30"
@@ -1512,10 +1516,6 @@
 "BSE:523204": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1cdba0f6-c302-4cd7-a288-9b892994f6ca.pdf",
 "t": "2026-12-08T16:41+05:30"
-},
-"BSE:523782": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
-"t": "2026-12-05T17:14+05:30"
 },
 "BSE:526407": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca65919b-5eb9-4382-b212-475b428c3338.pdf",
@@ -1965,10 +1965,6 @@
 "INE802C01017": {
 "t": "2026-12-07T10:26+05:30"
 },
-"INE844D01017": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
-"t": "2026-12-05T17:14+05:30"
-},
 "INE855F01042": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BARTRONICS1_11122026104040_NSE_reply_on_financial_result.pdf",
@@ -2303,10 +2299,6 @@
 },
 "N:MIRZAINTERNATIONAL": {
 "t": "2026-12-11T18:46+05:30"
-},
-"N:MITSHIINDIA": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e12249c-9982-4ab7-b9f1-14c0037b967e.pdf",
-"t": "2026-12-05T17:14+05:30"
 },
 "N:MOBILISEAPPLAB": {
 "t": "2026-12-10T11:03+05:30"
@@ -3026,22 +3018,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml"
-},
-"NSE-equities-IF-218611": {
-"company": "JHS Svendgaard Laboratories Limited",
-"consolidated": false,
-"filed_at": "2026-12-11T17:15:20+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "JHS",
-"t": "2026-12-11T23:22+05:30",
-"uid": "NSE-equities-IF-218611",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218611_11122026171519_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764960_11122026051518_WEB.xml"
 }
 },
 "posted": {
@@ -10918,6 +10894,10 @@
 "532768": {
 "t": "2026-11-12T18:13+05:30",
 "v": "INE737H01014"
+},
+"532771": {
+"t": "2026-12-12T17:16+05:30",
+"v": "INE544H01014"
 },
 "532773": {
 "t": "2026-11-13T22:27+05:30",
@@ -20440,6 +20420,10 @@
 "INE544A01019": {
 "t": "2026-11-14T08:04+05:30",
 "v": 18454300
+},
+"INE544H01014": {
+"t": "2026-12-12T17:16+05:30",
+"v": 87405800
 },
 "INE545B01022": {
 "t": "2026-11-13T08:05+05:30",
