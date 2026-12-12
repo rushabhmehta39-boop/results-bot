@@ -290,9 +290,6 @@
 }
 },
 "ann": {
-"ANN-equities-106882745-SANWARIA": {
-"t": "2026-12-09T17:28+05:30"
-},
 "ANN-equities-106882947-MADHUCON": {
 "t": "2026-12-09T19:22+05:30"
 },
@@ -406,9 +403,6 @@
 },
 "ANN-equities-106885291-BAHETI": {
 "t": "2026-12-12T08:03+05:30"
-},
-"ANN-sme-106882749-UTKAL": {
-"t": "2026-12-09T17:33+05:30"
 },
 "ANN-sme-106883437-SPUNWEB": {
 "t": "2026-12-10T10:29+05:30"
@@ -607,9 +601,6 @@
 },
 "BANN-68e9ce09-322d-4be6-a60e-723f58b25c97": {
 "t": "2026-12-12T08:03+05:30"
-},
-"BANN-7056196f-32b2-40d5-b03e-513b96b5d3f0": {
-"t": "2026-12-09T17:28+05:30"
 },
 "BANN-71d07be2-b1ad-42fe-b98f-994617357f68": {
 "t": "2026-12-12T08:03+05:30"
@@ -1334,6 +1325,11 @@
 "NSE-sme-IF-218675": {
 "s": "dup",
 "t": "2026-12-12T08:03+05:30"
+},
+"NSE-sme-IF-218699": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-12T17:33+05:30"
 }
 },
 "first_seen": {
@@ -1414,6 +1410,9 @@
 },
 "NSE SME|VELS|2026-09-30": {
 "t": "2026-12-10T15:55+05:30"
+},
+"NSE SME|VLINFRA|2026-09-30": {
+"t": "2026-12-12T17:32+05:30"
 },
 "NSE|ABCIND|2026-09-30": {
 "t": "2026-12-11T15:52+05:30"
@@ -3018,6 +3017,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml"
+},
+"NSE-sme-IF-218699": {
+"company": "V.L.Infraprojects Limited",
+"consolidated": false,
+"filed_at": "2026-12-12T15:21:13+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "VLINFRA",
+"t": "2026-12-12T17:32+05:30",
+"uid": "NSE-sme-IF-218699",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218699_12122026152112_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1765109_12122026032111_WEB.xml"
 }
 },
 "posted": {
