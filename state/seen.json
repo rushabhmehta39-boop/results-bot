@@ -1225,6 +1225,9 @@
 "NSE SME|VLINFRA|2026-09-30": {
 "t": "2026-12-12T17:32+05:30"
 },
+"NSE|GABRIEL|2026-09-30": {
+"t": "2026-12-14T17:19+05:30"
+},
 "NSE|HALDER|2026-09-30": {
 "t": "2026-12-13T23:05+05:30"
 },
@@ -3194,7 +3197,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"NSE-equities-IF-218774": {
+"company": "Gabriel India Limited",
+"consolidated": false,
+"filed_at": "2026-12-14T17:18:38+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "GABRIEL",
+"t": "2026-12-14T17:19+05:30",
+"uid": "NSE-equities-IF-218774",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218774_14122026171837_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765300_14122026051836_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
