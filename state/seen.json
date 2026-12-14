@@ -56,6 +56,13 @@
 "n": "PARADEEPPHOSPHATES",
 "t": "2026-12-14T11:30+05:30"
 },
+"INE0ATZ01017": {
+"d": "2026-12-14",
+"mcap": 722.0,
+"mid": 1042,
+"n": "KRONOXLABSCIENCES",
+"t": "2026-12-14T16:51+05:30"
+},
 "INE170I01016": {
 "d": "2026-12-14",
 "mcap": 1515.6,
@@ -132,6 +139,13 @@
 "mid": 1033,
 "n": "MTARTECHNOLOGIES",
 "t": "2026-12-14T11:30+05:30"
+},
+"KRONOX": {
+"d": "2026-12-14",
+"mcap": 722.0,
+"mid": 1042,
+"n": "KRONOXLABSCIENCES",
+"t": "2026-12-14T16:51+05:30"
 },
 "MSTCLTD": {
 "d": "2026-12-14",
@@ -392,6 +406,15 @@
 "ANN-equities-106886330-KOKUYOCMLN": {
 "t": "2026-12-14T16:45+05:30"
 },
+"ANN-equities-106886334-NBIFIN": {
+"t": "2026-12-14T16:51+05:30"
+},
+"ANN-equities-106886335-KRONOX": {
+"t": "2026-12-14T16:51+05:30"
+},
+"ANN-equities-106886338-UNIVPHOTO": {
+"t": "2026-12-14T16:51+05:30"
+},
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
 },
@@ -421,6 +444,15 @@
 },
 "ANN-sme-106886328-METALIC": {
 "t": "2026-12-14T16:45+05:30"
+},
+"ANN-sme-106886340-MRIL": {
+"t": "2026-12-14T16:51+05:30"
+},
+"ANN-sme-106886343-MICROPRO": {
+"t": "2026-12-14T16:51+05:30"
+},
+"ANN-sme-106886346-PCCL": {
+"t": "2026-12-14T16:51+05:30"
 },
 "BANN-0842761b-39cd-4381-9366-ac8807ea292c": {
 "t": "2026-12-12T08:03+05:30"
@@ -1466,6 +1498,7 @@
 "t": "2026-12-09T16:09+05:30"
 },
 "INE03V001013": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
 "t": "2026-12-11T18:47+05:30"
 },
 "INE04VU01023": {
@@ -1494,6 +1527,9 @@
 },
 "INE08PH01015": {
 "t": "2026-12-09T14:32+05:30"
+},
+"INE0ATZ01017": {
+"t": "2026-12-14T16:46+05:30"
 },
 "INE0B1K01014": {
 "t": "2026-12-14T09:54+05:30"
@@ -1658,6 +1694,9 @@
 },
 "INE364Z01019": {
 "t": "2026-12-11T10:43+05:30"
+},
+"INE365I01012": {
+"t": "2026-12-14T16:45+05:30"
 },
 "INE366I01010": {
 "t": "2026-12-09T12:41+05:30"
@@ -1887,6 +1926,9 @@
 "KRISHNADEF": {
 "t": "2026-12-14T11:43+05:30"
 },
+"KRONOX": {
+"t": "2026-12-14T16:46+05:30"
+},
 "KSERASERA": {
 "c": 1,
 "t": "2026-12-10T16:14+05:30"
@@ -1916,6 +1958,9 @@
 "METALIC": {
 "t": "2026-12-14T16:40+05:30"
 },
+"MICROPRO": {
+"t": "2026-12-14T16:49+05:30"
+},
 "MIRZAINT": {
 "t": "2026-12-11T18:46+05:30"
 },
@@ -1924,6 +1969,9 @@
 },
 "MOBILISE": {
 "t": "2026-12-10T11:03+05:30"
+},
+"MRIL": {
+"t": "2026-12-14T16:48+05:30"
 },
 "MSTCLTD": {
 "t": "2026-12-14T15:53+05:30"
@@ -2155,6 +2203,9 @@
 "N:KRISHNADEFENCEANDALLIEDINDUSTRIES": {
 "t": "2026-12-14T11:43+05:30"
 },
+"N:KRONOXLABSCIENCES": {
+"t": "2026-12-14T16:46+05:30"
+},
 "N:KSS": {
 "c": 1,
 "t": "2026-12-10T16:14+05:30"
@@ -2168,6 +2219,9 @@
 },
 "N:MADHUSUDANMASALA": {
 "t": "2026-12-14T11:47+05:30"
+},
+"N:MAHENDRAREALTORSANDINFRASTRUCTURE": {
+"t": "2026-12-14T16:48+05:30"
 },
 "N:MAHICKRACHEMICALS": {
 "t": "2026-12-14T12:14+05:30"
@@ -2185,6 +2239,9 @@
 },
 "N:METALICTECHNOFORGE": {
 "t": "2026-12-14T16:40+05:30"
+},
+"N:MICROPROSOFTWARESOLUTIONS": {
+"t": "2026-12-14T16:49+05:30"
 },
 "N:MIRZAINTERNATIONAL": {
 "t": "2026-12-11T18:46+05:30"
@@ -2204,6 +2261,9 @@
 "N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/722678da-4b03-42c6-9c2e-523540daf69f.pdf",
 "t": "2026-12-10T18:27+05:30"
+},
+"N:NBIINDUSTRIALFINANCECOMPANY": {
+"t": "2026-12-14T16:45+05:30"
 },
 "N:NELCAST": {
 "t": "2026-12-14T12:16+05:30"
@@ -2244,6 +2304,9 @@
 },
 "N:PEANALYTICS": {
 "t": "2026-12-11T10:39+05:30"
+},
+"N:PETROCARBONANDCHEMICALS": {
+"t": "2026-12-14T16:50+05:30"
 },
 "N:PRAMODINIMEDICARE": {
 "t": "2026-12-10T10:41+05:30"
@@ -2481,6 +2544,7 @@
 "t": "2026-12-12T15:46+05:30"
 },
 "N:UNIVERSUSPHOTOIMAGINGS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
 "t": "2026-12-11T18:47+05:30"
 },
 "N:UTKALSPECIALITYINDUSTRIESINDIA": {
@@ -2578,6 +2642,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_10122026182718_Disclosure.pdf",
 "t": "2026-12-10T18:27+05:30"
 },
+"NBIFIN": {
+"t": "2026-12-14T16:45+05:30"
+},
 "NELCAST": {
 "t": "2026-12-14T12:16+05:30"
 },
@@ -2611,6 +2678,9 @@
 },
 "PATTECH": {
 "t": "2026-12-14T16:04+05:30"
+},
+"PCCL": {
+"t": "2026-12-14T16:50+05:30"
 },
 "PRAMODINI": {
 "t": "2026-12-10T10:41+05:30"
@@ -2828,6 +2898,7 @@
 "t": "2026-12-11T10:37+05:30"
 },
 "UNIVPHOTO": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
 "t": "2026-12-11T18:47+05:30"
 },
 "UTKAL": {
@@ -2952,6 +3023,10 @@
 "t": "2026-12-14T16:45+05:30",
 "v": 666.0
 },
+"KRONOX": {
+"t": "2026-12-14T16:51+05:30",
+"v": 722.0
+},
 "MSTCLTD": {
 "t": "2026-12-14T15:55+05:30",
 "v": 4345.8
@@ -3015,6 +3090,10 @@
 "TOLINS": {
 "t": "2026-12-14T09:55+05:30",
 "v": 322.6
+},
+"UNIVPHOTO": {
+"t": "2026-12-14T16:51+05:30",
+"v": 569.0
 },
 "VIKASECO": {
 "t": "2026-12-14T09:55+05:30",
