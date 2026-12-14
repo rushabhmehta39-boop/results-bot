@@ -242,6 +242,10 @@
 "s": "dup",
 "t": "2026-12-10T11:32+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-14T08:02+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_532867_09122026114635_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-10T11:55+05:30"
@@ -797,6 +801,14 @@
 "NSE-equities-IF-218701": {
 "s": "old",
 "t": "2026-12-13T06:54+05:30"
+},
+"NSE-equities-IF-218725": {
+"s": "superseded",
+"t": "2026-12-14T08:02+05:30"
+},
+"NSE-equities-IF-218726": {
+"s": "small",
+"t": "2026-12-14T08:02+05:30"
 },
 "NSE-sme-IF-218014": {
 "s": "old",
@@ -2491,56 +2503,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml": {
-"company": "JHS Svendgaard Laboratories Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "532771",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-11T23:22+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml"
-},
-"NSE-equities-IF-218725": {
-"company": "Halder Venture Limited",
-"consolidated": false,
-"filed_at": "2026-12-13T20:40:45+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "HALDER",
-"t": "2026-12-13T23:05+05:30",
-"uid": "NSE-equities-IF-218725",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218725_13122026204044_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765167_13122026084044_WEB.xml"
-},
-"NSE-equities-IF-218726": {
-"company": "Halder Venture Limited",
-"consolidated": true,
-"filed_at": "2026-12-13T20:41:33+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "HALDER",
-"t": "2026-12-13T23:05+05:30",
-"uid": "NSE-equities-IF-218726",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218726_13122026204133_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765168_13122026084133_WEB.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -10417,7 +10380,7 @@
 "v": "INE737H01014"
 },
 "532771": {
-"t": "2026-12-12T17:16+05:30",
+"t": "2026-12-14T08:02+05:30",
 "v": "INE544H01014"
 },
 "532773": {
@@ -11551,6 +11514,10 @@
 "539835": {
 "t": "2026-11-13T21:30+05:30",
 "v": "INE574R01028"
+},
+"539854": {
+"t": "2026-12-14T08:02+05:30",
+"v": "INE115S01010"
 },
 "539883": {
 "t": "2026-11-10T23:48+05:30",
@@ -19943,7 +19910,7 @@
 "v": 18454300
 },
 "INE544H01014": {
-"t": "2026-12-12T17:16+05:30",
+"t": "2026-12-14T08:02+05:30",
 "v": 87405800
 },
 "INE545B01022": {
