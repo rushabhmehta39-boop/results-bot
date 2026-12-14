@@ -1078,6 +1078,9 @@
 },
 "NSE|JHS|2026-09-30": {
 "t": "2026-12-11T23:22+05:30"
+},
+"NSE|VENKEYS|2026-09-30": {
+"t": "2026-12-14T13:12+05:30"
 }
 },
 "fresh": {
@@ -2711,7 +2714,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"NSE-equities-IF-218741": {
+"company": "Venky's (India) Limited",
+"consolidated": false,
+"filed_at": "2026-12-14T13:07:04+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "VENKEYS",
+"t": "2026-12-14T13:12+05:30",
+"uid": "NSE-equities-IF-218741",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218741_14122026130703_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765209_14122026010703_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
