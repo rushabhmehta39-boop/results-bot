@@ -483,6 +483,12 @@
 "ANN-equities-106887577-NDLVENTURE": {
 "t": "2026-12-15T17:04+05:30"
 },
+"ANN-equities-106887585-NATHBIOGEN": {
+"t": "2026-12-15T17:10+05:30"
+},
+"ANN-equities-106887591-SUPREMEINF": {
+"t": "2026-12-15T17:10+05:30"
+},
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
 },
@@ -608,6 +614,12 @@
 },
 "ANN-sme-106887579-MADHURKNIT": {
 "t": "2026-12-15T17:04+05:30"
+},
+"ANN-sme-106887593-SPCON": {
+"t": "2026-12-15T17:10+05:30"
+},
+"ANN-sme-106887596-HOACFOODS": {
+"t": "2026-12-15T17:10+05:30"
 },
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
@@ -1574,6 +1586,7 @@
 "t": "2026-12-11T19:01+05:30"
 },
 "HOACFOODS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HOAC_15122026170422_HOAC_FOODS_INDIA_LTD_SEPTEMBER_RESULT_updated.pdf",
 "t": "2026-12-14T16:03+05:30"
 },
 "HOMESFY": {
@@ -1892,6 +1905,9 @@
 "INE437A01016": {
 "t": "2026-12-09T21:53+05:30"
 },
+"INE448G01010": {
+"t": "2026-12-15T17:05+05:30"
+},
 "INE454M01024": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_10122026182718_Disclosure.pdf",
 "t": "2026-12-10T18:27+05:30"
@@ -1944,6 +1960,9 @@
 },
 "INE546V01010": {
 "t": "2026-12-14T19:36+05:30"
+},
+"INE550H01011": {
+"t": "2026-12-15T17:08+05:30"
 },
 "INE551D01018": {
 "t": "2026-12-14T12:06+05:30"
@@ -2366,6 +2385,7 @@
 "t": "2026-12-11T19:01+05:30"
 },
 "N:HOACFOODSINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HOAC_15122026170422_HOAC_FOODS_INDIA_LTD_SEPTEMBER_RESULT_updated.pdf",
 "t": "2026-12-14T16:03+05:30"
 },
 "N:HOMESFYREALTY": {
@@ -2522,6 +2542,9 @@
 "N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/722678da-4b03-42c6-9c2e-523540daf69f.pdf",
 "t": "2026-12-10T18:27+05:30"
+},
+"N:NATHBIOGENESINDIA": {
+"t": "2026-12-15T17:05+05:30"
 },
 "N:NBIINDUSTRIALFINANCECOMPANY": {
 "t": "2026-12-14T16:45+05:30"
@@ -2781,6 +2804,9 @@
 "N:SPUNWEBNONWOVEN": {
 "t": "2026-12-10T10:25+05:30"
 },
+"N:SRINIBASPRADHANCONSTRUCTIONS": {
+"t": "2026-12-15T17:09+05:30"
+},
 "N:STEELEXCHANGEINDIA": {
 "t": "2026-12-09T09:57+05:30"
 },
@@ -2801,6 +2827,9 @@
 },
 "N:SUPREMEHOLDINGSANDHOSPITALITYINDIA": {
 "t": "2026-12-15T15:29+05:30"
+},
+"N:SUPREMEINFRASTRUCTUREINDIA": {
+"t": "2026-12-15T17:08+05:30"
 },
 "N:SUPRIYALIFESCIENCE": {
 "t": "2026-12-14T14:52+05:30"
@@ -2931,6 +2960,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
 "t": "2026-12-14T15:00+05:30"
 },
+"N:WATRANARENTALS": {
+"t": "2026-12-15T16:01+05:30"
+},
 "N:WEBSOLENERGYSYSTEM": {
 "t": "2026-12-14T14:41+05:30"
 },
@@ -2961,6 +2993,9 @@
 "NAGAFERT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_10122026182718_Disclosure.pdf",
 "t": "2026-12-10T18:27+05:30"
+},
+"NATHBIOGEN": {
+"t": "2026-12-15T17:05+05:30"
 },
 "NBIFIN": {
 "t": "2026-12-14T16:45+05:30"
@@ -3187,6 +3222,9 @@
 "SMARTEN": {
 "t": "2026-12-10T10:26+05:30"
 },
+"SPCON": {
+"t": "2026-12-15T17:09+05:30"
+},
 "SPEB": {
 "t": "2026-12-10T10:50+05:30"
 },
@@ -3219,6 +3257,9 @@
 },
 "SUPREME": {
 "t": "2026-12-15T15:29+05:30"
+},
+"SUPREMEINF": {
+"t": "2026-12-15T17:08+05:30"
 },
 "SUPRIYA": {
 "t": "2026-12-14T14:52+05:30"
@@ -3329,6 +3370,9 @@
 },
 "VRLLOG": {
 "t": "2026-12-09T12:41+05:30"
+},
+"WATRANA": {
+"t": "2026-12-15T16:01+05:30"
 },
 "WEBELSOLAR": {
 "t": "2026-12-14T14:41+05:30"
@@ -3455,6 +3499,10 @@
 "t": "2026-12-15T14:03+05:30",
 "v": 1972.8
 },
+"NATHBIOGEN": {
+"t": "2026-12-15T17:10+05:30",
+"v": 228.3
+},
 "NDLVENTURE": {
 "t": "2026-12-15T17:04+05:30",
 "v": 402.4
@@ -3522,6 +3570,10 @@
 "SUPREME": {
 "t": "2026-12-15T15:34+05:30",
 "v": 106.3
+},
+"SUPREMEINF": {
+"t": "2026-12-15T17:10+05:30",
+"v": 524.7
 },
 "SUPRIYA": {
 "t": "2026-12-14T14:53+05:30",
