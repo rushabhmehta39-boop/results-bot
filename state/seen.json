@@ -480,6 +480,9 @@
 "ANN-equities-106887483-SRPL": {
 "t": "2026-12-15T16:13+05:30"
 },
+"ANN-equities-106887577-NDLVENTURE": {
+"t": "2026-12-15T17:04+05:30"
+},
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
 },
@@ -602,6 +605,9 @@
 },
 "ANN-sme-106887575-SHKSIL": {
 "t": "2026-12-15T16:58+05:30"
+},
+"ANN-sme-106887579-MADHURKNIT": {
+"t": "2026-12-15T17:04+05:30"
 },
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
@@ -1821,6 +1827,9 @@
 "INE345B01019": {
 "t": "2026-12-14T15:51+05:30"
 },
+"INE353A01023": {
+"t": "2026-12-15T17:00+05:30"
+},
 "INE363L01045": {
 "t": "2026-12-09T09:49+05:30"
 },
@@ -2109,6 +2118,9 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf",
 "t": "2026-12-09T19:19+05:30"
+},
+"MADHURKNIT": {
+"t": "2026-12-15T17:03+05:30"
 },
 "MADHUSUDAN": {
 "t": "2026-12-14T11:47+05:30"
@@ -2438,6 +2450,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/afb854c9-67cb-4fad-a076-164219b2a364.pdf",
 "t": "2026-12-09T19:19+05:30"
 },
+"N:MADHURKNITCRAFTS": {
+"t": "2026-12-15T17:03+05:30"
+},
 "N:MADHUSUDANMASALA": {
 "t": "2026-12-14T11:47+05:30"
 },
@@ -2510,6 +2525,9 @@
 },
 "N:NBIINDUSTRIALFINANCECOMPANY": {
 "t": "2026-12-14T16:45+05:30"
+},
+"N:NDLVENTURES": {
+"t": "2026-12-15T17:00+05:30"
 },
 "N:NEELAMLINENSANDGARMENTSINDIA": {
 "t": "2026-12-15T15:40+05:30"
@@ -2913,11 +2931,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
 "t": "2026-12-14T15:00+05:30"
 },
-"N:WATRANARENTALS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf",
-"pdf_card": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf|card|6",
-"t": "2026-12-08T17:01+05:30"
-},
 "N:WEBSOLENERGYSYSTEM": {
 "t": "2026-12-14T14:41+05:30"
 },
@@ -2951,6 +2964,9 @@
 },
 "NBIFIN": {
 "t": "2026-12-14T16:45+05:30"
+},
+"NDLVENTURE": {
+"t": "2026-12-15T17:00+05:30"
 },
 "NEELAM": {
 "t": "2026-12-15T15:40+05:30"
@@ -3314,11 +3330,6 @@
 "VRLLOG": {
 "t": "2026-12-09T12:41+05:30"
 },
-"WATRANA": {
-"pdf": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf",
-"pdf_card": "https://nsearchives.nseindia.in/corporate/WATRANARENTALS_08122026165946_Outcome_of_BM.pdf|card|6",
-"t": "2026-12-08T17:01+05:30"
-},
 "WEBELSOLAR": {
 "t": "2026-12-14T14:41+05:30"
 },
@@ -3443,6 +3454,10 @@
 "MVELECTRO": {
 "t": "2026-12-15T14:03+05:30",
 "v": 1972.8
+},
+"NDLVENTURE": {
+"t": "2026-12-15T17:04+05:30",
+"v": 402.4
 },
 "ORCHASP": {
 "t": "2026-12-15T13:58+05:30",
