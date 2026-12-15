@@ -1376,6 +1376,9 @@
 "NSE SME|ICELCO|2026-09-30": {
 "t": "2026-12-15T16:19+05:30"
 },
+"NSE SME|LAMOSAIC|2026-09-30": {
+"t": "2026-12-15T19:20+05:30"
+},
 "NSE SME|MASON|2026-09-30": {
 "t": "2026-12-14T22:41+05:30"
 },
@@ -3772,6 +3775,22 @@
 "uid": "NSE-sme-IF-218850",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218850_14122026224304_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765425_14122026104303_WEB.xml"
+},
+"NSE-sme-IF-219006": {
+"company": "Lamosaic India Limited",
+"consolidated": false,
+"filed_at": "2026-12-15T19:15:41+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "LAMOSAIC",
+"t": "2026-12-15T19:20+05:30",
+"uid": "NSE-sme-IF-219006",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219006_15122026191540_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1765685_15122026071540_WEB.xml"
 }
 },
 "posted": {
