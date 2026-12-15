@@ -42,6 +42,13 @@
 "n": "HINDUJAGLOBALSOLUTIONS",
 "t": "2026-12-14T15:55+05:30"
 },
+"INE036A01016": {
+"d": "2026-12-15",
+"mcap": 2524.9,
+"mid": 1052,
+"n": "RELIANCEINFRASTRUCTURE",
+"t": "2026-12-15T18:52+05:30"
+},
 "INE04VU01023": {
 "d": "2026-12-14",
 "mcap": 4296.8,
@@ -244,6 +251,13 @@
 "mid": 1045,
 "n": "PROZONEREALTY",
 "t": "2026-12-14T18:16+05:30"
+},
+"RELINFRA": {
+"d": "2026-12-15",
+"mcap": 2524.9,
+"mid": 1052,
+"n": "RELIANCEINFRASTRUCTURE",
+"t": "2026-12-15T18:52+05:30"
 },
 "SHYAMMETL": {
 "d": "2026-12-14",
@@ -489,6 +503,18 @@
 "ANN-equities-106887591-SUPREMEINF": {
 "t": "2026-12-15T17:10+05:30"
 },
+"ANN-equities-106887603-RELINFRA": {
+"t": "2026-12-15T18:52+05:30"
+},
+"ANN-equities-106887608-NECLIFE": {
+"t": "2026-12-15T18:52+05:30"
+},
+"ANN-equities-106887621-NITINFIRE": {
+"t": "2026-12-15T18:52+05:30"
+},
+"ANN-equities-106887654-NAHARINDUS": {
+"t": "2026-12-15T18:52+05:30"
+},
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
 },
@@ -621,11 +647,29 @@
 "ANN-sme-106887596-HOACFOODS": {
 "t": "2026-12-15T17:10+05:30"
 },
+"ANN-sme-106887605-IEML": {
+"t": "2026-12-15T18:52+05:30"
+},
+"ANN-sme-106887618-IWARE": {
+"t": "2026-12-15T18:52+05:30"
+},
+"ANN-sme-106887623-SPECTRAA": {
+"t": "2026-12-15T18:52+05:30"
+},
+"ANN-sme-106887626-MANDEEP": {
+"t": "2026-12-15T18:52+05:30"
+},
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
 },
+"BANN-d49911a4-3b3c-48d7-a1b3-d767fc5f3c61": {
+"t": "2026-12-15T18:52+05:30"
+},
 "BANN-d9a7c9d1-b346-4347-8f42-9d779b6c5fb3": {
 "t": "2026-12-14T17:47+05:30"
+},
+"BANN-f6d55fc4-b951-403f-9e58-ba93115a056f": {
+"t": "2026-12-15T18:52+05:30"
 },
 "BANN-f776558e-3e75-4627-976d-9b47eada725f": {
 "t": "2026-12-15T10:22+05:30"
@@ -643,10 +687,6 @@
 "BSE-IFOtherthan_544686_1012202613516_IFOtherthan.xml": {
 "s": "small",
 "t": "2026-12-10T15:09+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_500120_8122026153448_IFIndAs.xml": {
-"s": "small",
-"t": "2026-12-08T17:44+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_500371_10122026154258_IFIndAs.xml": {
 "s": "small",
@@ -895,14 +935,6 @@
 "NSE-equities-IF-218118": {
 "s": "old",
 "t": "2026-12-09T05:34+05:30"
-},
-"NSE-equities-IF-218122": {
-"s": "superseded",
-"t": "2026-12-08T18:30+05:30"
-},
-"NSE-equities-IF-218124": {
-"s": "bad",
-"t": "2026-12-08T18:30+05:30"
 },
 "NSE-equities-IF-218130": {
 "s": "old",
@@ -1184,6 +1216,10 @@
 "s": "small",
 "t": "2026-12-14T15:15+05:30"
 },
+"NSE-equities-IF-218774": {
+"s": "posted",
+"t": "2026-12-15T18:51+05:30"
+},
 "NSE-equities-IF-218858": {
 "s": "superseded",
 "t": "2026-12-15T11:13+05:30"
@@ -1191,6 +1227,10 @@
 "NSE-equities-IF-218859": {
 "s": "small",
 "t": "2026-12-15T11:13+05:30"
+},
+"NSE-equities-IF-218989": {
+"s": "small",
+"t": "2026-12-15T18:52+05:30"
 },
 "NSE-sme-IF-218014": {
 "s": "old",
@@ -1315,9 +1355,24 @@
 "NSE-sme-IF-218856": {
 "s": "small",
 "t": "2026-12-15T11:07+05:30"
+},
+"NSE-sme-IF-218937": {
+"s": "small",
+"t": "2026-12-15T18:52+05:30"
+},
+"NSE-sme-IF-218958": {
+"s": "superseded",
+"t": "2026-12-15T18:52+05:30"
+},
+"NSE-sme-IF-218959": {
+"s": "small",
+"t": "2026-12-15T18:52+05:30"
 }
 },
 "first_seen": {
+"NSE SME|HOACFOODS|2026-09-30": {
+"t": "2026-12-15T18:51+05:30"
+},
 "NSE SME|ICELCO|2026-09-30": {
 "t": "2026-12-15T16:19+05:30"
 },
@@ -1326,9 +1381,6 @@
 },
 "NSE SME|UTKAL|2026-09-30": {
 "t": "2026-12-15T10:50+05:30"
-},
-"NSE SME|VLINFRA|2026-09-30": {
-"t": "2026-12-12T17:32+05:30"
 },
 "NSE|GABRIEL|2026-09-30": {
 "t": "2026-12-14T17:19+05:30"
@@ -1341,6 +1393,9 @@
 },
 "NSE|IL&FSENGG|2026-09-30": {
 "t": "2026-12-14T15:15+05:30"
+},
+"NSE|SUPERSPIN|2026-09-30": {
+"t": "2026-12-15T18:51+05:30"
 },
 "NSE|VENKEYS|2026-09-30": {
 "t": "2026-12-14T13:12+05:30"
@@ -1361,10 +1416,6 @@
 },
 "AHLUCONT": {
 "t": "2026-12-14T09:48+05:30"
-},
-"ANSALAPI": {
-"c": 1,
-"t": "2026-12-08T18:11+05:30"
 },
 "APOLLOHOSP": {
 "t": "2026-12-09T21:53+05:30"
@@ -1397,9 +1448,9 @@
 "BLBLIMITED": {
 "t": "2026-12-09T13:10+05:30"
 },
-"BSE:500371": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad8a7a68-0a10-4293-ae31-031772aa7b39.pdf",
-"t": "2026-12-08T17:41+05:30"
+"BSE:513401": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
+"t": "2026-12-15T17:46+05:30"
 },
 "BSE:526799": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d064d3f-a984-4dd5-ad7b-a85597b24aea.pdf",
@@ -1408,10 +1459,6 @@
 "BSE:526827": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bb24c5b-7470-4159-92bb-4f528b1ed1b1.pdf",
 "t": "2026-12-14T18:24+05:30"
-},
-"BSE:531265": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
-"t": "2026-12-08T17:38+05:30"
 },
 "BSE:531497": {
 "c": 1,
@@ -1457,11 +1504,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
 "t": "2026-12-09T17:25+05:30"
 },
-"BSE:545031": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5bbe82b4-9f25-4e96-bc09-00b649b1d6ce.pdf",
-"t": "2026-12-08T18:26+05:30"
-},
 "C2C": {
 "t": "2026-12-10T10:32+05:30"
 },
@@ -1492,11 +1534,6 @@
 },
 "CREATIVEYE": {
 "t": "2026-12-11T19:03+05:30"
-},
-"CRYSTALCP": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/crystalcrop_08122026184932_Outcome_of_Board_Meeting.pdf",
-"t": "2026-12-08T18:50+05:30"
 },
 "CUPID": {
 "t": "2026-12-14T15:54+05:30"
@@ -1598,6 +1635,9 @@
 "IDEALTECHO": {
 "t": "2026-12-11T10:42+05:30"
 },
+"IEML": {
+"t": "2026-12-15T17:16+05:30"
+},
 "IL&FSENGG": {
 "t": "2026-12-09T09:54+05:30"
 },
@@ -1619,6 +1659,9 @@
 "INE01II01013": {
 "t": "2026-12-14T18:41+05:30"
 },
+"INE023H01027": {
+"t": "2026-12-15T17:18+05:30"
+},
 "INE025I01012": {
 "t": "2026-12-15T14:22+05:30"
 },
@@ -1627,6 +1670,9 @@
 },
 "INE029Q01017": {
 "t": "2026-12-11T19:51+05:30"
+},
+"INE036A01016": {
+"t": "2026-12-15T17:13+05:30"
 },
 "INE039B01026": {
 "t": "2026-12-09T16:09+05:30"
@@ -1724,11 +1770,6 @@
 "INE0YD401026": {
 "t": "2026-12-09T12:56+05:30"
 },
-"INE101P01016": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/crystalcrop_08122026184932_Outcome_of_Board_Meeting.pdf",
-"t": "2026-12-08T18:50+05:30"
-},
 "INE108E01023": {
 "t": "2026-12-11T19:03+05:30"
 },
@@ -1818,6 +1859,9 @@
 "INE286H01012": {
 "t": "2026-12-14T14:51+05:30"
 },
+"INE289A01011": {
+"t": "2026-12-15T17:41+05:30"
+},
 "INE308E01029": {
 "c": 1,
 "t": "2026-12-08T20:22+05:30"
@@ -1887,20 +1931,12 @@
 "INE417C01014": {
 "t": "2026-12-14T19:37+05:30"
 },
-"INE421E01012": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
-"t": "2026-12-08T17:38+05:30"
-},
 "INE424Z01011": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0fcec5c4-3036-49a9-a625-195f5848d624.pdf",
 "t": "2026-12-11T19:45+05:30"
 },
 "INE430N01014": {
 "t": "2026-12-14T14:44+05:30"
-},
-"INE436A01026": {
-"c": 1,
-"t": "2026-12-08T18:11+05:30"
 },
 "INE437A01016": {
 "t": "2026-12-09T21:53+05:30"
@@ -1920,6 +1956,9 @@
 },
 "INE486A01013": {
 "t": "2026-12-09T21:45+05:30"
+},
+"INE489H01012": {
+"t": "2026-12-15T17:25+05:30"
 },
 "INE500L01026": {
 "t": "2026-12-09T12:43+05:30"
@@ -1953,10 +1992,6 @@
 },
 "INE538A01037": {
 "t": "2026-12-14T09:46+05:30"
-},
-"INE538C01017": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad8a7a68-0a10-4293-ae31-031772aa7b39.pdf",
-"t": "2026-12-08T17:41+05:30"
 },
 "INE546V01010": {
 "t": "2026-12-14T19:36+05:30"
@@ -2084,6 +2119,9 @@
 "ITI": {
 "t": "2026-12-11T19:02+05:30"
 },
+"IWARE": {
+"t": "2026-12-15T17:23+05:30"
+},
 "JAINREC": {
 "t": "2026-12-09T12:56+05:30"
 },
@@ -2146,6 +2184,9 @@
 },
 "MAHICKRA": {
 "t": "2026-12-14T12:14+05:30"
+},
+"MANDEEP": {
+"t": "2026-12-15T17:28+05:30"
 },
 "MANILAM": {
 "t": "2026-12-15T16:11+05:30"
@@ -2221,15 +2262,15 @@
 "N:AMIRCHANDJAGDISHKUMAREXPORTS": {
 "t": "2026-12-09T13:19+05:30"
 },
-"N:ANSALPROPERTIESANDINFRASTRUCTURE": {
-"c": 1,
-"t": "2026-12-08T18:11+05:30"
-},
 "N:APOLLOHOSPITALSENTERPRISE": {
 "t": "2026-12-09T21:53+05:30"
 },
 "N:ARCHIDPLYDECOR": {
 "t": "2026-12-14T09:57+05:30"
+},
+"N:ASHIANAISPAT": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
+"t": "2026-12-15T17:46+05:30"
 },
 "N:ATLANTAA": {
 "t": "2026-12-09T21:48+05:30"
@@ -2290,11 +2331,6 @@
 },
 "N:CREATIVEEYE": {
 "t": "2026-12-11T19:03+05:30"
-},
-"N:CRYSTALCROPPROTECTION": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5bbe82b4-9f25-4e96-bc09-00b649b1d6ce.pdf",
-"t": "2026-12-08T18:26+05:30"
 },
 "N:CUPID": {
 "t": "2026-12-14T15:54+05:30"
@@ -2400,6 +2436,9 @@
 "N:ILANDFSENGINEERINGANDCONSTRUCTIONCOMPANY": {
 "t": "2026-12-09T09:54+05:30"
 },
+"N:INDIANEMULSIFIERS": {
+"t": "2026-12-15T17:16+05:30"
+},
 "N:INDUSFILA": {
 "t": "2026-12-15T14:22+05:30"
 },
@@ -2411,6 +2450,9 @@
 },
 "N:ITI": {
 "t": "2026-12-11T19:02+05:30"
+},
+"N:IWARESUPPLYCHAINSERVICES": {
+"t": "2026-12-15T17:23+05:30"
 },
 "N:JAINRESOURCERECYCLING": {
 "t": "2026-12-09T12:56+05:30"
@@ -2482,6 +2524,9 @@
 "N:MAHICKRACHEMICALS": {
 "t": "2026-12-14T12:14+05:30"
 },
+"N:MANDEEPAUTOINDUSTRIES": {
+"t": "2026-12-15T17:28+05:30"
+},
 "N:MANILAMINDUSTRIESINDIA": {
 "t": "2026-12-15T16:11+05:30"
 },
@@ -2543,6 +2588,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/722678da-4b03-42c6-9c2e-523540daf69f.pdf",
 "t": "2026-12-10T18:27+05:30"
 },
+"N:NAHARINDUSTRIALENTERPRISES": {
+"t": "2026-12-15T17:41+05:30"
+},
 "N:NATHBIOGENESINDIA": {
 "t": "2026-12-15T17:05+05:30"
 },
@@ -2551,6 +2599,9 @@
 },
 "N:NDLVENTURES": {
 "t": "2026-12-15T17:00+05:30"
+},
+"N:NECTARLIFESCIENCES": {
+"t": "2026-12-15T17:18+05:30"
 },
 "N:NEELAMLINENSANDGARMENTSINDIA": {
 "t": "2026-12-15T15:40+05:30"
@@ -2569,6 +2620,9 @@
 },
 "N:NFPSAMPOORNAFOODS": {
 "t": "2026-12-15T16:09+05:30"
+},
+"N:NITINFIREPROTECTIONINDUSTRIES": {
+"t": "2026-12-15T17:25+05:30"
 },
 "N:NRVANDANATEXINDUSTRIES": {
 "t": "2026-12-15T14:23+05:30"
@@ -2636,10 +2690,6 @@
 "N:PROFXTECH": {
 "t": "2026-12-11T10:52+05:30"
 },
-"N:PROGREXVENTURES": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d72dbc08-7c97-441f-93be-527abea304c3.pdf",
-"t": "2026-12-08T17:38+05:30"
-},
 "N:PROPSHOPEVENTSANDEXHIBITIONS": {
 "t": "2026-12-11T11:59+05:30"
 },
@@ -2667,9 +2717,8 @@
 "N:READYMIXCONSTRUCTIONMACHINERY": {
 "t": "2026-12-10T10:38+05:30"
 },
-"N:RENOLPOLYCHEM": {
-"c": 1,
-"t": "2026-12-08T17:36+05:30"
+"N:RELIANCEINFRASTRUCTURE": {
+"t": "2026-12-15T17:13+05:30"
 },
 "N:REXPIPESANDCABLESINDUSTRIES": {
 "t": "2026-12-11T11:24+05:30"
@@ -2698,10 +2747,6 @@
 },
 "N:SAMAYPROJECTSERVICES": {
 "t": "2026-12-11T11:13+05:30"
-},
-"N:SAMTELINDIA": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad8a7a68-0a10-4293-ae31-031772aa7b39.pdf",
-"t": "2026-12-08T17:41+05:30"
 },
 "N:SANWARIACONSUMER": {
 "c": 1,
@@ -2796,6 +2841,9 @@
 },
 "N:SPEBADHESIVES": {
 "t": "2026-12-10T10:50+05:30"
+},
+"N:SPECTRAATECHNOLOGYSOLUTIONS": {
+"t": "2026-12-15T17:27+05:30"
 },
 "N:SPICEISLANDSINDUSTRIES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bb24c5b-7470-4159-92bb-4f528b1ed1b1.pdf",
@@ -2994,6 +3042,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_10122026182718_Disclosure.pdf",
 "t": "2026-12-10T18:27+05:30"
 },
+"NAHARINDUS": {
+"t": "2026-12-15T17:41+05:30"
+},
 "NATHBIOGEN": {
 "t": "2026-12-15T17:05+05:30"
 },
@@ -3002,6 +3053,9 @@
 },
 "NDLVENTURE": {
 "t": "2026-12-15T17:00+05:30"
+},
+"NECLIFE": {
+"t": "2026-12-15T17:18+05:30"
 },
 "NEELAM": {
 "t": "2026-12-15T15:40+05:30"
@@ -3017,6 +3071,9 @@
 },
 "NFPSAMPOOR": {
 "t": "2026-12-15T16:09+05:30"
+},
+"NITINFIRE": {
+"t": "2026-12-15T17:25+05:30"
 },
 "NMSTEEL": {
 "t": "2026-12-11T11:17+05:30"
@@ -3108,6 +3165,9 @@
 "READYMIX": {
 "t": "2026-12-10T10:38+05:30"
 },
+"RELINFRA": {
+"t": "2026-12-15T17:13+05:30"
+},
 "REPL": {
 "t": "2026-12-11T10:43+05:30"
 },
@@ -3122,10 +3182,6 @@
 },
 "RKFAL": {
 "t": "2026-12-10T10:53+05:30"
-},
-"RNPL": {
-"c": 1,
-"t": "2026-12-08T17:36+05:30"
 },
 "ROXHITECH": {
 "t": "2026-12-15T15:16+05:30"
@@ -3227,6 +3283,9 @@
 },
 "SPEB": {
 "t": "2026-12-10T10:50+05:30"
+},
+"SPECTRAA": {
+"t": "2026-12-15T17:27+05:30"
 },
 "SPUNWEB": {
 "t": "2026-12-10T10:25+05:30"
@@ -3411,6 +3470,10 @@
 "t": "2026-12-14T09:49+05:30",
 "v": 3390.2
 },
+"BSE:513401": {
+"t": "2026-12-15T18:52+05:30",
+"v": 13.9
+},
 "BSE:526827": {
 "t": "2026-12-14T18:27+05:30",
 "v": 354.5
@@ -3499,6 +3562,10 @@
 "t": "2026-12-15T14:03+05:30",
 "v": 1972.8
 },
+"NAHARINDUS": {
+"t": "2026-12-15T18:52+05:30",
+"v": 559.3
+},
 "NATHBIOGEN": {
 "t": "2026-12-15T17:10+05:30",
 "v": 228.3
@@ -3506,6 +3573,10 @@
 "NDLVENTURE": {
 "t": "2026-12-15T17:04+05:30",
 "v": 402.4
+},
+"NECLIFE": {
+"t": "2026-12-15T18:52+05:30",
+"v": 180.5
 },
 "ORCHASP": {
 "t": "2026-12-15T13:58+05:30",
@@ -3538,6 +3609,10 @@
 "PROZONER": {
 "t": "2026-12-14T18:16+05:30",
 "v": 942.9
+},
+"RELINFRA": {
+"t": "2026-12-15T18:52+05:30",
+"v": 2524.9
 },
 "SEYAIND": {
 "t": "2026-12-14T14:47+05:30",
@@ -3682,22 +3757,6 @@
 },
 "pdfq": {},
 "pending": {
-"NSE-equities-IF-218774": {
-"company": "Gabriel India Limited",
-"consolidated": false,
-"filed_at": "2026-12-14T17:18:38+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "GABRIEL",
-"t": "2026-12-14T17:19+05:30",
-"uid": "NSE-equities-IF-218774",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218774_14122026171837_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765300_14122026051836_WEB.xml"
-},
 "NSE-sme-IF-218850": {
 "company": "Mason Infratech Limited",
 "consolidated": false,
@@ -3713,22 +3772,6 @@
 "uid": "NSE-sme-IF-218850",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218850_14122026224304_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765425_14122026104303_WEB.xml"
-},
-"NSE-sme-IF-218937": {
-"company": "IC Electricals Company Limited",
-"consolidated": false,
-"filed_at": "2026-12-15T16:15:20+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "ICELCO",
-"t": "2026-12-15T16:19+05:30",
-"uid": "NSE-sme-IF-218937",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_218937_15122026161519_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1765563_15122026041519_WEB.xml"
 }
 },
 "posted": {
@@ -6306,6 +6349,13 @@
 "pe": "2026-09-30",
 "t": "2026-12-10T13:26+05:30"
 },
+"INE524A01029|2026-09-30|S": {
+"b": "S",
+"mid": 1051,
+"n": "GABRIELINDIA",
+"pe": "2026-09-30",
+"t": "2026-12-15T18:51+05:30"
+},
 "INE525F01025|2026-09-30|S": {
 "b": "S",
 "n": "BALMERLAWRIEINVESTMENTS",
@@ -7395,8 +7445,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-15T11:07+05:30",
-"v": "INE1V1R01014"
+"t": "2026-12-15T18:52+05:30",
+"v": "INE0S6S01017"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -7977,6 +8027,10 @@
 "505590": {
 "t": "2026-11-10T02:38+05:30",
 "v": "INE308E01029"
+},
+"505714": {
+"t": "2026-12-15T18:51+05:30",
+"v": "INE524A01029"
 },
 "505725": {
 "t": "2026-11-14T20:43+05:30",
@@ -9405,6 +9459,10 @@
 "521176": {
 "t": "2026-11-12T17:40+05:30",
 "v": "INE670B01028"
+},
+"521180": {
+"t": "2026-12-15T18:51+05:30",
+"v": "INE662A01027"
 },
 "521188": {
 "t": "2026-11-14T20:31+05:30",
@@ -17116,6 +17174,10 @@
 "t": "2026-11-13T18:58+05:30",
 "v": 24429300
 },
+"INE0S6S01017": {
+"t": "2026-12-15T18:52+05:30",
+"v": 4340500
+},
 "INE0S7801010": {
 "t": "2026-11-14T18:42+05:30",
 "v": 15178000
@@ -17537,7 +17599,7 @@
 "v": 10300000
 },
 "INE0XE501015": {
-"t": "2026-11-18T12:56+05:30",
+"t": "2026-12-15T18:52+05:30",
 "v": 18261600
 },
 "INE0XFY01011": {
@@ -21036,6 +21098,10 @@
 "t": "2026-12-10T13:26+05:30",
 "v": 6162730000
 },
+"INE524A01029": {
+"t": "2026-12-15T18:51+05:30",
+"v": 191630000
+},
 "INE524D01015": {
 "t": "2026-11-13T22:27+05:30",
 "v": 8175500
@@ -21995,6 +22061,10 @@
 "INE661Q01017": {
 "t": "2026-11-14T22:51+05:30",
 "v": 29410000
+},
+"INE662A01027": {
+"t": "2026-12-15T18:51+05:30",
+"v": 55000000
 },
 "INE663P01015": {
 "t": "2026-12-02T17:57+05:30",
