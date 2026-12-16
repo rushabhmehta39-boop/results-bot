@@ -1297,6 +1297,9 @@
 "BSE|543272|2026-09-30": {
 "t": "2026-12-16T11:57+05:30"
 },
+"BSE|544348|2026-09-30": {
+"t": "2026-12-16T22:26+05:30"
+},
 "NSE SME|GCHOTELS|2026-09-30": {
 "t": "2026-12-16T12:49+05:30"
 },
@@ -3483,6 +3486,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml": {
+"company": "GB Logistics Commerce Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "544348",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-16T22:26+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml"
 },
 "NSE-equities-IF-219113": {
 "company": "Dynacons Systems & Solutions Limited",
