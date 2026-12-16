@@ -604,6 +604,9 @@
 "ANN-equities-106888678-SIGMAADV": {
 "t": "2026-12-16T15:43+05:30"
 },
+"ANN-equities-106888721-HINDCOMPOS": {
+"t": "2026-12-16T16:23+05:30"
+},
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
 },
@@ -777,6 +780,9 @@
 },
 "ANN-sme-106888704-HOMESFY": {
 "t": "2026-12-16T16:06+05:30"
+},
+"ANN-sme-106888722-FWSTC": {
+"t": "2026-12-16T16:23+05:30"
 },
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
@@ -1164,9 +1170,9 @@
 "t": "2026-12-16T12:03+05:30"
 },
 "NSE-equities-IF-219142": {
-"n": 4,
+"n": 5,
 "s": "retry_mcap",
-"t": "2026-12-16T16:18+05:30"
+"t": "2026-12-16T16:23+05:30"
 },
 "NSE-sme-IF-218318": {
 "s": "superseded",
@@ -1283,9 +1289,9 @@
 "t": "2026-12-16T13:08+05:30"
 },
 "NSE-sme-IF-219142": {
-"n": 4,
+"n": 5,
 "s": "retry_mcap",
-"t": "2026-12-16T16:18+05:30"
+"t": "2026-12-16T16:23+05:30"
 }
 },
 "first_seen": {
@@ -1493,6 +1499,10 @@
 "FCSSOFT": {
 "t": "2026-12-09T21:54+05:30"
 },
+"FWSTC": {
+"pdf": "https://nsearchives.nseindia.in/corporate/FLYWINGSINC_08122026190839_Final_flywings_results_sep_26_081226_signed.pdf",
+"t": "2026-12-16T16:20+05:30"
+},
 "GANGABATH": {
 "t": "2026-12-10T11:53+05:30"
 },
@@ -1537,6 +1547,7 @@
 "t": "2026-12-16T10:44+05:30"
 },
 "HINDCOMPOS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
 "t": "2026-12-14T17:44+05:30"
 },
 "HINDWAREAP": {
@@ -1746,6 +1757,7 @@
 "t": "2026-12-15T17:41+05:30"
 },
 "INE310C01011": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
 "t": "2026-12-14T17:44+05:30"
 },
 "INE318D01020": {
@@ -2202,6 +2214,10 @@
 "N:FCSSOFTWARESOLUTIONS": {
 "t": "2026-12-09T21:54+05:30"
 },
+"N:FLYWINGSSIMULATORTRAININGCENTRE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/FLYWINGSINC_08122026190839_Final_flywings_results_sep_26_081226_signed.pdf",
+"t": "2026-12-16T16:20+05:30"
+},
 "N:GANGABATHFITTINGS": {
 "t": "2026-12-10T11:53+05:30"
 },
@@ -2246,6 +2262,7 @@
 "t": "2026-12-14T15:52+05:30"
 },
 "N:HINDUSTANCOMPOSITES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
 "t": "2026-12-14T17:44+05:30"
 },
 "N:HINDWAREHOMEINNOVATION": {
@@ -7237,7 +7254,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-16T16:18+05:30",
+"t": "2026-12-16T16:23+05:30",
 "v": "INE364Z01019"
 },
 "123456": {
