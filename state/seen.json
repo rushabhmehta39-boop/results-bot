@@ -1164,9 +1164,9 @@
 "t": "2026-12-16T12:03+05:30"
 },
 "NSE-equities-IF-219142": {
-"n": 2,
+"n": 3,
 "s": "retry_mcap",
-"t": "2026-12-16T16:06+05:30"
+"t": "2026-12-16T16:12+05:30"
 },
 "NSE-sme-IF-218318": {
 "s": "superseded",
@@ -1283,9 +1283,9 @@
 "t": "2026-12-16T13:08+05:30"
 },
 "NSE-sme-IF-219142": {
-"n": 2,
+"n": 3,
 "s": "retry_mcap",
-"t": "2026-12-16T16:06+05:30"
+"t": "2026-12-16T16:12+05:30"
 }
 },
 "first_seen": {
@@ -1449,9 +1449,6 @@
 "CESC": {
 "t": "2026-12-09T21:45+05:30"
 },
-"CINEVISTA": {
-"t": "2026-12-09T16:09+05:30"
-},
 "COASTCORP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
 "t": "2026-12-14T09:52+05:30"
@@ -1593,9 +1590,6 @@
 },
 "INE036A01016": {
 "t": "2026-12-15T17:13+05:30"
-},
-"INE039B01026": {
-"t": "2026-12-09T16:09+05:30"
 },
 "INE03V001013": {
 "pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
@@ -1886,9 +1880,6 @@
 "INE607A01022": {
 "t": "2026-12-14T12:15+05:30"
 },
-"INE615R01029": {
-"t": "2026-12-09T16:09+05:30"
-},
 "INE625X01018": {
 "t": "2026-12-14T11:31+05:30"
 },
@@ -2169,9 +2160,6 @@
 },
 "N:CESC": {
 "t": "2026-12-09T21:45+05:30"
-},
-"N:CINEVISTA": {
-"t": "2026-12-09T16:09+05:30"
 },
 "N:COASTALCORPORATION": {
 "pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
@@ -2770,9 +2758,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
 "t": "2026-12-16T14:25+05:30"
 },
-"N:TRUCAPFINANCE": {
-"t": "2026-12-09T16:09+05:30"
-},
 "N:TWAMEVCONSTRUCTIONANDINFRASTRUCTURE": {
 "t": "2026-12-11T18:58+05:30"
 },
@@ -2841,9 +2826,6 @@
 "N:VIVIANAPOWERTECH": {
 "t": "2026-12-14T12:44+05:30"
 },
-"N:VLINFRAPROJECTS": {
-"t": "2026-12-09T16:11+05:30"
-},
 "N:WATERWAYSLEISURETOURISM": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
 "t": "2026-12-14T15:00+05:30"
@@ -2862,9 +2844,6 @@
 },
 "N:YAAPDIGITAL": {
 "t": "2026-12-10T10:52+05:30"
-},
-"N:YASHOPTICSANDLENS": {
-"t": "2026-12-09T16:10+05:30"
 },
 "N:ZEALGLOBALSERVICES": {
 "t": "2026-12-10T10:42+05:30"
@@ -3205,9 +3184,6 @@
 "TOLINS": {
 "t": "2026-12-14T09:50+05:30"
 },
-"TRU": {
-"t": "2026-12-09T16:09+05:30"
-},
 "UNIINFO": {
 "t": "2026-12-11T10:37+05:30"
 },
@@ -3263,9 +3239,6 @@
 "VIVIDHA": {
 "t": "2026-12-14T14:45+05:30"
 },
-"VLINFRA": {
-"t": "2026-12-09T16:11+05:30"
-},
 "WATRANA": {
 "t": "2026-12-15T16:01+05:30"
 },
@@ -3280,9 +3253,6 @@
 },
 "YAAP": {
 "t": "2026-12-10T10:52+05:30"
-},
-"YASHOPTICS": {
-"t": "2026-12-09T16:10+05:30"
 },
 "ZEAL": {
 "t": "2026-12-10T10:42+05:30"
@@ -7267,7 +7237,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-16T16:06+05:30",
+"t": "2026-12-16T16:12+05:30",
 "v": "INE364Z01019"
 },
 "123456": {
