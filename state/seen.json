@@ -825,6 +825,14 @@
 "s": "small",
 "t": "2026-12-10T15:49+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_513401_1612202617333_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-16T17:27+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_513401_161220261737_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-16T17:27+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-11T08:04+05:30"
@@ -1452,10 +1460,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7c40121-a8f6-45e4-94c0-063552205fe8.pdf",
 "t": "2026-12-11T18:14+05:30"
 },
-"BSE:544686": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
-"t": "2026-12-09T17:25+05:30"
-},
 "C2C": {
 "t": "2026-12-10T10:32+05:30"
 },
@@ -1677,10 +1681,6 @@
 },
 "INE0RWQ01014": {
 "t": "2026-12-14T09:50+05:30"
-},
-"INE0UCL01011": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
-"t": "2026-12-09T17:25+05:30"
 },
 "INE0UH301010": {
 "t": "2026-12-09T21:55+05:30"
@@ -1980,10 +1980,6 @@
 "INE882D01025": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bb24c5b-7470-4159-92bb-4f528b1ed1b1.pdf",
 "t": "2026-12-14T18:24+05:30"
-},
-"INE890C01046": {
-"c": 1,
-"t": "2026-12-09T17:23+05:30"
 },
 "INE908V01012": {
 "t": "2026-12-16T13:39+05:30"
@@ -2614,10 +2610,6 @@
 "N:SAMAYPROJECTSERVICES": {
 "t": "2026-12-11T11:13+05:30"
 },
-"N:SANWARIACONSUMER": {
-"c": 1,
-"t": "2026-12-09T17:23+05:30"
-},
 "N:SATECHSOFTWAREINDIA": {
 "t": "2026-12-11T11:18+05:30"
 },
@@ -2641,10 +2633,6 @@
 },
 "N:SHAHINVESTORSHOME": {
 "t": "2026-12-14T09:43+05:30"
-},
-"N:SHAYONAENGINEERING": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
-"t": "2026-12-09T17:25+05:30"
 },
 "N:SHININGTOOLS": {
 "c": 1,
@@ -3055,10 +3043,6 @@
 },
 "SAMAY": {
 "t": "2026-12-11T11:13+05:30"
-},
-"SANWARIA": {
-"c": 1,
-"t": "2026-12-09T17:23+05:30"
 },
 "SATECH": {
 "t": "2026-12-11T11:18+05:30"
@@ -3506,38 +3490,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_513401_1612202617333_IFIndAs.xml": {
-"company": "Ashiana Ispat Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "513401",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-16T17:10+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_513401_1612202617333_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_513401_1612202617333_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_513401_1612202617333_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_513401_161220261737_IFIndAs.xml": {
-"company": "Ashiana Ispat Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-06-30",
-"revised": false,
-"scrip": "513401",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-16T17:10+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_513401_161220261737_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_513401_161220261737_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_513401_161220261737_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml": {
 "company": "Dynacons Systems & Solutions Ltd",
 "consolidated": false,
@@ -8683,6 +8635,10 @@
 "513397": {
 "t": "2026-11-14T21:50+05:30",
 "v": "INE457E01016"
+},
+"513401": {
+"t": "2026-12-16T17:27+05:30",
+"v": "INE587D01012"
 },
 "513403": {
 "t": "2026-11-13T22:11+05:30",
@@ -21365,6 +21321,10 @@
 "INE586X01012": {
 "t": "2026-11-13T18:58+05:30",
 "v": 10189100
+},
+"INE587D01012": {
+"t": "2026-12-16T17:27+05:30",
+"v": 7964800
 },
 "INE588E01026": {
 "t": "2026-11-14T14:37+05:30",
