@@ -734,6 +734,9 @@
 "ANN-sme-106888571-PPSL": {
 "t": "2026-12-16T13:43+05:30"
 },
+"ANN-sme-106888612-KONTOR": {
+"t": "2026-12-16T14:35+05:30"
+},
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
 },
@@ -1299,13 +1302,6 @@
 }
 },
 "fresh": {
-"AAREYDRUGS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
-"t": "2026-12-09T14:33+05:30"
-},
-"ABCIND": {
-"t": "2026-12-09T14:32+05:30"
-},
 "ADL": {
 "t": "2026-12-14T09:57+05:30"
 },
@@ -1571,9 +1567,6 @@
 "INE088F01024": {
 "t": "2026-12-14T11:29+05:30"
 },
-"INE08PH01015": {
-"t": "2026-12-09T14:32+05:30"
-},
 "INE0ATZ01017": {
 "t": "2026-12-14T16:46+05:30"
 },
@@ -1655,10 +1648,6 @@
 },
 "INE195N01013": {
 "t": "2026-12-14T18:11+05:30"
-},
-"INE198H01019": {
-"pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
-"t": "2026-12-09T14:33+05:30"
 },
 "INE1B3O01011": {
 "t": "2026-12-14T14:50+05:30"
@@ -1953,6 +1942,7 @@
 "t": "2026-12-11T10:34+05:30"
 },
 "KONTOR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/KONTORSPACE_29102026143841_Financial_Results_Reply.pdf",
 "t": "2026-12-10T10:34+05:30"
 },
 "KRISHIVAL": {
@@ -2061,13 +2051,6 @@
 },
 "MVELECTRO": {
 "t": "2026-12-15T13:59+05:30"
-},
-"N:AAREYDRUGSANDPHARMACEUTICALS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
-"t": "2026-12-09T14:33+05:30"
-},
-"N:ABCINDUSTRIESINDIA": {
-"t": "2026-12-09T14:32+05:30"
 },
 "N:AFENTERPRISES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd8a3a07-0a1b-46d3-ab12-5ce86057b32f.pdf",
@@ -2259,6 +2242,7 @@
 "t": "2026-12-11T10:34+05:30"
 },
 "N:KONTORSPACE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/KONTORSPACE_29102026143841_Financial_Results_Reply.pdf",
 "t": "2026-12-10T10:34+05:30"
 },
 "N:KOREDIGITAL": {
