@@ -775,6 +775,9 @@
 "ANN-sme-106888612-KONTOR": {
 "t": "2026-12-16T14:35+05:30"
 },
+"ANN-sme-106888704-HOMESFY": {
+"t": "2026-12-16T16:06+05:30"
+},
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
 },
@@ -1161,17 +1164,9 @@
 "t": "2026-12-16T12:03+05:30"
 },
 "NSE-equities-IF-219142": {
-"n": 1,
-"s": "retry",
-"t": "2026-12-16T16:00+05:30"
-},
-"NSE-sme-IF-218236": {
-"s": "superseded",
-"t": "2026-12-09T16:02+05:30"
-},
-"NSE-sme-IF-218240": {
-"s": "small",
-"t": "2026-12-09T16:02+05:30"
+"n": 2,
+"s": "retry_mcap",
+"t": "2026-12-16T16:06+05:30"
 },
 "NSE-sme-IF-218318": {
 "s": "superseded",
@@ -1288,9 +1283,9 @@
 "t": "2026-12-16T13:08+05:30"
 },
 "NSE-sme-IF-219142": {
-"n": 1,
-"s": "retry",
-"t": "2026-12-16T16:00+05:30"
+"n": 2,
+"s": "retry_mcap",
+"t": "2026-12-16T16:06+05:30"
 }
 },
 "first_seen": {
@@ -1385,9 +1380,6 @@
 },
 "BGLOBAL": {
 "t": "2026-12-10T09:57+05:30"
-},
-"BILVYAPAR": {
-"t": "2026-12-09T16:01+05:30"
 },
 "BSE:513401": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
@@ -1558,6 +1550,7 @@
 "t": "2026-12-14T16:03+05:30"
 },
 "HOMESFY": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HOMESFY_15122026124345_NSE_Clarification.pdf",
 "t": "2026-12-14T18:10+05:30"
 },
 "ICELCO": {
@@ -1613,9 +1606,6 @@
 },
 "INE05AN01011": {
 "t": "2026-12-11T19:01+05:30"
-},
-"INE071A01013": {
-"t": "2026-12-09T16:01+05:30"
 },
 "INE078V01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VSLCS_16122026113745_VSL_Letter_14122026.pdf",
@@ -2165,9 +2155,6 @@
 "N:BHARATIYAGLOBALINFOMEDIA": {
 "t": "2026-12-10T09:57+05:30"
 },
-"N:BILVYAPAR": {
-"t": "2026-12-09T16:01+05:30"
-},
 "N:BOMBAYCOATEDANDSPECIALSTEELS": {
 "t": "2026-12-10T10:33+05:30"
 },
@@ -2281,6 +2268,7 @@
 "t": "2026-12-14T16:03+05:30"
 },
 "N:HOMESFYREALTY": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HOMESFY_15122026124345_NSE_Clarification.pdf",
 "t": "2026-12-14T18:10+05:30"
 },
 "N:ICELECTRICALSCOMPANY": {
@@ -7279,8 +7267,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-16T13:08+05:30",
-"v": "INE12E301017"
+"t": "2026-12-16T16:06+05:30",
+"v": "INE364Z01019"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
