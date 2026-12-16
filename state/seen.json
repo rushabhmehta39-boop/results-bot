@@ -1160,6 +1160,11 @@
 "s": "dup",
 "t": "2026-12-16T12:03+05:30"
 },
+"NSE-equities-IF-219142": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-16T16:00+05:30"
+},
 "NSE-sme-IF-218236": {
 "s": "superseded",
 "t": "2026-12-09T16:02+05:30"
@@ -1281,6 +1286,11 @@
 "NSE-sme-IF-219082": {
 "s": "small",
 "t": "2026-12-16T13:08+05:30"
+},
+"NSE-sme-IF-219142": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-16T16:00+05:30"
 }
 },
 "first_seen": {
@@ -1308,6 +1318,9 @@
 "NSE SME|MASON|2026-09-30": {
 "t": "2026-12-14T22:41+05:30"
 },
+"NSE SME|REPL|2026-09-30": {
+"t": "2026-12-16T16:00+05:30"
+},
 "NSE SME|UTKAL|2026-09-30": {
 "t": "2026-12-15T10:50+05:30"
 },
@@ -1331,6 +1344,9 @@
 },
 "NSE|KRISHNADEF|2026-09-30": {
 "t": "2026-12-16T11:52+05:30"
+},
+"NSE|REPL|2026-09-30": {
+"t": "2026-12-16T16:00+05:30"
 },
 "NSE|SUPERSPIN|2026-09-30": {
 "t": "2026-12-15T18:51+05:30"
@@ -1625,10 +1641,6 @@
 },
 "INE0GGO01015": {
 "t": "2026-12-09T21:50+05:30"
-},
-"INE0H9F01037": {
-"pdf": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_10122026114202_ClarificationFR.pdf",
-"t": "2026-12-09T15:56+05:30"
 },
 "INE0J1N01028": {
 "t": "2026-12-15T15:06+05:30"
@@ -2588,10 +2600,6 @@
 "N:SADHAVSHIPPING": {
 "t": "2026-12-14T16:37+05:30"
 },
-"N:SAIPARENTERALS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_10122026114202_ClarificationFR.pdf",
-"t": "2026-12-09T15:56+05:30"
-},
 "N:SAMAYPROJECTSERVICES": {
 "t": "2026-12-11T11:13+05:30"
 },
@@ -3041,10 +3049,6 @@
 },
 "SADHAV": {
 "t": "2026-12-14T16:37+05:30"
-},
-"SAIPARENT": {
-"pdf": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_10122026114202_ClarificationFR.pdf",
-"t": "2026-12-09T15:56+05:30"
 },
 "SAMAY": {
 "t": "2026-12-11T11:13+05:30"
@@ -3563,6 +3567,38 @@
 "uid": "NSE-equities-IF-219113",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219113_16122026135917_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765819_16122026015917_WEB.xml"
+},
+"NSE-equities-IF-219142": {
+"company": "Rudrabhishek Enterprises Limited",
+"consolidated": true,
+"filed_at": "2026-12-16T15:57:38+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "REPL",
+"t": "2026-12-16T16:00+05:30",
+"uid": "NSE-equities-IF-219142",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219142_16122026155737_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765867_16122026035737_WEB.xml"
+},
+"NSE-sme-IF-219142": {
+"company": "Rudrabhishek Enterprises Limited",
+"consolidated": true,
+"filed_at": "2026-12-16T15:57:38+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "REPL",
+"t": "2026-12-16T16:00+05:30",
+"uid": "NSE-sme-IF-219142",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219142_16122026155737_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765867_16122026035737_WEB.xml"
 }
 },
 "posted": {
