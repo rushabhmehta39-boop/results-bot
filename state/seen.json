@@ -798,6 +798,9 @@
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
 },
+"BANN-521dd285-f4cc-4346-affc-c30dca54e5ad": {
+"t": "2026-12-16T19:22+05:30"
+},
 "BANN-bef8ecf3-4b4d-4372-b1e7-4f5fa0e4f5aa": {
 "t": "2026-12-16T17:39+05:30"
 },
@@ -966,14 +969,6 @@
 "NSE-equities-IF-218327": {
 "s": "old",
 "t": "2026-12-10T08:08+05:30"
-},
-"NSE-equities-IF-218330": {
-"s": "dup",
-"t": "2026-12-09T19:22+05:30"
-},
-"NSE-equities-IF-218332": {
-"s": "superseded",
-"t": "2026-12-09T19:22+05:30"
 },
 "NSE-equities-IF-218338": {
 "s": "superseded",
@@ -1171,14 +1166,6 @@
 "n": 6,
 "s": "failed",
 "t": "2026-12-16T16:29+05:30"
-},
-"NSE-sme-IF-218330": {
-"s": "dup",
-"t": "2026-12-09T19:22+05:30"
-},
-"NSE-sme-IF-218332": {
-"s": "superseded",
-"t": "2026-12-09T19:22+05:30"
 },
 "NSE-sme-IF-218383": {
 "s": "dup",
@@ -1431,10 +1418,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/722678da-4b03-42c6-9c2e-523540daf69f.pdf",
 "t": "2026-12-10T18:26+05:30"
 },
-"BSE:540696": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4cde10a6-be3b-410b-8033-0eddf1fb8260.pdf",
-"t": "2026-12-09T19:22+05:30"
-},
 "BSE:541299": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c40aff-d528-4518-969d-b5050a1c5f8d.pdf",
 "t": "2026-12-11T21:36+05:30"
@@ -1442,6 +1425,11 @@
 "BSE:542655": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31e1061-4666-412b-8030-2cfd472b23a4.pdf",
 "t": "2026-12-10T16:56+05:30"
+},
+"BSE:544348": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2fb74541-09aa-4f2c-86d1-319cf9dd2e8b.pdf",
+"t": "2026-12-16T19:20+05:30"
 },
 "BSE:544607": {
 "c": 1,
@@ -1802,11 +1790,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
 "t": "2026-12-14T09:52+05:30"
 },
-"INE378D01032": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf",
-"t": "2026-12-09T19:19+05:30"
-},
 "INE388G01026": {
 "t": "2026-12-11T18:58+05:30"
 },
@@ -2050,11 +2033,6 @@
 "LOANFRONT": {
 "t": "2026-12-10T10:53+05:30"
 },
-"MADHUCON": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf",
-"t": "2026-12-09T19:19+05:30"
-},
 "MADHURKNIT": {
 "t": "2026-12-15T17:03+05:30"
 },
@@ -2236,6 +2214,11 @@
 "N:GANGABATHFITTINGS": {
 "t": "2026-12-10T11:53+05:30"
 },
+"N:GBLOGISTICSCOMMERCE": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2fb74541-09aa-4f2c-86d1-319cf9dd2e8b.pdf",
+"t": "2026-12-16T19:20+05:30"
+},
 "N:GENERICENGINEERINGCONSTRUCTIONANDPROJECTS": {
 "t": "2026-12-16T09:59+05:30"
 },
@@ -2316,10 +2299,6 @@
 "N:JIWANRAMSHEODUTTRAIINDUSTRIES": {
 "t": "2026-12-15T16:12+05:30"
 },
-"N:KCDINDUSTRIESINDIA": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4cde10a6-be3b-410b-8033-0eddf1fb8260.pdf",
-"t": "2026-12-09T19:22+05:30"
-},
 "N:KCKINDUSTRIES": {
 "t": "2026-12-15T15:34+05:30"
 },
@@ -2363,11 +2342,6 @@
 },
 "N:LIBASCONSUMERPRODUCTS": {
 "t": "2026-12-16T13:39+05:30"
-},
-"N:MADHUCONPROJECTS": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf",
-"t": "2026-12-09T19:19+05:30"
 },
 "N:MADHURKNITCRAFTS": {
 "t": "2026-12-15T17:03+05:30"
@@ -3302,6 +3276,10 @@
 "BSE:523164": {
 "t": "2026-12-16T17:39+05:30",
 "v": 2.8
+},
+"BSE:544348": {
+"t": "2026-12-16T19:22+05:30",
+"v": 27.9
 },
 "BSE:544686": {
 "t": "2026-12-15T10:22+05:30",
