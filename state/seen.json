@@ -1168,10 +1168,18 @@
 "s": "dup",
 "t": "2026-12-16T12:03+05:30"
 },
+"NSE-equities-IF-219100": {
+"s": "old",
+"t": "2026-12-17T05:25+05:30"
+},
 "NSE-equities-IF-219142": {
 "n": 6,
 "s": "failed",
 "t": "2026-12-16T16:29+05:30"
+},
+"NSE-equities-IF-219149": {
+"s": "old",
+"t": "2026-12-17T05:25+05:30"
 },
 "NSE-sme-IF-218383": {
 "s": "dup",
@@ -1271,6 +1279,14 @@
 "s": "small",
 "t": "2026-12-16T13:08+05:30"
 },
+"NSE-sme-IF-219101": {
+"s": "old",
+"t": "2026-12-17T05:25+05:30"
+},
+"NSE-sme-IF-219103": {
+"s": "old",
+"t": "2026-12-17T05:25+05:30"
+},
 "NSE-sme-IF-219142": {
 "n": 6,
 "s": "failed",
@@ -1279,6 +1295,10 @@
 "NSE-sme-IF-219160": {
 "s": "small",
 "t": "2026-12-16T17:39+05:30"
+},
+"NSE-sme-IF-219219": {
+"s": "old",
+"t": "2026-12-17T05:25+05:30"
 }
 },
 "first_seen": {
@@ -2519,6 +2539,10 @@
 "N:PETROCARBONANDCHEMICALS": {
 "t": "2026-12-14T16:50+05:30"
 },
+"N:PHANTOMDIGITALEFFECTS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PHANTOM_17122026004635_Board_Meeting_Outcome.pdf",
+"t": "2026-12-17T00:46+05:30"
+},
 "N:PICTUREPOSTSTUDIOS": {
 "t": "2026-12-16T13:38+05:30"
 },
@@ -2946,6 +2970,10 @@
 },
 "PCCL": {
 "t": "2026-12-14T16:50+05:30"
+},
+"PHANTOMFX": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PHANTOM_17122026004635_Board_Meeting_Outcome.pdf",
+"t": "2026-12-17T00:46+05:30"
 },
 "PILANIINVS": {
 "t": "2026-12-14T19:37+05:30"
