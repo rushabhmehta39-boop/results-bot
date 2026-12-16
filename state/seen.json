@@ -7,6 +7,14 @@
 "n": "AHLUWALIACONTRACTSINDIA",
 "t": "2026-12-14T09:49+05:30"
 },
+"BFUTILITIE": {
+"d": "2026-12-16",
+"mcap": 1655.7,
+"mid": 1058,
+"n": "BFUTILITIES",
+"pdf": 6,
+"t": "2026-12-16T15:09+05:30"
+},
 "CONFIPET": {
 "d": "2026-12-14",
 "mcap": 2043.3,
@@ -127,6 +135,14 @@
 "mid": 1038,
 "n": "SUNSHINEPICTURES",
 "t": "2026-12-14T14:53+05:30"
+},
+"INE243D01012": {
+"d": "2026-12-16",
+"mcap": 1655.7,
+"mid": 1058,
+"n": "BFUTILITIES",
+"pdf": 6,
+"t": "2026-12-16T15:09+05:30"
 },
 "INE255X01014": {
 "d": "2026-12-14",
@@ -565,6 +581,9 @@
 },
 "ANN-equities-106888608-TFL": {
 "t": "2026-12-16T14:30+05:30"
+},
+"ANN-equities-106888647-BFUTILITIE": {
+"t": "2026-12-16T15:09+05:30"
 },
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
@@ -1324,6 +1343,11 @@
 "BCSSL": {
 "t": "2026-12-10T10:33+05:30"
 },
+"BFUTILITIE": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
+"t": "2026-12-16T15:05+05:30"
+},
 "BGLOBAL": {
 "t": "2026-12-10T09:57+05:30"
 },
@@ -1682,6 +1706,11 @@
 },
 "INE239D01028": {
 "t": "2026-12-16T12:22+05:30"
+},
+"INE243D01012": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
+"t": "2026-12-16T15:05+05:30"
 },
 "INE245C01019": {
 "t": "2026-12-15T14:17+05:30"
@@ -2091,6 +2120,11 @@
 },
 "N:BAHETIRECYCLINGINDUSTRIES": {
 "t": "2026-12-11T19:51+05:30"
+},
+"N:BFUTILITIES": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
+"t": "2026-12-16T15:05+05:30"
 },
 "N:BHARATIYAGLOBALINFOMEDIA": {
 "t": "2026-12-10T09:57+05:30"
@@ -3240,6 +3274,10 @@
 "AAREYDRUGS": {
 "t": "2026-12-16T13:14+05:30",
 "v": 331.2
+},
+"BFUTILITIE": {
+"t": "2026-12-16T15:09+05:30",
+"v": 1655.7
 },
 "BSE:513401": {
 "t": "2026-12-15T18:52+05:30",
