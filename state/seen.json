@@ -1086,6 +1086,11 @@
 "s": "small",
 "t": "2026-12-15T18:52+05:30"
 },
+"NSE-equities-IF-219070": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-16T11:52+05:30"
+},
 "NSE-sme-IF-218194": {
 "n": 6,
 "s": "failed",
@@ -1210,6 +1215,11 @@
 "NSE-sme-IF-219006": {
 "s": "small",
 "t": "2026-12-15T19:31+05:30"
+},
+"NSE-sme-IF-219070": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-16T11:52+05:30"
 }
 },
 "first_seen": {
@@ -1218,6 +1228,9 @@
 },
 "NSE SME|ICELCO|2026-09-30": {
 "t": "2026-12-15T16:19+05:30"
+},
+"NSE SME|KRISHNADEF|2026-09-30": {
+"t": "2026-12-16T11:52+05:30"
 },
 "NSE SME|LAMOSAIC|2026-09-30": {
 "t": "2026-12-15T19:20+05:30"
@@ -1239,6 +1252,9 @@
 },
 "NSE|IL&FSENGG|2026-09-30": {
 "t": "2026-12-14T15:15+05:30"
+},
+"NSE|KRISHNADEF|2026-09-30": {
+"t": "2026-12-16T11:52+05:30"
 },
 "NSE|SUPERSPIN|2026-09-30": {
 "t": "2026-12-15T18:51+05:30"
@@ -3421,10 +3437,6 @@
 "t": "2026-12-14T14:59+05:30",
 "v": 97.8
 },
-"SHYAMMETL": {
-"t": "2026-12-14T11:52+05:30",
-"v": 37282.2
-},
 "SUNSHINE": {
 "t": "2026-12-14T14:53+05:30",
 "v": 1846.2
@@ -3539,7 +3551,72 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"NSE-equities-IF-219069": {
+"company": "Krishna Defence And Allied Industries Limited",
+"consolidated": false,
+"filed_at": "2026-12-16T11:47:02+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "KRISHNADEF",
+"t": "2026-12-16T11:52+05:30",
+"uid": "NSE-equities-IF-219069",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219069_16122026114701_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765750_16122026114700_WEB.xml"
+},
+"NSE-equities-IF-219070": {
+"company": "Krishna Defence And Allied Industries Limited",
+"consolidated": true,
+"filed_at": "2026-12-16T11:50:45+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "KRISHNADEF",
+"t": "2026-12-16T11:52+05:30",
+"uid": "NSE-equities-IF-219070",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219070_16122026115044_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765751_16122026115043_WEB.xml"
+},
+"NSE-sme-IF-219069": {
+"company": "Krishna Defence and Allied Industries Limited",
+"consolidated": false,
+"filed_at": "2026-12-16T11:47:02+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "KRISHNADEF",
+"t": "2026-12-16T11:52+05:30",
+"uid": "NSE-sme-IF-219069",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219069_16122026114701_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765750_16122026114700_WEB.xml"
+},
+"NSE-sme-IF-219070": {
+"company": "Krishna Defence and Allied Industries Limited",
+"consolidated": true,
+"filed_at": "2026-12-16T11:50:45+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "KRISHNADEF",
+"t": "2026-12-16T11:52+05:30",
+"uid": "NSE-sme-IF-219070",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219070_16122026115044_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765751_16122026115043_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
