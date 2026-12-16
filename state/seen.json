@@ -1149,9 +1149,9 @@
 "t": "2026-12-14T22:41+05:30"
 },
 "NSE-sme-IF-218850": {
-"n": 5,
-"s": "retry_mcap",
-"t": "2026-12-16T08:07+05:30"
+"n": 6,
+"s": "failed",
+"t": "2026-12-16T08:13+05:30"
 },
 "NSE-sme-IF-218856": {
 "s": "small",
@@ -3543,24 +3543,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"NSE-sme-IF-218850": {
-"company": "Mason Infratech Limited",
-"consolidated": false,
-"filed_at": "2026-12-14T22:43:04+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "MASON",
-"t": "2026-12-14T22:46+05:30",
-"uid": "NSE-sme-IF-218850",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218850_14122026224304_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765425_14122026104303_WEB.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -7232,7 +7215,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-16T08:07+05:30",
+"t": "2026-12-16T08:13+05:30",
 "v": "INE0SH001010"
 },
 "123456": {
