@@ -1240,6 +1240,9 @@
 }
 },
 "first_seen": {
+"BSE|532365|2026-09-30": {
+"t": "2026-12-16T14:07+05:30"
+},
 "BSE|543272|2026-09-30": {
 "t": "2026-12-16T11:57+05:30"
 },
@@ -3478,6 +3481,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml": {
+"company": "Dynacons Systems & Solutions Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "532365",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-16T14:07+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml": {
 "company": "Easy Trip Planners Ltd",
 "consolidated": false,
