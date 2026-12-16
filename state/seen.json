@@ -842,6 +842,10 @@
 "s": "small",
 "t": "2026-12-16T17:27+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-16T19:44+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-11T08:04+05:30"
@@ -3451,22 +3455,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml": {
-"company": "SIP Industries Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "523164",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-16T17:39+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml": {
 "company": "Dynacons Systems & Solutions Ltd",
 "consolidated": false,
@@ -9344,6 +9332,10 @@
 "523151": {
 "t": "2026-11-14T14:57+05:30",
 "v": "INE910B01028"
+},
+"523164": {
+"t": "2026-12-16T19:44+05:30",
+"v": "INE186B01017"
 },
 "523186": {
 "t": "2026-11-13T21:29+05:30",
@@ -18226,6 +18218,10 @@
 "INE186A01019": {
 "t": "2026-11-06T23:12+05:30",
 "v": 73440000
+},
+"INE186B01017": {
+"t": "2026-12-16T19:44+05:30",
+"v": 4676400
 },
 "INE186H01022": {
 "t": "2026-11-11T20:52+05:30",
