@@ -42,6 +42,14 @@
 "n": "HINDUJAGLOBALSOLUTIONS",
 "t": "2026-12-14T15:55+05:30"
 },
+"INE010B01027": {
+"d": "2026-12-16",
+"mcap": 125949.8,
+"mid": 1053,
+"n": "ZYDUSLIFESCIENCES",
+"pdf": 6,
+"t": "2026-12-16T11:12+05:30"
+},
 "INE036A01016": {
 "d": "2026-12-15",
 "mcap": 2524.9,
@@ -293,6 +301,14 @@
 "mid": 1029,
 "n": "VIKRAMSOLAR",
 "t": "2026-12-14T09:49+05:30"
+},
+"ZYDUSLIFE": {
+"d": "2026-12-16",
+"mcap": 125949.8,
+"mid": 1053,
+"n": "ZYDUSLIFESCIENCES",
+"pdf": 6,
+"t": "2026-12-16T11:12+05:30"
 }
 },
 "ann": {
@@ -527,6 +543,9 @@
 "ANN-equities-106888345-MERCURYEV": {
 "t": "2026-12-16T11:01+05:30"
 },
+"ANN-equities-106888353-ZYDUSLIFE": {
+"t": "2026-12-16T11:12+05:30"
+},
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
 },
@@ -682,6 +701,9 @@
 },
 "ANN-sme-106888322-MOS": {
 "t": "2026-12-16T10:50+05:30"
+},
+"ANN-sme-106888357-SUNREST": {
+"t": "2026-12-16T11:12+05:30"
 },
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
@@ -1457,6 +1479,11 @@
 },
 "INE00Y201027": {
 "t": "2026-12-09T13:03+05:30"
+},
+"INE010B01027": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
+"t": "2026-12-16T11:09+05:30"
 },
 "INE012G01022": {
 "t": "2026-12-11T18:42+05:30"
@@ -2656,6 +2683,11 @@
 "N:SUNDARAMMULTIPAP": {
 "t": "2026-12-11T19:03+05:30"
 },
+"N:SUNRESTLIFESCIENCE": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/SUNRESTLIFESCIENCE_15122026165717_Sunrest.pdf",
+"t": "2026-12-16T11:10+05:30"
+},
 "N:SUNSHINEPICTURES": {
 "t": "2026-12-14T14:50+05:30"
 },
@@ -2816,6 +2848,11 @@
 },
 "N:ZENITHSTEELPIPESANDINDUSTRIES": {
 "t": "2026-12-14T14:49+05:30"
+},
+"N:ZYDUSLIFESCIENCES": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
+"t": "2026-12-16T11:09+05:30"
 },
 "NAGAFERT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_10122026182718_Disclosure.pdf",
@@ -3094,6 +3131,11 @@
 "SUNDARAM": {
 "t": "2026-12-11T19:03+05:30"
 },
+"SUNREST": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/SUNRESTLIFESCIENCE_15122026165717_Sunrest.pdf",
+"t": "2026-12-16T11:10+05:30"
+},
 "SUNSHINE": {
 "t": "2026-12-14T14:50+05:30"
 },
@@ -3235,6 +3277,11 @@
 },
 "ZENITHSTL": {
 "t": "2026-12-14T14:49+05:30"
+},
+"ZYDUSLIFE": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
+"t": "2026-12-16T11:09+05:30"
 }
 },
 "mcap": {
@@ -3437,6 +3484,10 @@
 "ZENITHSTL": {
 "t": "2026-12-14T14:53+05:30",
 "v": 66.9
+},
+"ZYDUSLIFE": {
+"t": "2026-12-16T11:12+05:30",
+"v": 125949.8
 }
 },
 "pdfper": {
