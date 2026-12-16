@@ -554,6 +554,9 @@
 "ANN-equities-106888533-VIKRAMSOLR": {
 "t": "2026-12-16T12:55+05:30"
 },
+"ANN-equities-106888537-COASTCORP": {
+"t": "2026-12-16T13:08+05:30"
+},
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
 },
@@ -1238,9 +1241,8 @@
 "t": "2026-12-16T12:03+05:30"
 },
 "NSE-sme-IF-219082": {
-"n": 3,
-"s": "retry",
-"t": "2026-12-16T13:02+05:30"
+"s": "small",
+"t": "2026-12-16T13:08+05:30"
 }
 },
 "first_seen": {
@@ -1392,9 +1394,6 @@
 "CALSOFT": {
 "t": "2026-12-11T18:43+05:30"
 },
-"CANDC": {
-"t": "2026-12-09T13:06+05:30"
-},
 "CEREBRAINT": {
 "t": "2026-12-14T15:51+05:30"
 },
@@ -1405,6 +1404,7 @@
 "t": "2026-12-09T16:09+05:30"
 },
 "COASTCORP": {
+"pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
 "t": "2026-12-14T09:52+05:30"
 },
 "CONFIPET": {
@@ -1441,17 +1441,11 @@
 "EIFFL": {
 "t": "2026-12-14T19:36+05:30"
 },
-"ESDS": {
-"t": "2026-12-09T13:05+05:30"
-},
 "ESSARSHPNG": {
 "t": "2026-12-09T21:52+05:30"
 },
 "FCSSOFT": {
 "t": "2026-12-09T21:54+05:30"
-},
-"FLAIR": {
-"t": "2026-12-09T13:03+05:30"
 },
 "GANGABATH": {
 "t": "2026-12-10T11:53+05:30"
@@ -1524,9 +1518,6 @@
 "INE008Z01012": {
 "t": "2026-12-15T16:09+05:30"
 },
-"INE00Y201027": {
-"t": "2026-12-09T13:03+05:30"
-},
 "INE010B01027": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
@@ -1596,9 +1587,6 @@
 },
 "INE0CHO01012": {
 "t": "2026-12-14T09:57+05:30"
-},
-"INE0DRI01029": {
-"t": "2026-12-09T13:05+05:30"
 },
 "INE0GGO01015": {
 "t": "2026-12-09T21:50+05:30"
@@ -1751,6 +1739,7 @@
 "t": "2026-12-14T14:45+05:30"
 },
 "INE377E01016": {
+"pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
 "t": "2026-12-14T09:52+05:30"
 },
 "INE378D01032": {
@@ -1879,6 +1868,10 @@
 "INE760A01029": {
 "t": "2026-12-14T16:43+05:30"
 },
+"INE763M01028": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
+"t": "2026-12-16T10:59+05:30"
+},
 "INE771A01026": {
 "t": "2026-12-11T18:46+05:30"
 },
@@ -1917,9 +1910,6 @@
 "INE871Z01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c40aff-d528-4518-969d-b5050a1c5f8d.pdf",
 "t": "2026-12-11T21:36+05:30"
-},
-"INE874H01015": {
-"t": "2026-12-09T13:06+05:30"
 },
 "INE879I01012": {
 "t": "2026-12-14T17:43+05:30"
@@ -2023,6 +2013,10 @@
 "MEGAFLEX": {
 "t": "2026-12-14T11:44+05:30"
 },
+"MERCURYEV": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
+"t": "2026-12-16T10:59+05:30"
+},
 "METALIC": {
 "t": "2026-12-14T16:40+05:30"
 },
@@ -2120,9 +2114,6 @@
 "N:CALIFORNIASOFTWARECOMPANY": {
 "t": "2026-12-11T18:43+05:30"
 },
-"N:CANDCCONSTRUCTIONS": {
-"t": "2026-12-09T13:06+05:30"
-},
 "N:CEREBRAINTEGRATEDTECHNOLOGIES": {
 "t": "2026-12-14T15:51+05:30"
 },
@@ -2133,6 +2124,7 @@
 "t": "2026-12-09T16:09+05:30"
 },
 "N:COASTALCORPORATION": {
+"pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
 "t": "2026-12-14T09:52+05:30"
 },
 "N:CONFIDENCEPETROLEUMINDIA": {
@@ -2163,9 +2155,6 @@
 "N:EASYTRIPPLANNERS": {
 "t": "2026-12-14T09:33+05:30"
 },
-"N:ESDSSOFTWARESOLUTION": {
-"t": "2026-12-09T13:05+05:30"
-},
 "N:ESSARSHIPPING": {
 "t": "2026-12-09T21:52+05:30"
 },
@@ -2174,9 +2163,6 @@
 },
 "N:FCSSOFTWARESOLUTIONS": {
 "t": "2026-12-09T21:54+05:30"
-},
-"N:FLAIRWRITINGINDUSTRIES": {
-"t": "2026-12-09T13:03+05:30"
 },
 "N:GANGABATHFITTINGS": {
 "t": "2026-12-10T11:53+05:30"
@@ -2345,6 +2331,10 @@
 },
 "N:MEGAFLEXPLASTICS": {
 "t": "2026-12-14T11:44+05:30"
+},
+"N:MERCURYEVTECH": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
+"t": "2026-12-16T10:59+05:30"
 },
 "N:METALICTECHNOFORGE": {
 "t": "2026-12-14T16:40+05:30"
@@ -3498,22 +3488,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml"
-},
-"NSE-sme-IF-219082": {
-"company": "Grand Continent Hotels Limited",
-"consolidated": true,
-"filed_at": "2026-12-16T12:45:53+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "GCHOTELS",
-"t": "2026-12-16T12:49+05:30",
-"uid": "NSE-sme-IF-219082",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219082_16122026124552_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1765769_16122026124552_WEB.xml"
 }
 },
 "posted": {
@@ -7194,8 +7168,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-16T12:03+05:30",
-"v": "INE0J5601015"
+"t": "2026-12-16T13:08+05:30",
+"v": "INE12E301017"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -17708,8 +17682,8 @@
 "v": 2757000
 },
 "INE12E301017": {
-"t": "2026-11-12T22:03+05:30",
-"v": 100000
+"t": "2026-12-16T13:08+05:30",
+"v": 24919400
 },
 "INE12IB01015": {
 "t": "2026-11-14T21:29+05:30",
