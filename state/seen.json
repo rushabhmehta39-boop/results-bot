@@ -557,6 +557,9 @@
 "ANN-equities-106888537-COASTCORP": {
 "t": "2026-12-16T13:08+05:30"
 },
+"ANN-equities-106888551-AAREYDRUGS": {
+"t": "2026-12-16T13:14+05:30"
+},
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
 },
@@ -1107,11 +1110,6 @@
 "s": "dup",
 "t": "2026-12-16T12:03+05:30"
 },
-"NSE-sme-IF-218194": {
-"n": 6,
-"s": "failed",
-"t": "2026-12-09T13:11+05:30"
-},
 "NSE-sme-IF-218202": {
 "n": 6,
 "s": "failed",
@@ -1297,6 +1295,7 @@
 },
 "fresh": {
 "AAREYDRUGS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
 "t": "2026-12-09T14:33+05:30"
 },
 "ABCIND": {
@@ -1328,9 +1327,6 @@
 },
 "BILVYAPAR": {
 "t": "2026-12-09T16:01+05:30"
-},
-"BLBLIMITED": {
-"t": "2026-12-09T13:10+05:30"
 },
 "BSE:513401": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
@@ -1662,6 +1658,7 @@
 "t": "2026-12-14T18:11+05:30"
 },
 "INE198H01019": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
 "t": "2026-12-09T14:33+05:30"
 },
 "INE1B3O01011": {
@@ -1875,9 +1872,6 @@
 "INE771A01026": {
 "t": "2026-12-11T18:46+05:30"
 },
-"INE791A01024": {
-"t": "2026-12-09T13:10+05:30"
-},
 "INE806A01020": {
 "t": "2026-12-14T09:51+05:30"
 },
@@ -2060,6 +2054,7 @@
 "t": "2026-12-15T13:59+05:30"
 },
 "N:AAREYDRUGSANDPHARMACEUTICALS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
 "t": "2026-12-09T14:33+05:30"
 },
 "N:ABCINDUSTRIESINDIA": {
@@ -2101,9 +2096,6 @@
 },
 "N:BILVYAPAR": {
 "t": "2026-12-09T16:01+05:30"
-},
-"N:BLB": {
-"t": "2026-12-09T13:10+05:30"
 },
 "N:BOMBAYCOATEDANDSPECIALSTEELS": {
 "t": "2026-12-10T10:33+05:30"
@@ -3226,6 +3218,10 @@
 }
 },
 "mcap": {
+"AAREYDRUGS": {
+"t": "2026-12-16T13:14+05:30",
+"v": 331.2
+},
 "BSE:513401": {
 "t": "2026-12-15T18:52+05:30",
 "v": 13.9
