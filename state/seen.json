@@ -795,6 +795,9 @@
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
 },
+"BANN-bef8ecf3-4b4d-4372-b1e7-4f5fa0e4f5aa": {
+"t": "2026-12-16T17:39+05:30"
+},
 "BANN-d49911a4-3b3c-48d7-a1b3-d767fc5f3c61": {
 "t": "2026-12-15T18:52+05:30"
 },
@@ -1304,6 +1307,10 @@
 "n": 6,
 "s": "failed",
 "t": "2026-12-16T16:29+05:30"
+},
+"NSE-sme-IF-219160": {
+"s": "small",
+"t": "2026-12-16T17:39+05:30"
 }
 },
 "first_seen": {
@@ -1312,6 +1319,9 @@
 },
 "BSE|513401|2026-09-30": {
 "t": "2026-12-16T17:10+05:30"
+},
+"BSE|523164|2026-09-30": {
+"t": "2026-12-16T17:39+05:30"
 },
 "BSE|532365|2026-09-30": {
 "t": "2026-12-16T14:07+05:30"
@@ -1411,6 +1421,10 @@
 "BSE:513401": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
 "t": "2026-12-15T17:46+05:30"
+},
+"BSE:523164": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
+"t": "2026-12-16T17:37+05:30"
 },
 "BSE:526799": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d064d3f-a984-4dd5-ad7b-a85597b24aea.pdf",
@@ -2696,6 +2710,10 @@
 "N:SILVERTOUCHTECHNOLOGIES": {
 "t": "2026-12-14T11:31+05:30"
 },
+"N:SIPINDUSTRIES": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
+"t": "2026-12-16T17:37+05:30"
+},
 "N:SKPBEARINGINDUSTRIES": {
 "t": "2026-12-11T10:44+05:30"
 },
@@ -3309,6 +3327,10 @@
 "t": "2026-12-15T18:52+05:30",
 "v": 13.9
 },
+"BSE:523164": {
+"t": "2026-12-16T17:39+05:30",
+"v": 2.8
+},
 "BSE:526827": {
 "t": "2026-12-14T18:27+05:30",
 "v": 354.5
@@ -3500,6 +3522,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml": {
+"company": "SIP Industries Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "523164",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-16T17:39+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml": {
 "company": "Dynacons Systems & Solutions Ltd",
 "consolidated": false,
@@ -3547,22 +3585,6 @@
 "uid": "NSE-equities-IF-219113",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219113_16122026135917_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765819_16122026015917_WEB.xml"
-},
-"NSE-sme-IF-219160": {
-"company": "Ishan International Limited",
-"consolidated": false,
-"filed_at": "2026-12-16T17:21:36+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "ISHAN",
-"t": "2026-12-16T17:21+05:30",
-"uid": "NSE-sme-IF-219160",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219160_16122026172135_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765899_16122026052134_WEB.xml"
 }
 },
 "posted": {
@@ -7243,8 +7265,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-16T16:29+05:30",
-"v": "INE364Z01019"
+"t": "2026-12-16T17:39+05:30",
+"v": "INE0LCW01025"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -16183,6 +16205,10 @@
 "INE0LAA01017": {
 "t": "2026-11-07T22:08+05:30",
 "v": 13556100
+},
+"INE0LCW01025": {
+"t": "2026-12-16T17:39+05:30",
+"v": 216235000
 },
 "INE0LDG01026": {
 "t": "2026-11-06T23:12+05:30",
