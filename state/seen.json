@@ -367,9 +367,6 @@
 "ANN-equities-106884593-CORDELIA": {
 "t": "2026-12-14T15:04+05:30"
 },
-"ANN-equities-106886056-KRISHNADEF": {
-"t": "2026-12-14T11:47+05:30"
-},
 "ANN-equities-106886062-SHYAMMETL": {
 "t": "2026-12-14T11:52+05:30"
 },
@@ -588,9 +585,6 @@
 },
 "ANN-equities-106889571-SUNDARAM": {
 "t": "2026-12-17T11:25+05:30"
-},
-"ANN-sme-106886058-MEGAFLEX": {
-"t": "2026-12-14T11:47+05:30"
 },
 "ANN-sme-106886060-MADHUSUDAN": {
 "t": "2026-12-14T11:52+05:30"
@@ -1207,6 +1201,11 @@
 "NSE-sme-IF-219219": {
 "s": "old",
 "t": "2026-12-17T05:25+05:30"
+},
+"NSE-sme-IF-219253": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-17T11:47+05:30"
 }
 },
 "first_seen": {
@@ -1248,6 +1247,9 @@
 },
 "NSE SME|MASON|2026-09-30": {
 "t": "2026-12-14T22:41+05:30"
+},
+"NSE SME|MICROPRO|2026-09-30": {
+"t": "2026-12-17T11:47+05:30"
 },
 "NSE SME|REPL|2026-09-30": {
 "t": "2026-12-16T16:00+05:30"
@@ -3250,6 +3252,22 @@
 "uid": "NSE-equities-IF-219113",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219113_16122026135917_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765819_16122026015917_WEB.xml"
+},
+"NSE-sme-IF-219253": {
+"company": "Micropro Software Solutions Limited",
+"consolidated": true,
+"filed_at": "2026-12-17T11:46:17+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "MICROPRO",
+"t": "2026-12-17T11:47+05:30",
+"uid": "NSE-sme-IF-219253",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219253_17122026114616_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1766045_17122026114615_WEB.xml"
 }
 },
 "posted": {
