@@ -719,6 +719,9 @@
 "BANN-8d2abe13-5094-4fbc-b8bf-0640df6a14b6": {
 "t": "2026-12-17T19:59+05:30"
 },
+"BANN-a05c0744-96f0-4b6e-a535-7d1eb7a43433": {
+"t": "2026-12-17T20:58+05:30"
+},
 "BANN-bef8ecf3-4b4d-4372-b1e7-4f5fa0e4f5aa": {
 "t": "2026-12-16T17:39+05:30"
 },
@@ -1131,6 +1134,9 @@
 "BSE|544348|2026-09-30": {
 "t": "2026-12-16T22:26+05:30"
 },
+"BSE|544883|2026-03-31": {
+"t": "2026-12-17T20:57+05:30"
+},
 "NSE SME|GCHOTELS|2026-09-30": {
 "t": "2026-12-16T12:49+05:30"
 },
@@ -1297,6 +1303,10 @@
 "BSE:544686": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
 "t": "2026-12-15T10:18+05:30"
+},
+"BSE:544883": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/37f51af6-c284-4e11-9914-b93e9f60a81f.pdf",
+"t": "2026-12-17T20:55+05:30"
 },
 "CALSOFT": {
 "t": "2026-12-11T18:43+05:30"
@@ -2303,6 +2313,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/LAL_16122026175614_Coverreply.pdf",
 "t": "2026-12-15T15:03+05:30"
 },
+"N:MOPSHOPDISTRIBUTION": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/37f51af6-c284-4e11-9914-b93e9f60a81f.pdf",
+"t": "2026-12-17T20:55+05:30"
+},
 "N:MOSUTILITY": {
 "t": "2026-12-16T10:44+05:30"
 },
@@ -3079,6 +3093,10 @@
 "t": "2026-12-16T19:22+05:30",
 "v": 27.9
 },
+"BSE:544883": {
+"t": "2026-12-17T20:58+05:30",
+"v": 18.5
+},
 "CLEAN": {
 "t": "2026-12-17T10:16+05:30",
 "v": 6628.4
@@ -3255,6 +3273,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-IFOtherthan_544883_17122026201543_IFOtherthan.xml": {
+"company": "Mopshop Distribution Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "544883",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-17T20:57+05:30",
+"uid": "BSE-IFOtherthan_544883_17122026201543_IFOtherthan.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544883_17122026201543_IFOtherthan.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544883_17122026201543_IFOtherthan.xml"
+},
 "BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml": {
 "company": "Ahluwalia Contracts (India) Ltd",
 "consolidated": false,
