@@ -737,6 +737,9 @@
 "BANN-d734b780-3591-467b-9c7d-04ae4dc4b8d9": {
 "t": "2026-12-17T18:28+05:30"
 },
+"BANN-f1d962a6-13cf-49ee-bca3-d11eca358f53": {
+"t": "2026-12-17T19:09+05:30"
+},
 "BANN-f6d55fc4-b951-403f-9e58-ba93115a056f": {
 "t": "2026-12-15T18:52+05:30"
 },
@@ -1270,6 +1273,10 @@
 "BSE:543305": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3788ed5e-d70c-4d48-ad8e-d9ff436f9e89.pdf",
 "t": "2026-12-17T18:44+05:30"
+},
+"BSE:543594": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
+"t": "2026-12-17T19:07+05:30"
 },
 "BSE:544348": {
 "c": 1,
@@ -2056,6 +2063,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/DVL_17122026173856_Revised_Outcome_061126.pdf",
 "t": "2026-12-14T17:42+05:30"
+},
+"N:DIPNAPHARMACHEM": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
+"t": "2026-12-17T19:07+05:30"
 },
 "N:DJMEDIAPRINTANDLOGISTICS": {
 "t": "2026-12-14T09:54+05:30"
@@ -3035,6 +3046,10 @@
 "BSE:543305": {
 "t": "2026-12-17T18:45+05:30",
 "v": 4.4
+},
+"BSE:543594": {
+"t": "2026-12-17T19:09+05:30",
+"v": 11.5
 },
 "BSE:544348": {
 "t": "2026-12-16T19:22+05:30",
