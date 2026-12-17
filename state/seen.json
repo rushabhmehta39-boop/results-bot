@@ -15,6 +15,14 @@
 "pdf": 6,
 "t": "2026-12-16T15:09+05:30"
 },
+"CLEAN": {
+"d": "2026-12-17",
+"mcap": 6628.4,
+"mid": 1061,
+"n": "CLEANSCIENCEANDTECHNOLOGY",
+"pdf": 6,
+"t": "2026-12-17T10:16+05:30"
+},
 "CONFIPET": {
 "d": "2026-12-14",
 "mcap": 2043.3,
@@ -137,6 +145,14 @@
 "mid": 1038,
 "n": "SUNSHINEPICTURES",
 "t": "2026-12-14T14:53+05:30"
+},
+"INE227W01023": {
+"d": "2026-12-17",
+"mcap": 6628.4,
+"mid": 1061,
+"n": "CLEANSCIENCEANDTECHNOLOGY",
+"pdf": 6,
+"t": "2026-12-17T10:16+05:30"
 },
 "INE243D01012": {
 "d": "2026-12-16",
@@ -578,6 +594,9 @@
 },
 "ANN-equities-106888864-3PLAND": {
 "t": "2026-12-16T17:56+05:30"
+},
+"ANN-equities-106889499-CLEAN": {
+"t": "2026-12-17T10:16+05:30"
 },
 "ANN-sme-106886038-SHREEDHAR": {
 "t": "2026-12-14T11:19+05:30"
@@ -1388,6 +1407,11 @@
 "CHANDAN": {
 "t": "2026-12-16T20:46+05:30"
 },
+"CLEAN": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
+"t": "2026-12-17T10:10+05:30"
+},
 "COASTCORP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
 "t": "2026-12-14T09:52+05:30"
@@ -1656,6 +1680,11 @@
 "INE216D01018": {
 "c": 1,
 "t": "2026-12-10T16:14+05:30"
+},
+"INE227W01023": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
+"t": "2026-12-17T10:10+05:30"
 },
 "INE230B01021": {
 "t": "2026-12-11T19:03+05:30"
@@ -2098,6 +2127,11 @@
 },
 "N:CHANDANHEALTHCARE": {
 "t": "2026-12-16T20:46+05:30"
+},
+"N:CLEANSCIENCEANDTECHNOLOGY": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
+"t": "2026-12-17T10:10+05:30"
 },
 "N:COASTALCORPORATION": {
 "pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
@@ -3219,6 +3253,10 @@
 "BSE:544686": {
 "t": "2026-12-15T10:22+05:30",
 "v": 91.5
+},
+"CLEAN": {
+"t": "2026-12-17T10:16+05:30",
+"v": 6628.4
 },
 "GENCON": {
 "t": "2026-12-16T09:59+05:30",
