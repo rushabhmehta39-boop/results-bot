@@ -1122,6 +1122,9 @@
 "BSE|532365|2026-09-30": {
 "t": "2026-12-16T14:07+05:30"
 },
+"BSE|532811|2026-09-30": {
+"t": "2026-12-17T17:02+05:30"
+},
 "BSE|543272|2026-09-30": {
 "t": "2026-12-16T11:57+05:30"
 },
@@ -1527,10 +1530,6 @@
 },
 "INE141D01018": {
 "t": "2026-12-14T14:44+05:30"
-},
-"INE161L01027": {
-"pdf": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_11122026115518_VLL_BMoutcome1012626sd.pdf",
-"t": "2026-12-10T17:00+05:30"
 },
 "INE170I01016": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HGSN_16122026161827_Letter16122026.pdf",
@@ -2934,10 +2933,6 @@
 "VIKASECO": {
 "t": "2026-12-14T09:51+05:30"
 },
-"VIKASLIFE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_11122026115518_VLL_BMoutcome1012626sd.pdf",
-"t": "2026-12-10T17:00+05:30"
-},
 "VIKRAMSOLR": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VSLCS_16122026113745_VSL_Letter_14122026.pdf",
 "t": "2026-12-14T09:38+05:30"
@@ -3191,6 +3186,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml": {
+"company": "Ahluwalia Contracts (India) Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "532811",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-17T17:02+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml": {
 "company": "Shyam Metalics and Energy Ltd",
 "consolidated": false,
