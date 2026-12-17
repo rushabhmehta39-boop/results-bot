@@ -719,9 +719,6 @@
 "BANN-213197b9-e22d-4c96-a4ef-54abd617b91b": {
 "t": "2026-12-17T16:23+05:30"
 },
-"BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
-"t": "2026-12-14T18:27+05:30"
-},
 "BANN-521dd285-f4cc-4346-affc-c30dca54e5ad": {
 "t": "2026-12-16T19:22+05:30"
 },
@@ -736,6 +733,9 @@
 },
 "BANN-d49911a4-3b3c-48d7-a1b3-d767fc5f3c61": {
 "t": "2026-12-15T18:52+05:30"
+},
+"BANN-d734b780-3591-467b-9c7d-04ae4dc4b8d9": {
+"t": "2026-12-17T18:28+05:30"
 },
 "BANN-f6d55fc4-b951-403f-9e58-ba93115a056f": {
 "t": "2026-12-15T18:52+05:30"
@@ -796,10 +796,6 @@
 "BSE-Integrated_Finance_Ind_As_543644_9122026191450_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-10T19:03+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml": {
-"s": "superseded",
-"t": "2026-12-10T18:23+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml": {
 "s": "small",
@@ -1239,6 +1235,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
 "t": "2026-12-15T17:46+05:30"
 },
+"BSE:519319": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82269a47-030f-46a0-aec9-5035a4a103aa.pdf",
+"t": "2026-12-17T18:25+05:30"
+},
 "BSE:521176": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8ed14c0-d9ed-4174-89e9-cd928da7e269.pdf",
 "t": "2026-12-17T16:19+05:30"
@@ -1267,10 +1267,6 @@
 "BSE:539099": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4343d2e9-74b0-48f4-a778-487106eb9c7c.pdf",
 "t": "2026-12-17T15:04+05:30"
-},
-"BSE:539917": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/722678da-4b03-42c6-9c2e-523540daf69f.pdf",
-"t": "2026-12-10T18:26+05:30"
 },
 "BSE:541299": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c40aff-d528-4518-969d-b5050a1c5f8d.pdf",
@@ -1672,10 +1668,6 @@
 },
 "INE448G01010": {
 "t": "2026-12-15T17:05+05:30"
-},
-"INE454M01024": {
-"pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_10122026182718_Disclosure.pdf",
-"t": "2026-12-10T18:27+05:30"
 },
 "INE463301015": {
 "t": "2026-12-16T10:45+05:30"
@@ -2179,6 +2171,10 @@
 "N:IWARESUPPLYCHAINSERVICES": {
 "t": "2026-12-15T17:23+05:30"
 },
+"N:JATALIAGLOBALVENTURES": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82269a47-030f-46a0-aec9-5035a4a103aa.pdf",
+"t": "2026-12-17T18:25+05:30"
+},
 "N:JIWANRAMSHEODUTTRAIINDUSTRIES": {
 "t": "2026-12-15T16:12+05:30"
 },
@@ -2293,10 +2289,6 @@
 },
 "N:MVELECTROSYSTEMS": {
 "t": "2026-12-15T13:59+05:30"
-},
-"N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/722678da-4b03-42c6-9c2e-523540daf69f.pdf",
-"t": "2026-12-10T18:27+05:30"
 },
 "N:NAHARINDUSTRIALENTERPRISES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
@@ -2665,10 +2657,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
 "t": "2026-12-16T11:09+05:30"
 },
-"NAGAFERT": {
-"pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_10122026182718_Disclosure.pdf",
-"t": "2026-12-10T18:27+05:30"
-},
 "NAHARINDUS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
 "t": "2026-12-15T17:41+05:30"
@@ -3020,6 +3008,10 @@
 "BSE:513401": {
 "t": "2026-12-15T18:52+05:30",
 "v": 13.9
+},
+"BSE:519319": {
+"t": "2026-12-17T18:28+05:30",
+"v": 0.5
 },
 "BSE:521176": {
 "t": "2026-12-17T16:23+05:30",
