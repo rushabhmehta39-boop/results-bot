@@ -97,11 +97,12 @@
 "t": "2026-12-14T14:53+05:30"
 },
 "INE088F01024": {
-"d": "2026-12-14",
-"mcap": 16034.8,
-"mid": 1034,
+"d": "2026-12-17",
+"mcap": 16003.6,
+"mid": 1064,
 "n": "PARADEEPPHOSPHATES",
-"t": "2026-12-14T11:30+05:30"
+"pdf": 6,
+"t": "2026-12-17T15:03+05:30"
 },
 "INE0ATZ01017": {
 "d": "2026-12-14",
@@ -283,11 +284,12 @@
 "t": "2026-12-15T15:11+05:30"
 },
 "PARADEEP": {
-"d": "2026-12-14",
-"mcap": 16034.8,
-"mid": 1034,
+"d": "2026-12-17",
+"mcap": 16003.6,
+"mid": 1064,
 "n": "PARADEEPPHOSPHATES",
-"t": "2026-12-14T11:30+05:30"
+"pdf": 6,
+"t": "2026-12-17T15:03+05:30"
 },
 "PILANIINVS": {
 "d": "2026-12-14",
@@ -366,15 +368,6 @@
 "ann": {
 "ANN-equities-106884593-CORDELIA": {
 "t": "2026-12-14T15:04+05:30"
-},
-"ANN-equities-106886234-SUPERSPIN": {
-"t": "2026-12-14T14:59+05:30"
-},
-"ANN-equities-106886235-SHYAMCENT": {
-"t": "2026-12-14T14:59+05:30"
-},
-"ANN-equities-106886237-RHL": {
-"t": "2026-12-14T14:59+05:30"
 },
 "ANN-equities-106886281-CEREBRAINT": {
 "t": "2026-12-14T15:55+05:30"
@@ -531,6 +524,9 @@
 },
 "ANN-equities-106889571-SUNDARAM": {
 "t": "2026-12-17T11:25+05:30"
+},
+"ANN-equities-106889795-PARADEEP": {
+"t": "2026-12-17T15:03+05:30"
 },
 "ANN-sme-106886294-HOACFOODS": {
 "t": "2026-12-14T16:06+05:30"
@@ -1487,6 +1483,8 @@
 "t": "2026-12-14T14:52+05:30"
 },
 "INE088F01024": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PPLTD_16122026181944_Clarification_for_financial_results_FY_26.pdf",
 "t": "2026-12-14T11:29+05:30"
 },
 "INE0ATZ01017": {
@@ -2313,6 +2311,8 @@
 "t": "2026-12-15T15:11+05:30"
 },
 "N:PARADEEPPHOSPHATES": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PPLTD_16122026181944_Clarification_for_financial_results_FY_26.pdf",
 "t": "2026-12-14T11:29+05:30"
 },
 "N:PARAMPARADAIRYDELIGHTS": {
@@ -2675,6 +2675,8 @@
 "t": "2026-12-15T15:11+05:30"
 },
 "PARADEEP": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PPLTD_16122026181944_Clarification_for_financial_results_FY_26.pdf",
 "t": "2026-12-14T11:29+05:30"
 },
 "PARAMPARA": {
@@ -3019,6 +3021,10 @@
 "ORIENTCABL": {
 "t": "2026-12-15T15:11+05:30",
 "v": 3836.2
+},
+"PARADEEP": {
+"t": "2026-12-17T15:03+05:30",
+"v": 16003.6
 },
 "PREMIER": {
 "t": "2026-12-15T16:13+05:30",
