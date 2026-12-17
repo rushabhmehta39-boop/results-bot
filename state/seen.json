@@ -44,6 +44,14 @@
 "n": "DHUNSERIVENTURES",
 "t": "2026-12-14T17:47+05:30"
 },
+"GABRIEL": {
+"d": "2026-12-17",
+"mcap": 28810.3,
+"mid": 1066,
+"n": "GABRIELINDIA",
+"pdf": 6,
+"t": "2026-12-17T16:34+05:30"
+},
 "GFLLIMITED": {
 "d": "2026-12-14",
 "mcap": 780.0,
@@ -190,6 +198,14 @@
 "mid": 1043,
 "n": "DHUNSERIVENTURES",
 "t": "2026-12-14T17:47+05:30"
+},
+"INE524A01029": {
+"d": "2026-12-17",
+"mcap": 28810.3,
+"mid": 1066,
+"n": "GABRIELINDIA",
+"pdf": 6,
+"t": "2026-12-17T16:34+05:30"
 },
 "INE538A01037": {
 "d": "2026-12-14",
@@ -527,6 +543,9 @@
 },
 "ANN-equities-106889915-SSWL": {
 "t": "2026-12-17T16:28+05:30"
+},
+"ANN-equities-106889925-GABRIEL": {
+"t": "2026-12-17T16:34+05:30"
 },
 "ANN-sme-106886326-SADHAV": {
 "t": "2026-12-14T16:40+05:30"
@@ -1368,6 +1387,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/FLYWINGSINC_08122026190839_Final_flywings_results_sep_26_081226_signed.pdf",
 "t": "2026-12-16T16:20+05:30"
 },
+"GABRIEL": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
+"t": "2026-12-17T16:32+05:30"
+},
 "GCHOTELS": {
 "t": "2026-12-11T11:14+05:30"
 },
@@ -1701,6 +1725,11 @@
 },
 "INE516K01016": {
 "t": "2026-12-14T09:49+05:30"
+},
+"INE524A01029": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
+"t": "2026-12-17T16:32+05:30"
 },
 "INE526B01014": {
 "t": "2026-12-11T18:43+05:30"
@@ -2068,6 +2097,11 @@
 "N:FLYWINGSSIMULATORTRAININGCENTRE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/FLYWINGSINC_08122026190839_Final_flywings_results_sep_26_081226_signed.pdf",
 "t": "2026-12-16T16:20+05:30"
+},
+"N:GABRIELINDIA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
+"t": "2026-12-17T16:32+05:30"
 },
 "N:GANGOTRITEXTILES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8ed14c0-d9ed-4174-89e9-cd928da7e269.pdf",
@@ -3019,6 +3053,10 @@
 "t": "2026-12-17T10:16+05:30",
 "v": 6628.4
 },
+"GABRIEL": {
+"t": "2026-12-17T16:34+05:30",
+"v": 28810.3
+},
 "GENCON": {
 "t": "2026-12-16T09:59+05:30",
 "v": 136.8
@@ -3158,6 +3196,35 @@
 }
 },
 "t": "2026-12-08T21:33+05:30"
+},
+"INE524A01029|2026-09-30|C": {
+"p": {
+"2025-07-01_2025-09-30": {
+"depreciation": 30.95,
+"finance": 6.28,
+"other_income": 6.91,
+"pat": 107.052,
+"pbe": 130.128,
+"pbt": 130.128,
+"revenue": 1308.324,
+"tax": 23.076,
+"total_expenses": 1219.705,
+"total_income": 1315.234
+},
+"2026-04-01_2026-06-30": {
+"depreciation": 32.302,
+"finance": 5.976,
+"other_income": 4.629,
+"pat": 108.126,
+"pbe": 133.26,
+"pbt": 133.26,
+"revenue": 1425.683,
+"tax": 25.134,
+"total_expenses": 1339.794,
+"total_income": 1430.312
+}
+},
+"t": "2026-12-17T16:34+05:30"
 }
 },
 "pdfq": {},
@@ -5792,6 +5859,16 @@
 "n": "PREV",
 "pe": "2026-09-30",
 "t": "2026-12-10T13:26+05:30"
+},
+"INE524A01029|2026-09-30|C": {
+"b": "C",
+"mid": 1067,
+"n": "GABRIELINDIA",
+"pat": 123.969,
+"pe": "2026-09-30",
+"rev": 1607.996,
+"src": "pdf",
+"t": "2026-12-17T16:34+05:30"
 },
 "INE524A01029|2026-09-30|S": {
 "b": "S",
