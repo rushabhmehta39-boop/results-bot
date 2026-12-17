@@ -825,6 +825,9 @@
 "ANN-sme-106889108-ANONDITA": {
 "t": "2026-12-16T21:46+05:30"
 },
+"ANN-sme-106889332-PHANTOMFX": {
+"t": "2026-12-17T08:05+05:30"
+},
 "BANN-3804cfe7-9508-48b9-94e9-cce6e6b7f65f": {
 "t": "2026-12-14T18:27+05:30"
 },
@@ -919,6 +922,10 @@
 "BSE-Integrated_Finance_Ind_As_543669_912202618163_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-10T18:23+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-17T08:05+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml": {
 "s": "small",
@@ -3511,22 +3518,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml": {
-"company": "GB Logistics Commerce Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "544348",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-16T22:26+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml"
 },
 "NSE-equities-IF-219113": {
 "company": "Dynacons Systems & Solutions Limited",
@@ -13898,6 +13889,10 @@
 "t": "2026-11-16T08:07+05:30",
 "v": "INE0WDX01010"
 },
+"544348": {
+"t": "2026-12-17T08:05+05:30",
+"v": "INE0RWU01016"
+},
 "544351": {
 "t": "2026-11-18T20:22+05:30",
 "v": "INE0YON01014"
@@ -16919,6 +16914,10 @@
 "INE0RWQ01014": {
 "t": "2026-11-14T20:31+05:30",
 "v": 39508000
+},
+"INE0RWU01016": {
+"t": "2026-12-17T08:05+05:30",
+"v": 8194400
 },
 "INE0RXB01022": {
 "t": "2026-11-13T19:08+05:30",
