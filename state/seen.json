@@ -1035,6 +1035,10 @@
 "s": "old",
 "t": "2026-12-17T05:25+05:30"
 },
+"NSE-equities-IF-219113": {
+"s": "superseded",
+"t": "2026-12-17T14:00+05:30"
+},
 "NSE-equities-IF-219142": {
 "n": 6,
 "s": "failed",
@@ -1045,9 +1049,9 @@
 "t": "2026-12-17T05:25+05:30"
 },
 "NSE-equities-IF-219274": {
-"n": 3,
+"n": 4,
 "s": "retry",
-"t": "2026-12-17T13:54+05:30"
+"t": "2026-12-17T14:00+05:30"
 },
 "NSE-sme-IF-218415": {
 "s": "small",
@@ -3058,10 +3062,6 @@
 "t": "2026-12-16T12:27+05:30",
 "v": 617.1
 },
-"ORCHASP": {
-"t": "2026-12-15T13:58+05:30",
-"v": 67.9
-},
 "ORIENTCABL": {
 "t": "2026-12-15T15:11+05:30",
 "v": 3836.2
@@ -3180,22 +3180,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml"
-},
-"NSE-equities-IF-219113": {
-"company": "Dynacons Systems & Solutions Limited",
-"consolidated": false,
-"filed_at": "2026-12-16T13:59:18+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "DSSL",
-"t": "2026-12-16T14:01+05:30",
-"uid": "NSE-equities-IF-219113",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219113_16122026135917_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765819_16122026015917_WEB.xml"
 },
 "NSE-equities-IF-219274": {
 "company": "Primo Chemicals Limited",
