@@ -528,6 +528,9 @@
 "ANN-equities-106889804-PRIMO": {
 "t": "2026-12-17T15:15+05:30"
 },
+"ANN-equities-106889806-NELCAST": {
+"t": "2026-12-17T15:21+05:30"
+},
 "ANN-sme-106886294-HOACFOODS": {
 "t": "2026-12-14T16:06+05:30"
 },
@@ -780,10 +783,6 @@
 "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-14T08:02+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_533278_10122026131847_IFIndAs.xml": {
-"s": "superseded",
-"t": "2026-12-10T15:21+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_539118_1112202611278_IFIndAs.xml": {
 "s": "dup",
@@ -1565,6 +1564,7 @@
 "t": "2026-12-16T17:37+05:30"
 },
 "INE189I01016": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NELCAST1_14122026124101_NSEReply14122026.pdf",
 "t": "2026-12-14T12:16+05:30"
 },
 "INE195N01013": {
@@ -2291,6 +2291,7 @@
 "t": "2026-12-15T15:40+05:30"
 },
 "N:NELCAST": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NELCAST1_14122026124101_NSEReply14122026.pdf",
 "t": "2026-12-14T12:16+05:30"
 },
 "N:NEPHROCAREINDIA": {
@@ -2656,6 +2657,7 @@
 "t": "2026-12-15T15:40+05:30"
 },
 "NELCAST": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NELCAST1_14122026124101_NSEReply14122026.pdf",
 "t": "2026-12-14T12:16+05:30"
 },
 "NEPHROCARE": {
