@@ -1049,9 +1049,8 @@
 "t": "2026-12-17T05:25+05:30"
 },
 "NSE-equities-IF-219274": {
-"n": 4,
-"s": "retry",
-"t": "2026-12-17T14:00+05:30"
+"s": "small",
+"t": "2026-12-17T14:06+05:30"
 },
 "NSE-sme-IF-218415": {
 "s": "small",
@@ -3038,10 +3037,6 @@
 "t": "2026-12-15T15:06+05:30",
 "v": 147.0
 },
-"MVELECTRO": {
-"t": "2026-12-15T14:03+05:30",
-"v": 1972.8
-},
 "NAHARINDUS": {
 "t": "2026-12-15T18:52+05:30",
 "v": 559.3
@@ -3180,22 +3175,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml"
-},
-"NSE-equities-IF-219274": {
-"company": "Primo Chemicals Limited",
-"consolidated": true,
-"filed_at": "2026-12-17T13:38:36+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "PRIMO",
-"t": "2026-12-17T13:42+05:30",
-"uid": "NSE-equities-IF-219274",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219274_17122026133835_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766070_17122026013835_WEB.xml"
 }
 },
 "posted": {
@@ -7554,6 +7533,10 @@
 "506687": {
 "t": "2026-11-14T18:28+05:30",
 "v": "INE687A01016"
+},
+"506852": {
+"t": "2026-12-17T14:06+05:30",
+"v": "INE607A01022"
 },
 "506858": {
 "t": "2026-11-13T21:49+05:30",
@@ -21124,6 +21107,10 @@
 "INE606K01049": {
 "t": "2026-11-14T20:45+05:30",
 "v": 1910079000
+},
+"INE607A01022": {
+"t": "2026-12-17T14:06+05:30",
+"v": 242343000
 },
 "INE607G01011": {
 "t": "2026-11-18T21:02+05:30",
