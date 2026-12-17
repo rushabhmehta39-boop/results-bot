@@ -367,9 +367,6 @@
 "ANN-equities-106884593-CORDELIA": {
 "t": "2026-12-14T15:04+05:30"
 },
-"ANN-equities-106886062-SHYAMMETL": {
-"t": "2026-12-14T11:52+05:30"
-},
 "ANN-equities-106886066-MUTHOOTFIN": {
 "t": "2026-12-14T12:04+05:30"
 },
@@ -585,9 +582,6 @@
 },
 "ANN-equities-106889571-SUNDARAM": {
 "t": "2026-12-17T11:25+05:30"
-},
-"ANN-sme-106886060-MADHUSUDAN": {
-"t": "2026-12-14T11:52+05:30"
 },
 "ANN-sme-106886069-GREENLEAF": {
 "t": "2026-12-14T12:04+05:30"
@@ -1203,9 +1197,9 @@
 "t": "2026-12-17T05:25+05:30"
 },
 "NSE-sme-IF-219253": {
-"n": 1,
+"n": 2,
 "s": "retry",
-"t": "2026-12-17T11:47+05:30"
+"t": "2026-12-17T11:53+05:30"
 }
 },
 "first_seen": {
@@ -1438,9 +1432,6 @@
 "FWSTC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/FLYWINGSINC_08122026190839_Final_flywings_results_sep_26_081226_signed.pdf",
 "t": "2026-12-16T16:20+05:30"
-},
-"GANGABATH": {
-"t": "2026-12-10T11:53+05:30"
 },
 "GCHOTELS": {
 "t": "2026-12-11T11:14+05:30"
@@ -2123,9 +2114,6 @@
 "N:FLYWINGSSIMULATORTRAININGCENTRE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/FLYWINGSINC_08122026190839_Final_flywings_results_sep_26_081226_signed.pdf",
 "t": "2026-12-16T16:20+05:30"
-},
-"N:GANGABATHFITTINGS": {
-"t": "2026-12-10T11:53+05:30"
 },
 "N:GBLOGISTICSCOMMERCE": {
 "c": 1,
