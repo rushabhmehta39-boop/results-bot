@@ -751,6 +751,10 @@
 "s": "small",
 "t": "2026-12-16T17:27+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_519319_17122026182654_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-17T20:34+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-16T19:44+05:30"
@@ -766,6 +770,10 @@
 "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-14T08:02+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-17T20:34+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_539118_1112202611278_IFIndAs.xml": {
 "s": "dup",
@@ -3238,22 +3246,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_519319_17122026182654_IFIndAs.xml": {
-"company": "Jatalia Global Ventures Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "519319",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-17T18:33+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_519319_17122026182654_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_519319_17122026182654_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_519319_17122026182654_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml": {
 "company": "Ahluwalia Contracts (India) Ltd",
 "consolidated": false,
@@ -3269,22 +3261,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.xml": {
-"company": "Maestros Electronics & Telecommunications Systems Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-03-31",
-"revised": false,
-"scrip": "538401",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-17T19:59+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml": {
 "company": "Shyam Metalics and Energy Ltd",
@@ -8893,6 +8869,10 @@
 "t": "2026-11-13T08:06+05:30",
 "v": "INE706A01022"
 },
+"519319": {
+"t": "2026-12-17T20:34+05:30",
+"v": "INE847M01011"
+},
 "519331": {
 "t": "2026-11-14T22:28+05:30",
 "v": "INE923K01014"
@@ -11904,6 +11884,10 @@
 "538395": {
 "t": "2026-11-14T21:30+05:30",
 "v": "INE792G01011"
+},
+"538401": {
+"t": "2026-12-17T20:34+05:30",
+"v": "INE318N01011"
 },
 "538451": {
 "t": "2026-11-13T21:30+05:30",
@@ -19391,6 +19375,10 @@
 "t": "2026-11-06T23:09+05:30",
 "v": 142280400
 },
+"INE318N01011": {
+"t": "2026-12-17T20:34+05:30",
+"v": 5510200
+},
 "INE318P01016": {
 "t": "2026-11-13T20:32+05:30",
 "v": 4428200
@@ -22842,6 +22830,10 @@
 "INE847D01010": {
 "t": "2026-11-14T11:39+05:30",
 "v": 3749700
+},
+"INE847M01011": {
+"t": "2026-12-17T20:34+05:30",
+"v": 14975700
 },
 "INE848N01017": {
 "t": "2026-11-13T22:11+05:30",
