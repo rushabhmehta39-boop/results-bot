@@ -719,6 +719,9 @@
 "BANN-7e8c2746-7167-4383-a6d7-e57d8a416098": {
 "t": "2026-12-17T13:25+05:30"
 },
+"BANN-8d2abe13-5094-4fbc-b8bf-0640df6a14b6": {
+"t": "2026-12-17T19:59+05:30"
+},
 "BANN-bef8ecf3-4b4d-4372-b1e7-4f5fa0e4f5aa": {
 "t": "2026-12-16T17:39+05:30"
 },
@@ -1108,6 +1111,9 @@
 "BSE|532811|2026-09-30": {
 "t": "2026-12-17T17:02+05:30"
 },
+"BSE|538401|2026-03-31": {
+"t": "2026-12-17T19:59+05:30"
+},
 "BSE|543272|2026-09-30": {
 "t": "2026-12-16T11:57+05:30"
 },
@@ -1251,6 +1257,11 @@
 "BSE:538351": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9522137-a04a-4bdf-846d-18b5ecd5d8e9.pdf",
 "t": "2026-12-11T17:17+05:30"
+},
+"BSE:538401": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81042628-9cde-46ed-97d6-f6a5cc249afb.pdf",
+"t": "2026-12-17T19:57+05:30"
 },
 "BSE:539099": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4343d2e9-74b0-48f4-a778-487106eb9c7c.pdf",
@@ -2228,6 +2239,11 @@
 "N:MADHUSUDANMASALA": {
 "t": "2026-12-14T11:47+05:30"
 },
+"N:MAESTROSELECTRONICSANDTELECOMMUNICATIONSSYSTEMS": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81042628-9cde-46ed-97d6-f6a5cc249afb.pdf",
+"t": "2026-12-17T19:57+05:30"
+},
 "N:MAHENDRAREALTORSANDINFRASTRUCTURE": {
 "t": "2026-12-14T16:48+05:30"
 },
@@ -3029,6 +3045,10 @@
 "t": "2026-12-17T13:25+05:30",
 "v": 5.8
 },
+"BSE:538401": {
+"t": "2026-12-17T19:59+05:30",
+"v": 96.2
+},
 "BSE:539099": {
 "t": "2026-12-17T15:09+05:30",
 "v": 3.5
@@ -3252,6 +3272,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.xml": {
+"company": "Maestros Electronics & Telecommunications Systems Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "538401",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-17T19:59+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.xml"
 },
 "BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml": {
 "company": "Shyam Metalics and Energy Ltd",
