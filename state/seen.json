@@ -382,15 +382,6 @@
 }
 },
 "ann": {
-"ANN-equities-106886449-DVL": {
-"t": "2026-12-14T17:47+05:30"
-},
-"ANN-equities-106886452-DBREALTY": {
-"t": "2026-12-14T17:47+05:30"
-},
-"ANN-equities-106886456-HINDCOMPOS": {
-"t": "2026-12-14T17:47+05:30"
-},
 "ANN-equities-106886506-PROZONER": {
 "t": "2026-12-14T18:16+05:30"
 },
@@ -537,6 +528,9 @@
 },
 "ANN-equities-106890022-HALDER": {
 "t": "2026-12-17T17:42+05:30"
+},
+"ANN-equities-106890036-NAHARINDUS": {
+"t": "2026-12-17T17:48+05:30"
 },
 "ANN-sme-106886505-HOMESFY": {
 "t": "2026-12-14T18:16+05:30"
@@ -706,6 +700,9 @@
 "ANN-sme-106889332-PHANTOMFX": {
 "t": "2026-12-17T08:05+05:30"
 },
+"ANN-sme-106890032-LAMOSAIC": {
+"t": "2026-12-17T17:48+05:30"
+},
 "BANN-213197b9-e22d-4c96-a4ef-54abd617b91b": {
 "t": "2026-12-17T16:23+05:30"
 },
@@ -726,9 +723,6 @@
 },
 "BANN-d49911a4-3b3c-48d7-a1b3-d767fc5f3c61": {
 "t": "2026-12-15T18:52+05:30"
-},
-"BANN-d9a7c9d1-b346-4347-8f42-9d779b6c5fb3": {
-"t": "2026-12-14T17:47+05:30"
 },
 "BANN-f6d55fc4-b951-403f-9e58-ba93115a056f": {
 "t": "2026-12-15T18:52+05:30"
@@ -1598,6 +1592,7 @@
 "t": "2026-12-14T14:51+05:30"
 },
 "INE289A01011": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
 "t": "2026-12-15T17:41+05:30"
 },
 "INE310C01011": {
@@ -1870,6 +1865,7 @@
 "t": "2026-12-14T16:46+05:30"
 },
 "LAMOSAIC": {
+"pdf": "https://nsearchives.nseindia.in/corporate/LAMOSAIC_15122026191637_Clarification.pdf",
 "t": "2026-12-15T16:58+05:30"
 },
 "LEEL": {
@@ -2193,6 +2189,7 @@
 "t": "2026-12-14T16:46+05:30"
 },
 "N:LAMOSAICINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/LAMOSAIC_15122026191637_Clarification.pdf",
 "t": "2026-12-15T16:58+05:30"
 },
 "N:LEELELECTRICALS": {
@@ -2282,6 +2279,7 @@
 "t": "2026-12-10T18:27+05:30"
 },
 "N:NAHARINDUSTRIALENTERPRISES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
 "t": "2026-12-15T17:41+05:30"
 },
 "N:NATHBIOGENESINDIA": {
@@ -2649,6 +2647,7 @@
 "t": "2026-12-10T18:27+05:30"
 },
 "NAHARINDUS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
 "t": "2026-12-15T17:41+05:30"
 },
 "NATHBIOGEN": {
@@ -3050,8 +3049,8 @@
 "v": 622.2
 },
 "NAHARINDUS": {
-"t": "2026-12-15T18:52+05:30",
-"v": 559.3
+"t": "2026-12-17T17:48+05:30",
+"v": 558.4
 },
 "NECLIFE": {
 "t": "2026-12-15T18:52+05:30",
