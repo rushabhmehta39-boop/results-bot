@@ -790,6 +790,10 @@
 "s": "superseded",
 "t": "2026-12-17T11:59+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_543594_17122026194744_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-17T21:56+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_544348_16122026222315_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-17T08:05+05:30"
@@ -3320,22 +3324,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_543594_17122026194744_IFIndAs.xml": {
-"company": "Dipna Pharmachem Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "543594",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-17T19:54+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_543594_17122026194744_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543594_17122026194744_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543594_17122026194744_IFIndAs.xml"
 },
 "NSE-equities-IF-219246": {
 "company": "Globe International Carriers Limited",
@@ -13220,6 +13208,10 @@
 "t": "2026-11-14T22:11+05:30",
 "v": "INE0I3401014"
 },
+"543594": {
+"t": "2026-12-17T21:56+05:30",
+"v": "INE0MC401013"
+},
 "543595": {
 "t": "2026-11-13T20:32+05:30",
 "v": "INE0D2I01014"
@@ -16113,6 +16105,10 @@
 "INE0M8901010": {
 "t": "2026-11-17T20:10+05:30",
 "v": 15399000
+},
+"INE0MC401013": {
+"t": "2026-12-17T21:56+05:30",
+"v": 26290000
 },
 "INE0MFT01014": {
 "t": "2026-11-14T21:10+05:30",
