@@ -535,6 +535,9 @@
 "ANN-equities-106889925-GABRIEL": {
 "t": "2026-12-17T16:34+05:30"
 },
+"ANN-equities-106890022-HALDER": {
+"t": "2026-12-17T17:42+05:30"
+},
 "ANN-sme-106886505-HOMESFY": {
 "t": "2026-12-14T18:16+05:30"
 },
@@ -1383,6 +1386,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/GUJAPOLLO_17122026134940_GAILNeapsClarification15122026.pdf",
 "t": "2026-12-14T09:40+05:30"
 },
+"HALDER": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
+"t": "2026-12-17T17:37+05:30"
+},
 "HECPROJECT": {
 "t": "2026-12-14T12:24+05:30"
 },
@@ -1523,6 +1530,10 @@
 "INE108E01023": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUNDARAM_17122026111553_ClarificationLetterFinancials.pdf",
 "t": "2026-12-11T19:03+05:30"
+},
+"INE115S01010": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
+"t": "2026-12-17T17:37+05:30"
 },
 "INE141D01018": {
 "t": "2026-12-14T14:44+05:30"
@@ -2098,6 +2109,10 @@
 "N:GUJARATAPOLLOINDUSTRIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GUJAPOLLO_17122026134940_GAILNeapsClarification15122026.pdf",
 "t": "2026-12-14T09:40+05:30"
+},
+"N:HALDERVENTURE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
+"t": "2026-12-17T17:37+05:30"
 },
 "N:HECINFRAPROJECTS": {
 "t": "2026-12-14T12:24+05:30"
@@ -3017,6 +3032,10 @@
 "GUJAPOLLO": {
 "t": "2026-12-17T16:17+05:30",
 "v": 419.3
+},
+"HALDER": {
+"t": "2026-12-17T17:42+05:30",
+"v": 470.2
 },
 "HGS": {
 "t": "2026-12-16T16:29+05:30",
