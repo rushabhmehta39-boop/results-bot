@@ -811,6 +811,10 @@
 "s": "small",
 "t": "2026-12-11T08:04+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml": {
+"s": "superseded",
+"t": "2026-12-17T14:12+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-14T08:02+05:30"
@@ -3159,24 +3163,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml": {
-"company": "Dynacons Systems & Solutions Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "532365",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-16T14:07+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
