@@ -366,18 +366,6 @@
 }
 },
 "ann": {
-"ANN-equities-106886281-CEREBRAINT": {
-"t": "2026-12-14T15:55+05:30"
-},
-"ANN-equities-106886282-HGS": {
-"t": "2026-12-14T15:55+05:30"
-},
-"ANN-equities-106886285-MSTCLTD": {
-"t": "2026-12-14T15:55+05:30"
-},
-"ANN-equities-106886287-CUPID": {
-"t": "2026-12-14T15:55+05:30"
-},
 "ANN-equities-106886298-SUMEETINDS": {
 "t": "2026-12-14T16:11+05:30"
 },
@@ -530,6 +518,12 @@
 },
 "ANN-equities-106889806-NELCAST": {
 "t": "2026-12-17T15:21+05:30"
+},
+"ANN-equities-106889836-GICL": {
+"t": "2026-12-17T15:55+05:30"
+},
+"ANN-equities-106889838-SHAHINVEST": {
+"t": "2026-12-17T15:55+05:30"
 },
 "ANN-sme-106886294-HOACFOODS": {
 "t": "2026-12-14T16:06+05:30"
@@ -1167,6 +1161,9 @@
 "NSE SME|GCHOTELS|2026-09-30": {
 "t": "2026-12-16T12:49+05:30"
 },
+"NSE SME|GICL|2026-09-30": {
+"t": "2026-12-17T15:54+05:30"
+},
 "NSE SME|HOACFOODS|2026-09-30": {
 "t": "2026-12-15T18:51+05:30"
 },
@@ -1202,6 +1199,9 @@
 },
 "NSE|GABRIEL|2026-09-30": {
 "t": "2026-12-14T17:19+05:30"
+},
+"NSE|GICL|2026-09-30": {
+"t": "2026-12-17T15:54+05:30"
 },
 "NSE|GUJAPOLLO|2026-09-30": {
 "t": "2026-12-15T11:13+05:30"
@@ -1389,6 +1389,10 @@
 "GFLLIMITED": {
 "t": "2026-12-14T09:46+05:30"
 },
+"GICL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf",
+"t": "2026-12-17T15:52+05:30"
+},
 "GOENKA": {
 "t": "2026-12-14T09:49+05:30"
 },
@@ -1463,6 +1467,7 @@
 "t": "2026-12-15T14:22+05:30"
 },
 "INE029N01014": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SHAHINVESTORS_17122026122912_Clarification_Letter_and_financials.pdf",
 "t": "2026-12-14T09:43+05:30"
 },
 "INE029Q01017": {
@@ -1825,6 +1830,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf",
 "t": "2026-12-16T15:42+05:30"
 },
+"INE947T01014": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf",
+"t": "2026-12-17T15:52+05:30"
+},
 "INE979R01011": {
 "t": "2026-12-14T14:56+05:30"
 },
@@ -2080,6 +2089,10 @@
 },
 "N:GFL": {
 "t": "2026-12-14T09:46+05:30"
+},
+"N:GLOBEINTERNATIONALCARRIERS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf",
+"t": "2026-12-17T15:52+05:30"
 },
 "N:GOENKADIAMONDANDJEWELS": {
 "t": "2026-12-14T09:49+05:30"
@@ -2425,6 +2438,7 @@
 "t": "2026-12-14T14:42+05:30"
 },
 "N:SHAHINVESTORSHOME": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SHAHINVESTORS_17122026122912_Clarification_Letter_and_financials.pdf",
 "t": "2026-12-14T09:43+05:30"
 },
 "N:SHAYONAENGINEERING": {
@@ -2788,6 +2802,7 @@
 "t": "2026-12-14T14:42+05:30"
 },
 "SHAHINVEST": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SHAHINVESTORS_17122026122912_Clarification_Letter_and_financials.pdf",
 "t": "2026-12-14T09:43+05:30"
 },
 "SHIVASHRIT": {
@@ -3053,6 +3068,10 @@
 "t": "2026-12-15T18:52+05:30",
 "v": 2524.9
 },
+"SHAHINVEST": {
+"t": "2026-12-17T15:55+05:30",
+"v": 278.8
+},
 "SIGMAADV": {
 "t": "2026-12-16T15:43+05:30",
 "v": 18575.0
@@ -3155,6 +3174,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml"
+},
+"NSE-equities-IF-219246": {
+"company": "Globe International Carriers Limited",
+"consolidated": false,
+"filed_at": "2026-12-17T11:08:57+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "GICL",
+"t": "2026-12-17T15:54+05:30",
+"uid": "NSE-equities-IF-219246",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219246_17122026110856_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766035_17122026110856_WEB.xml"
+},
+"NSE-sme-IF-219246": {
+"company": "Globe International Carriers Limited",
+"consolidated": false,
+"filed_at": "2026-12-17T11:08:57+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "GICL",
+"t": "2026-12-17T15:54+05:30",
+"uid": "NSE-sme-IF-219246",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219246_17122026110856_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766035_17122026110856_WEB.xml"
 }
 },
 "posted": {
