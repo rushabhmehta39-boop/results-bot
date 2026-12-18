@@ -569,6 +569,10 @@
 "s": "small",
 "t": "2026-12-12T08:03+05:30"
 },
+"BSE-IFOtherthan_544171_18122026194727_IFOtherthan.xml": {
+"s": "small",
+"t": "2026-12-18T20:25+05:30"
+},
 "BSE-IFOtherthan_544883_17122026201543_IFOtherthan.xml": {
 "s": "small",
 "t": "2026-12-18T08:05+05:30"
@@ -640,6 +644,10 @@
 "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-12T08:03+05:30"
+},
+"BSE-Integrated_Finance_NBFC533398_18122026061728_IFNBFC.xml": {
+"s": "posted",
+"t": "2026-12-18T20:25+05:30"
 },
 "NSE-equities-IF-218571": {
 "s": "old",
@@ -2878,38 +2886,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-IFOtherthan_544171_18122026194727_IFOtherthan.xml": {
-"company": "Storage Technologies and Automation Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "544171",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-18T19:55+05:30",
-"uid": "BSE-IFOtherthan_544171_18122026194727_IFOtherthan.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544171_18122026194727_IFOtherthan.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544171_18122026194727_IFOtherthan.xml"
-},
-"BSE-Integrated_Finance_NBFC533398_18122026061728_IFNBFC.xml": {
-"company": "Muthoot Finance Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "533398",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-18T18:21+05:30",
-"uid": "BSE-Integrated_Finance_NBFC533398_18122026061728_IFNBFC.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC533398_18122026061728_IFNBFC.xml",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC533398_18122026061728_IFNBFC.xml"
-},
 "NSE-equities-IF-219535": {
 "company": "Muthoot Finance Limited",
 "consolidated": false,
@@ -5267,6 +5243,13 @@
 "n": "MADRASFERTILIZERS",
 "pe": "2026-09-30",
 "t": "2026-11-12T16:11+05:30"
+},
+"INE414G01012|2026-09-30|S": {
+"b": "S",
+"mid": 1077,
+"n": "MUTHOOTFINANCE",
+"pe": "2026-09-30",
+"t": "2026-12-18T20:25+05:30"
 },
 "INE415B01044|2026-09-30|C": {
 "b": "C",
@@ -11265,6 +11248,10 @@
 "t": "2026-11-14T21:30+05:30",
 "v": "INE597L01014"
 },
+"533398": {
+"t": "2026-12-18T20:25+05:30",
+"v": "INE414G01012"
+},
 "533451": {
 "t": "2026-11-12T19:06+05:30",
 "v": "INE725L01011"
@@ -13138,7 +13125,7 @@
 "v": "INE0QSB01016"
 },
 "544171": {
-"t": "2026-11-11T22:33+05:30",
+"t": "2026-12-18T20:25+05:30",
 "v": "INE0RGM01016"
 },
 "544183": {
@@ -16308,7 +16295,7 @@
 "v": 19468000
 },
 "INE0RGM01016": {
-"t": "2026-11-11T22:33+05:30",
+"t": "2026-12-18T20:25+05:30",
 "v": 12840000
 },
 "INE0RH001011": {
@@ -19670,6 +19657,10 @@
 "INE414C01045": {
 "t": "2026-11-13T08:08+05:30",
 "v": 365508000
+},
+"INE414G01012": {
+"t": "2026-12-18T20:25+05:30",
+"v": 401468000
 },
 "INE415B01044": {
 "t": "2026-11-13T18:58+05:30",
