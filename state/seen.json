@@ -190,11 +190,12 @@
 "t": "2026-12-17T16:34+05:30"
 },
 "INE810G01011": {
-"d": "2026-12-14",
-"mcap": 37282.2,
-"mid": 1036,
+"d": "2026-12-18",
+"mcap": 36097.3,
+"mid": 1070,
 "n": "SHYAMMETALICSANDENERGY",
-"t": "2026-12-14T11:52+05:30"
+"pdf": 6,
+"t": "2026-12-18T10:40+05:30"
 },
 "INE864I01014": {
 "d": "2026-12-14",
@@ -291,11 +292,12 @@
 "t": "2026-12-15T18:52+05:30"
 },
 "SHYAMMETL": {
-"d": "2026-12-14",
-"mcap": 37282.2,
-"mid": 1036,
+"d": "2026-12-18",
+"mcap": 36097.3,
+"mid": 1070,
 "n": "SHYAMMETALICSANDENERGY",
-"t": "2026-12-14T11:52+05:30"
+"pdf": 6,
+"t": "2026-12-18T10:40+05:30"
 },
 "SIGMAADV": {
 "d": "2026-12-16",
@@ -490,6 +492,9 @@
 },
 "ANN-equities-106890063-DVL": {
 "t": "2026-12-17T18:05+05:30"
+},
+"ANN-equities-106890647-SHYAMMETL": {
+"t": "2026-12-18T10:40+05:30"
 },
 "ANN-sme-106887162-VELS": {
 "t": "2026-12-15T11:47+05:30"
@@ -1578,9 +1583,6 @@
 "INE342A01018": {
 "t": "2026-12-15T16:07+05:30"
 },
-"INE343B01030": {
-"t": "2026-12-11T10:35+05:30"
-},
 "INE345B01019": {
 "t": "2026-12-14T15:51+05:30"
 },
@@ -1638,9 +1640,6 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/DVL_17122026173856_Revised_Outcome_061126.pdf",
 "t": "2026-12-14T17:42+05:30"
-},
-"INE481Z01011": {
-"t": "2026-12-11T10:37+05:30"
 },
 "INE489H01012": {
 "t": "2026-12-15T17:25+05:30"
@@ -1744,6 +1743,7 @@
 "t": "2026-12-14T09:51+05:30"
 },
 "INE810G01011": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SHYAMMETL_17122026152356_SMELReplytoNSE17122026.pdf",
 "t": "2026-12-14T11:48+05:30"
 },
 "INE822E01011": {
@@ -1770,9 +1770,6 @@
 },
 "INE864I01014": {
 "t": "2026-12-14T11:24+05:30"
-},
-"INE869Y01010": {
-"t": "2026-12-11T10:40+05:30"
 },
 "INE871Z01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c40aff-d528-4518-969d-b5050a1c5f8d.pdf",
@@ -2345,9 +2342,6 @@
 "N:PATTECHFITWELLTUBECOMPONENTS": {
 "t": "2026-12-14T16:04+05:30"
 },
-"N:PEANALYTICS": {
-"t": "2026-12-11T10:39+05:30"
-},
 "N:PETROCARBONANDCHEMICALS": {
 "t": "2026-12-14T16:50+05:30"
 },
@@ -2383,9 +2377,6 @@
 "N:QUICKTOUCHTECHNOLOGIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/QTLIPO_17122026104904_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-15T15:28+05:30"
-},
-"N:RAJESHEXPORTS": {
-"t": "2026-12-11T10:35+05:30"
 },
 "N:RAJGORCASTORDERIVATIVES": {
 "t": "2026-12-11T10:55+05:30"
@@ -2462,6 +2453,7 @@
 "t": "2026-12-14T14:56+05:30"
 },
 "N:SHYAMMETALICSANDENERGY": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SHYAMMETL_17122026152356_SMELReplytoNSE17122026.pdf",
 "t": "2026-12-14T11:48+05:30"
 },
 "N:SIDDHIKACOATINGS": {
@@ -2533,14 +2525,8 @@
 "N:SUPRIYALIFESCIENCE": {
 "t": "2026-12-14T14:52+05:30"
 },
-"N:SWASTIKPIPE": {
-"t": "2026-12-11T10:38+05:30"
-},
 "N:SYNOPTICSTECHNOLOGIES": {
 "t": "2026-12-11T10:54+05:30"
-},
-"N:TACINFOSEC": {
-"t": "2026-12-11T10:39+05:30"
 },
 "N:TAMILNADUTELECOMMUNICATION": {
 "t": "2026-12-14T14:44+05:30"
@@ -2550,12 +2536,6 @@
 },
 "N:TECHERAENGINEERINGINDIA": {
 "t": "2026-12-11T11:24+05:30"
-},
-"N:TEJASCARGOINDIA": {
-"t": "2026-12-11T10:37+05:30"
-},
-"N:TEMBOGLOBALINDUSTRIES": {
-"t": "2026-12-11T10:40+05:30"
 },
 "N:TIRUPATIFORGE": {
 "t": "2026-12-11T10:51+05:30"
@@ -2569,9 +2549,6 @@
 },
 "N:TWAMEVCONSTRUCTIONANDINFRASTRUCTURE": {
 "t": "2026-12-11T18:58+05:30"
-},
-"N:UNIINFOTELECOMSERVICES": {
-"t": "2026-12-11T10:37+05:30"
 },
 "N:UNIONQUALITYPLASTICS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d064d3f-a984-4dd5-ad7b-a85597b24aea.pdf",
@@ -2735,9 +2712,6 @@
 "PROFX": {
 "t": "2026-12-11T10:52+05:30"
 },
-"PROPEQUITY": {
-"t": "2026-12-11T10:39+05:30"
-},
 "PROPSHOP": {
 "t": "2026-12-11T11:59+05:30"
 },
@@ -2750,9 +2724,6 @@
 "QUICKTOUCH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/QTLIPO_17122026104904_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-15T15:28+05:30"
-},
-"RAJESHEXPO": {
-"t": "2026-12-11T10:35+05:30"
 },
 "RCDL": {
 "t": "2026-12-11T10:55+05:30"
@@ -2814,6 +2785,7 @@
 "t": "2026-12-14T14:56+05:30"
 },
 "SHYAMMETL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SHYAMMETL_17122026152356_SMELReplytoNSE17122026.pdf",
 "t": "2026-12-14T11:48+05:30"
 },
 "SIDDHIKA": {
@@ -2883,26 +2855,14 @@
 "SUPRIYA": {
 "t": "2026-12-14T14:52+05:30"
 },
-"SWASTIK": {
-"t": "2026-12-11T10:38+05:30"
-},
 "SYNOPTICS": {
 "t": "2026-12-11T10:54+05:30"
-},
-"TAC": {
-"t": "2026-12-11T10:39+05:30"
 },
 "TBI": {
 "t": "2026-12-11T10:55+05:30"
 },
 "TECHERA": {
 "t": "2026-12-11T11:24+05:30"
-},
-"TEJASCARGO": {
-"t": "2026-12-11T10:37+05:30"
-},
-"TEMBO": {
-"t": "2026-12-11T10:40+05:30"
 },
 "TFL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
@@ -2919,9 +2879,6 @@
 },
 "TOLINS": {
 "t": "2026-12-14T09:50+05:30"
-},
-"UNIINFO": {
-"t": "2026-12-11T10:37+05:30"
 },
 "UNIVPHOTO": {
 "pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
@@ -3084,6 +3041,10 @@
 "SHAHINVEST": {
 "t": "2026-12-17T15:55+05:30",
 "v": 278.8
+},
+"SHYAMMETL": {
+"t": "2026-12-18T10:40+05:30",
+"v": 36097.3
 },
 "SIGMAADV": {
 "t": "2026-12-16T15:43+05:30",
