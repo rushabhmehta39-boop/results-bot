@@ -496,6 +496,9 @@
 "ANN-equities-106890647-SHYAMMETL": {
 "t": "2026-12-18T10:40+05:30"
 },
+"ANN-equities-106890658-CANDC": {
+"t": "2026-12-18T11:04+05:30"
+},
 "ANN-sme-106887162-VELS": {
 "t": "2026-12-15T11:47+05:30"
 },
@@ -1238,6 +1241,10 @@
 "CALSOFT": {
 "t": "2026-12-11T18:43+05:30"
 },
+"CANDC": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
+"t": "2026-12-18T10:57+05:30"
+},
 "CEREBRAINT": {
 "t": "2026-12-14T15:51+05:30"
 },
@@ -1766,6 +1773,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c40aff-d528-4518-969d-b5050a1c5f8d.pdf",
 "t": "2026-12-11T21:36+05:30"
 },
+"INE874H01015": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
+"t": "2026-12-18T10:57+05:30"
+},
 "INE879I01012": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DBR_17122026174619_Clarification_Letter__NSE.pdf",
 "t": "2026-12-14T17:43+05:30"
@@ -1964,6 +1975,10 @@
 },
 "N:CALIFORNIASOFTWARECOMPANY": {
 "t": "2026-12-11T18:43+05:30"
+},
+"N:CANDCCONSTRUCTIONS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
+"t": "2026-12-18T10:57+05:30"
 },
 "N:CASHURDRIVEMARKETING": {
 "t": "2026-12-16T20:45+05:30"
@@ -2937,10 +2952,6 @@
 "LIBAS": {
 "t": "2026-12-16T13:43+05:30",
 "v": 26.3
-},
-"MERCURYEV": {
-"t": "2026-12-16T11:01+05:30",
-"v": 622.2
 },
 "MONTEIL": {
 "t": "2026-12-17T17:59+05:30",
