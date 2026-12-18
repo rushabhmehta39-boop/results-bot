@@ -529,6 +529,9 @@
 "ANN-sme-106890829-MGSL": {
 "t": "2026-12-18T13:00+05:30"
 },
+"BANN-06026ebe-5310-4a7e-8606-4f7ecd0c91ce": {
+"t": "2026-12-18T19:31+05:30"
+},
 "BANN-208fd2d6-3f6a-4dfa-97a4-cbc384328fa1": {
 "t": "2026-12-18T17:12+05:30"
 },
@@ -1093,6 +1096,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
 "t": "2026-12-17T19:07+05:30"
 },
+"BSE:544171": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/988c7fed-caa9-4ce1-b342-d2a2ab0ed4e4.pdf",
+"t": "2026-12-18T19:28+05:30"
+},
 "BSE:544348": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2fb74541-09aa-4f2c-86d1-319cf9dd2e8b.pdf",
@@ -1328,6 +1336,11 @@
 },
 "INE0OWZ01020": {
 "t": "2026-12-15T13:59+05:30"
+},
+"INE0RGM01016": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/988c7fed-caa9-4ce1-b342-d2a2ab0ed4e4.pdf",
+"t": "2026-12-18T19:28+05:30"
 },
 "INE0RWQ01014": {
 "t": "2026-12-14T09:50+05:30"
@@ -2320,6 +2333,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SSWL_17122026123444_ReplytoNSESignedreadable.pdf",
 "t": "2026-12-17T16:23+05:30"
 },
+"N:STORAGETECHNOLOGIESANDAUTOMATION": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/988c7fed-caa9-4ce1-b342-d2a2ab0ed4e4.pdf",
+"t": "2026-12-18T19:28+05:30"
+},
 "N:SUMAXENGINEERING": {
 "t": "2026-12-15T16:08+05:30"
 },
@@ -2744,6 +2762,10 @@
 "BSE:543594": {
 "t": "2026-12-17T19:09+05:30",
 "v": 11.5
+},
+"BSE:544171": {
+"t": "2026-12-18T19:31+05:30",
+"v": 52.1
 },
 "BSE:544883": {
 "t": "2026-12-17T20:58+05:30",
