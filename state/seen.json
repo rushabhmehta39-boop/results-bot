@@ -299,9 +299,6 @@
 "ANN-equities-106887435-OMINFRAL": {
 "t": "2026-12-16T12:27+05:30"
 },
-"ANN-equities-106887577-NDLVENTURE": {
-"t": "2026-12-15T17:04+05:30"
-},
 "ANN-equities-106887585-NATHBIOGEN": {
 "t": "2026-12-15T17:10+05:30"
 },
@@ -442,9 +439,6 @@
 },
 "ANN-equities-106891049-CUPID": {
 "t": "2026-12-18T16:24+05:30"
-},
-"ANN-sme-106887579-MADHURKNIT": {
-"t": "2026-12-15T17:04+05:30"
 },
 "ANN-sme-106887593-SPCON": {
 "t": "2026-12-15T17:10+05:30"
@@ -641,6 +635,14 @@
 "BSE-Integrated_Finance_Ind_As_532771_11122026051530_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-14T08:02+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml": {
+"s": "superseded",
+"t": "2026-12-18T17:06+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_532811_18122026115939_IFIndAs.xml": {
+"s": "superseded",
+"t": "2026-12-18T17:06+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_538401_17122026192355_IFIndAs.xml": {
 "s": "small",
@@ -2993,40 +2995,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml": {
-"company": "Ahluwalia Contracts (India) Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "532811",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-17T17:02+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_532811_18122026115939_IFIndAs.xml": {
-"company": "Ahluwalia Contracts (India) Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "532811",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-18T12:01+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_532811_18122026115939_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_18122026115939_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_18122026115939_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
