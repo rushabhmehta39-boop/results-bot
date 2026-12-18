@@ -1,5 +1,13 @@
 {
 "alerts": {
+"AHLUCONT": {
+"d": "2026-12-18",
+"mcap": 3374.5,
+"mid": 1073,
+"n": "AHLUWALIACONTRACTSINDIA",
+"pdf": 6,
+"t": "2026-12-18T13:31+05:30"
+},
 "BFUTILITIE": {
 "d": "2026-12-16",
 "mcap": 1655.7,
@@ -174,6 +182,14 @@
 "n": "GABRIELINDIA",
 "pdf": 6,
 "t": "2026-12-17T16:34+05:30"
+},
+"INE758C01029": {
+"d": "2026-12-18",
+"mcap": 3374.5,
+"mid": 1073,
+"n": "AHLUWALIACONTRACTSINDIA",
+"pdf": 6,
+"t": "2026-12-18T13:31+05:30"
 },
 "INE810G01011": {
 "d": "2026-12-18",
@@ -459,6 +475,9 @@
 },
 "ANN-equities-106890801-OMINFRAL": {
 "t": "2026-12-18T12:19+05:30"
+},
+"ANN-equities-106890871-AHLUCONT": {
+"t": "2026-12-18T13:31+05:30"
 },
 "ANN-sme-106887344-KKVAPOW": {
 "t": "2026-12-15T13:58+05:30"
@@ -1016,6 +1035,10 @@
 "NSE-sme-IF-219298": {
 "s": "old",
 "t": "2026-12-18T01:18+05:30"
+},
+"NSE-sme-IF-219432": {
+"s": "small",
+"t": "2026-12-18T13:31+05:30"
 }
 },
 "first_seen": {
@@ -1126,6 +1149,7 @@
 "t": "2026-12-14T09:57+05:30"
 },
 "AHLUCONT": {
+"pdf": "https://nsearchives.nseindia.in/corporate/532811_18122026113320_NSE_Reply.pdf",
 "t": "2026-12-14T09:48+05:30"
 },
 "AMBAAUTO": {
@@ -1706,6 +1730,7 @@
 "t": "2026-12-15T15:03+05:30"
 },
 "INE758C01029": {
+"pdf": "https://nsearchives.nseindia.in/corporate/532811_18122026113320_NSE_Reply.pdf",
 "t": "2026-12-14T09:48+05:30"
 },
 "INE760A01029": {
@@ -1931,6 +1956,7 @@
 "t": "2026-12-11T17:17+05:30"
 },
 "N:AHLUWALIACONTRACTSINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/532811_18122026113320_NSE_Reply.pdf",
 "t": "2026-12-14T09:48+05:30"
 },
 "N:AMBAAUTOSALESANDSERVICES": {
@@ -2843,6 +2869,10 @@
 }
 },
 "mcap": {
+"AHLUCONT": {
+"t": "2026-12-18T13:31+05:30",
+"v": 3374.5
+},
 "BFUTILITIE": {
 "t": "2026-12-16T15:09+05:30",
 "v": 1655.7
@@ -3106,22 +3136,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml"
-},
-"NSE-sme-IF-219432": {
-"company": "Mayasheel Ventures Limited",
-"consolidated": false,
-"filed_at": "2026-12-18T13:10:58+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "MAYASHEEL",
-"t": "2026-12-18T13:11+05:30",
-"uid": "NSE-sme-IF-219432",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219432_18122026131057_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1766315_18122026011056_WEB.xml"
 }
 },
 "posted": {
@@ -6819,8 +6833,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-18T11:09+05:30",
-"v": "INE947T01022"
+"t": "2026-12-18T13:31+05:30",
+"v": "INE0ZTO01018"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -17133,7 +17147,7 @@
 "v": 1860000
 },
 "INE0ZTO01018": {
-"t": "2026-11-14T18:42+05:30",
+"t": "2026-12-18T13:31+05:30",
 "v": 22050000
 },
 "INE100C01024": {
