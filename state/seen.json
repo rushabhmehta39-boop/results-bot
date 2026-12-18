@@ -746,6 +746,10 @@
 "s": "small",
 "t": "2026-12-12T08:03+05:30"
 },
+"BSE-IFOtherthan_544883_17122026201543_IFOtherthan.xml": {
+"s": "small",
+"t": "2026-12-18T08:05+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_513401_1612202617333_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-16T17:27+05:30"
@@ -761,10 +765,6 @@
 "BSE-Integrated_Finance_Ind_As_523164_1612202616414_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-16T19:44+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_531885_9122026232255_IFIndAs.xml": {
-"s": "small",
-"t": "2026-12-11T08:04+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_532365_16122026015929_IFIndAs.xml": {
 "s": "superseded",
@@ -801,50 +801,6 @@
 "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-12T08:03+05:30"
-},
-"NSE-equities-IF-218375": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218376": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218384": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218385": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218388": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218389": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218428": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218429": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218432": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218438": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
-},
-"NSE-equities-IF-218461": {
-"s": "old",
-"t": "2026-12-11T02:30+05:30"
 },
 "NSE-equities-IF-218514": {
 "s": "posted",
@@ -3282,22 +3238,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-IFOtherthan_544883_17122026201543_IFOtherthan.xml": {
-"company": "Mopshop Distribution Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-03-31",
-"revised": false,
-"scrip": "544883",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-17T20:57+05:30",
-"uid": "BSE-IFOtherthan_544883_17122026201543_IFOtherthan.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544883_17122026201543_IFOtherthan.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544883_17122026201543_IFOtherthan.xml"
-},
 "BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml": {
 "company": "Ahluwalia Contracts (India) Ltd",
 "consolidated": false,
@@ -14357,6 +14297,10 @@
 "t": "2026-11-06T23:14+05:30",
 "v": "INE1WFC01025"
 },
+"544883": {
+"t": "2026-12-18T08:04+05:30",
+"v": "INE2F5H01015"
+},
 "544890": {
 "t": "2026-11-14T17:38+05:30",
 "v": "INE0PX301025"
@@ -19226,6 +19170,10 @@
 "INE2B6701015": {
 "t": "2026-11-14T20:30+05:30",
 "v": 10644300
+},
+"INE2F5H01015": {
+"t": "2026-12-18T08:04+05:30",
+"v": 5600000
 },
 "INE2FMX01012": {
 "t": "2026-11-07T22:06+05:30",
