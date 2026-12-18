@@ -164,6 +164,14 @@
 "pdf": 6,
 "t": "2026-12-17T18:05+05:30"
 },
+"INE500L01026": {
+"d": "2026-12-18",
+"mcap": 1772.5,
+"mid": 1076,
+"n": "SHKELKARANDCOMPANY",
+"pdf": 6,
+"t": "2026-12-18T18:50+05:30"
+},
 "INE524A01029": {
 "d": "2026-12-17",
 "mcap": 28810.3,
@@ -247,6 +255,14 @@
 "mid": 1052,
 "n": "RELIANCEINFRASTRUCTURE",
 "t": "2026-12-15T18:52+05:30"
+},
+"SHK": {
+"d": "2026-12-18",
+"mcap": 1772.5,
+"mid": 1076,
+"n": "SHKELKARANDCOMPANY",
+"pdf": 6,
+"t": "2026-12-18T18:50+05:30"
 },
 "SHYAMMETL": {
 "d": "2026-12-18",
@@ -419,6 +435,9 @@
 },
 "ANN-equities-106891049-CUPID": {
 "t": "2026-12-18T16:24+05:30"
+},
+"ANN-equities-106891340-SHK": {
+"t": "2026-12-18T18:50+05:30"
 },
 "ANN-sme-106887605-IEML": {
 "t": "2026-12-15T18:52+05:30"
@@ -1299,10 +1318,6 @@
 "INE036A01016": {
 "t": "2026-12-15T17:13+05:30"
 },
-"INE03V001013": {
-"pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
-"t": "2026-12-11T18:47+05:30"
-},
 "INE04OV01018": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/901011ae-2ba7-4654-af3a-532355abaec2.pdf",
@@ -1545,6 +1560,10 @@
 "INE489H01012": {
 "t": "2026-12-15T17:25+05:30"
 },
+"INE500L01026": {
+"pdf": "https://nsearchives.nseindia.in/corporate/aditya_joshi_keva_co_in_18122026160302_SHKNSEClarificationStandaloneFinancialsV1FinalSigned.pdf",
+"t": "2026-12-18T18:49+05:30"
+},
 "INE503B01013": {
 "pdf": "https://nsearchives.nseindia.in/corporate/STEELXIND_14122026191058_NSE_Clarification_Letter_on_Financial_Results_09122026.pdf",
 "t": "2026-12-16T10:51+05:30"
@@ -1624,9 +1643,6 @@
 "INE763M01028": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
 "t": "2026-12-16T10:59+05:30"
-},
-"INE771A01026": {
-"t": "2026-12-11T18:46+05:30"
 },
 "INE802C01017": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SSWL_17122026123444_ReplytoNSESignedreadable.pdf",
@@ -1794,9 +1810,6 @@
 },
 "MICROPRO": {
 "t": "2026-12-14T16:49+05:30"
-},
-"MIRZAINT": {
-"t": "2026-12-11T18:46+05:30"
 },
 "MMEL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MOVINGMEDIA_17122026215034_Letter_NSE.pdf",
@@ -2157,9 +2170,6 @@
 "N:MICROPROSOFTWARESOLUTIONS": {
 "t": "2026-12-14T16:49+05:30"
 },
-"N:MIRZAINTERNATIONAL": {
-"t": "2026-12-11T18:46+05:30"
-},
 "N:MONTEIL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/LAL_16122026175614_Coverreply.pdf",
 "t": "2026-12-15T15:03+05:30"
@@ -2329,6 +2339,10 @@
 "N:SHIVASHRITFOODS": {
 "t": "2026-12-16T10:43+05:30"
 },
+"N:SHKELKARANDCOMPANY": {
+"pdf": "https://nsearchives.nseindia.in/corporate/aditya_joshi_keva_co_in_18122026160302_SHKNSEClarificationStandaloneFinancialsV1FinalSigned.pdf",
+"t": "2026-12-18T18:49+05:30"
+},
 "N:SHREEDHARSPINNERS": {
 "t": "2026-12-14T11:18+05:30"
 },
@@ -2436,10 +2450,6 @@
 "N:UNIVAFOODS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
-},
-"N:UNIVERSUSPHOTOIMAGINGS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
-"t": "2026-12-11T18:47+05:30"
 },
 "N:VALORESTATE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DBR_17122026174619_Clarification_Letter__NSE.pdf",
@@ -2621,6 +2631,10 @@
 "SHIVASHRIT": {
 "t": "2026-12-16T10:43+05:30"
 },
+"SHK": {
+"pdf": "https://nsearchives.nseindia.in/corporate/aditya_joshi_keva_co_in_18122026160302_SHKNSEClarificationStandaloneFinancialsV1FinalSigned.pdf",
+"t": "2026-12-18T18:49+05:30"
+},
 "SHKSIL": {
 "t": "2026-12-15T16:58+05:30"
 },
@@ -2715,10 +2729,6 @@
 "UNIVAFOODS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
-},
-"UNIVPHOTO": {
-"pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
-"t": "2026-12-11T18:47+05:30"
 },
 "VENKEYS": {
 "t": "2026-12-11T19:04+05:30"
@@ -2882,6 +2892,10 @@
 "SHAHINVEST": {
 "t": "2026-12-17T15:55+05:30",
 "v": 278.8
+},
+"SHK": {
+"t": "2026-12-18T18:50+05:30",
+"v": 1772.5
 },
 "SHYAMMETL": {
 "t": "2026-12-18T10:40+05:30",
