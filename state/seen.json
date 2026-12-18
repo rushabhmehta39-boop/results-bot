@@ -676,6 +676,9 @@
 "ANN-sme-106890654-TRANSWIND": {
 "t": "2026-12-18T10:52+05:30"
 },
+"ANN-sme-106890680-SATECH": {
+"t": "2026-12-18T11:15+05:30"
+},
 "BANN-213197b9-e22d-4c96-a4ef-54abd617b91b": {
 "t": "2026-12-17T16:23+05:30"
 },
@@ -1120,9 +1123,6 @@
 "NSE|GICL|2026-09-30": {
 "t": "2026-12-17T15:54+05:30"
 },
-"NSE|GUJAPOLLO|2026-09-30": {
-"t": "2026-12-15T11:13+05:30"
-},
 "NSE|KRISHNADEF|2026-09-30": {
 "t": "2026-12-16T11:52+05:30"
 },
@@ -1325,9 +1325,6 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
 "t": "2026-12-17T16:32+05:30"
-},
-"GCHOTELS": {
-"t": "2026-12-11T11:14+05:30"
 },
 "GENCON": {
 "t": "2026-12-16T09:59+05:30"
@@ -2083,9 +2080,6 @@
 "N:GOENKADIAMONDANDJEWELS": {
 "t": "2026-12-14T09:49+05:30"
 },
-"N:GRANDCONTINENTHOTELS": {
-"t": "2026-12-11T11:14+05:30"
-},
 "N:GREENASIAIMPEX": {
 "t": "2026-12-15T13:58+05:30"
 },
@@ -2402,10 +2396,8 @@
 "N:SADHAVSHIPPING": {
 "t": "2026-12-14T16:37+05:30"
 },
-"N:SAMAYPROJECTSERVICES": {
-"t": "2026-12-11T11:13+05:30"
-},
 "N:SATECHSOFTWAREINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SATECH_11122026144135_Reply_to_Clarification-_Financial_Results.pdf",
 "t": "2026-12-11T11:18+05:30"
 },
 "N:SESHAASAITECHNOLOGIES": {
@@ -2717,10 +2709,8 @@
 "SADHAV": {
 "t": "2026-12-14T16:37+05:30"
 },
-"SAMAY": {
-"t": "2026-12-11T11:13+05:30"
-},
 "SATECH": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SATECH_11122026144135_Reply_to_Clarification-_Financial_Results.pdf",
 "t": "2026-12-11T11:18+05:30"
 },
 "SEYAIND": {
@@ -3004,10 +2994,6 @@
 "VIKRAMSOLR": {
 "t": "2026-12-16T12:55+05:30",
 "v": 5901.5
-},
-"ZYDUSLIFE": {
-"t": "2026-12-16T11:12+05:30",
-"v": 125949.8
 }
 },
 "pdfper": {
