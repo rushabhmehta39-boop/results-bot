@@ -1076,6 +1076,9 @@
 "NSE SME|LAMOSAIC|2026-09-30": {
 "t": "2026-12-15T19:20+05:30"
 },
+"NSE SME|MAYASHEEL|2026-09-30": {
+"t": "2026-12-18T13:11+05:30"
+},
 "NSE SME|MICROPRO|2026-09-30": {
 "t": "2026-12-17T11:47+05:30"
 },
@@ -3107,6 +3110,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml"
+},
+"NSE-sme-IF-219432": {
+"company": "Mayasheel Ventures Limited",
+"consolidated": false,
+"filed_at": "2026-12-18T13:10:58+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "MAYASHEEL",
+"t": "2026-12-18T13:11+05:30",
+"uid": "NSE-sme-IF-219432",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219432_18122026131057_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1766315_18122026011056_WEB.xml"
 }
 },
 "posted": {
