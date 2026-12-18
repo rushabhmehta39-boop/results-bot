@@ -978,6 +978,9 @@
 "NSE|KRISHNADEF|2026-09-30": {
 "t": "2026-12-16T11:52+05:30"
 },
+"NSE|MUTHOOTFIN|2026-09-30": {
+"t": "2026-12-18T17:52+05:30"
+},
 "NSE|PRIMO|2026-09-30": {
 "t": "2026-12-17T13:42+05:30"
 },
@@ -3019,7 +3022,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"NSE-equities-IF-219535": {
+"company": "Muthoot Finance Limited",
+"consolidated": false,
+"filed_at": "2026-12-18T17:50:32+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "MUTHOOTFIN",
+"t": "2026-12-18T17:52+05:30",
+"uid": "NSE-equities-IF-219535",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_219535_18122026175031_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1766464_18122026055030_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
