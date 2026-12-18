@@ -152,13 +152,6 @@
 "n": "MSTC",
 "t": "2026-12-14T15:55+05:30"
 },
-"INE414G01012": {
-"d": "2026-12-14",
-"mcap": 98998.1,
-"mid": 1037,
-"n": "MUTHOOTFINANCE",
-"t": "2026-12-14T12:04+05:30"
-},
 "INE417C01014": {
 "d": "2026-12-14",
 "mcap": 4555.2,
@@ -219,13 +212,6 @@
 "mid": 1041,
 "n": "MSTC",
 "t": "2026-12-14T15:55+05:30"
-},
-"MUTHOOTFIN": {
-"d": "2026-12-14",
-"mcap": 98998.1,
-"mid": 1037,
-"n": "MUTHOOTFINANCE",
-"t": "2026-12-14T12:04+05:30"
 },
 "MVELECTRO": {
 "d": "2026-12-15",
@@ -654,6 +640,9 @@
 "BANN-213197b9-e22d-4c96-a4ef-54abd617b91b": {
 "t": "2026-12-17T16:23+05:30"
 },
+"BANN-354253da-0d35-4a1b-979d-9558e0979a6e": {
+"t": "2026-12-18T12:07+05:30"
+},
 "BANN-521dd285-f4cc-4346-affc-c30dca54e5ad": {
 "t": "2026-12-16T19:22+05:30"
 },
@@ -748,10 +737,6 @@
 "BSE-Integrated_Finance_Ind_As_544522_11122026034143_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-12T08:03+05:30"
-},
-"NSE-equities-IF-218514": {
-"s": "posted",
-"t": "2026-12-11T12:04+05:30"
 },
 "NSE-equities-IF-218571": {
 "s": "old",
@@ -893,6 +878,14 @@
 "NSE-equities-IF-219321": {
 "s": "superseded",
 "t": "2026-12-17T17:08+05:30"
+},
+"NSE-equities-IF-219410": {
+"s": "superseded",
+"t": "2026-12-18T12:07+05:30"
+},
+"NSE-equities-IF-219411": {
+"s": "dup",
+"t": "2026-12-18T12:07+05:30"
 },
 "NSE-sme-IF-218525": {
 "s": "superseded",
@@ -1145,6 +1138,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
 "t": "2026-12-16T15:05+05:30"
+},
+"BSE:511585": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c284c52-51ae-426e-b829-517a3190882b.pdf",
+"t": "2026-12-18T12:05+05:30"
 },
 "BSE:513401": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
@@ -1941,6 +1938,10 @@
 },
 "N:BAHETIRECYCLINGINDUSTRIES": {
 "t": "2026-12-11T19:51+05:30"
+},
+"N:BEFOUNDMOVEMENT": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c284c52-51ae-426e-b829-517a3190882b.pdf",
+"t": "2026-12-18T12:05+05:30"
 },
 "N:BFUTILITIES": {
 "c": 1,
@@ -2811,6 +2812,10 @@
 "BFUTILITIE": {
 "t": "2026-12-16T15:09+05:30",
 "v": 1655.7
+},
+"BSE:511585": {
+"t": "2026-12-18T12:07+05:30",
+"v": 4.1
 },
 "BSE:519319": {
 "t": "2026-12-17T18:28+05:30",
