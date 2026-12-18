@@ -299,12 +299,6 @@
 "ANN-equities-106887435-OMINFRAL": {
 "t": "2026-12-16T12:27+05:30"
 },
-"ANN-equities-106887585-NATHBIOGEN": {
-"t": "2026-12-15T17:10+05:30"
-},
-"ANN-equities-106887591-SUPREMEINF": {
-"t": "2026-12-15T17:10+05:30"
-},
 "ANN-equities-106887603-RELINFRA": {
 "t": "2026-12-15T18:52+05:30"
 },
@@ -440,12 +434,6 @@
 "ANN-equities-106891049-CUPID": {
 "t": "2026-12-18T16:24+05:30"
 },
-"ANN-sme-106887593-SPCON": {
-"t": "2026-12-15T17:10+05:30"
-},
-"ANN-sme-106887596-HOACFOODS": {
-"t": "2026-12-15T17:10+05:30"
-},
 "ANN-sme-106887605-IEML": {
 "t": "2026-12-15T18:52+05:30"
 },
@@ -559,6 +547,9 @@
 },
 "ANN-sme-106890829-MGSL": {
 "t": "2026-12-18T13:00+05:30"
+},
+"BANN-208fd2d6-3f6a-4dfa-97a4-cbc384328fa1": {
+"t": "2026-12-18T17:12+05:30"
 },
 "BANN-213197b9-e22d-4c96-a4ef-54abd617b91b": {
 "t": "2026-12-17T16:23+05:30"
@@ -1075,6 +1066,10 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/afb854c9-67cb-4fad-a076-164219b2a364.pdf",
 "t": "2026-12-14T17:43+05:30"
+},
+"BSE:531867": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67907336-6b36-42c4-82af-e83eb1445495.pdf",
+"t": "2026-12-18T17:08+05:30"
 },
 "BSE:538351": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9522137-a04a-4bdf-846d-18b5ecd5d8e9.pdf",
@@ -2450,6 +2445,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d064d3f-a984-4dd5-ad7b-a85597b24aea.pdf",
 "t": "2026-12-12T15:46+05:30"
 },
+"N:UNITECHINTERNATIONAL": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67907336-6b36-42c4-82af-e83eb1445495.pdf",
+"t": "2026-12-18T17:08+05:30"
+},
 "N:UNIVAFOODS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
@@ -2811,6 +2810,10 @@
 "BSE:530733": {
 "t": "2026-12-18T12:30+05:30",
 "v": 3.9
+},
+"BSE:531867": {
+"t": "2026-12-18T17:12+05:30",
+"v": 4.0
 },
 "BSE:538351": {
 "t": "2026-12-17T13:25+05:30",
