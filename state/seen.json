@@ -8,6 +8,14 @@
 "pdf": 6,
 "t": "2026-12-18T13:31+05:30"
 },
+"BASF": {
+"d": "2026-12-18",
+"mcap": 12955.4,
+"mid": 1075,
+"n": "BASFINDIA",
+"pdf": 6,
+"t": "2026-12-18T14:17+05:30"
+},
 "BFUTILITIE": {
 "d": "2026-12-16",
 "mcap": 1655.7,
@@ -160,6 +168,14 @@
 "n": "MSTC",
 "pdf": 6,
 "t": "2026-12-18T14:11+05:30"
+},
+"INE373A01013": {
+"d": "2026-12-18",
+"mcap": 12955.4,
+"mid": 1075,
+"n": "BASFINDIA",
+"pdf": 6,
+"t": "2026-12-18T14:17+05:30"
 },
 "INE417C01014": {
 "d": "2026-12-14",
@@ -477,6 +493,9 @@
 },
 "ANN-equities-106890901-MSTCLTD": {
 "t": "2026-12-18T14:11+05:30"
+},
+"ANN-equities-106890904-BASF": {
+"t": "2026-12-18T14:17+05:30"
 },
 "ANN-sme-106887375-NRVANDANA": {
 "t": "2026-12-15T14:26+05:30"
@@ -1137,6 +1156,11 @@
 "BAHETI": {
 "t": "2026-12-11T19:51+05:30"
 },
+"BASF": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
+"t": "2026-12-18T14:15+05:30"
+},
 "BFUTILITIE": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
@@ -1584,6 +1608,11 @@
 "INE370E01029": {
 "t": "2026-12-14T14:45+05:30"
 },
+"INE373A01013": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
+"t": "2026-12-18T14:15+05:30"
+},
 "INE377E01016": {
 "pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
 "t": "2026-12-14T09:52+05:30"
@@ -1961,6 +1990,11 @@
 },
 "N:BAHETIRECYCLINGINDUSTRIES": {
 "t": "2026-12-11T19:51+05:30"
+},
+"N:BASFINDIA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
+"t": "2026-12-18T14:15+05:30"
 },
 "N:BEFOUNDMOVEMENT": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c284c52-51ae-426e-b829-517a3190882b.pdf",
@@ -2845,6 +2879,10 @@
 "AHLUCONT": {
 "t": "2026-12-18T13:31+05:30",
 "v": 3374.5
+},
+"BASF": {
+"t": "2026-12-18T14:17+05:30",
+"v": 12955.4
 },
 "BFUTILITIE": {
 "t": "2026-12-16T15:09+05:30",
