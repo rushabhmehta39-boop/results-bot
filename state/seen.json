@@ -63,13 +63,6 @@
 "n": "RELIANCEINFRASTRUCTURE",
 "t": "2026-12-15T18:52+05:30"
 },
-"INE04VU01023": {
-"d": "2026-12-14",
-"mcap": 4296.8,
-"mid": 1035,
-"n": "SESHAASAITECHNOLOGIES",
-"t": "2026-12-14T11:41+05:30"
-},
 "INE078V01014": {
 "d": "2026-12-16",
 "mcap": 5901.5,
@@ -292,13 +285,6 @@
 "n": "SIGMAADVANCEDSYSTEMS",
 "pdf": 6,
 "t": "2026-12-16T15:43+05:30"
-},
-"STYL": {
-"d": "2026-12-14",
-"mcap": 4296.8,
-"mid": 1035,
-"n": "SESHAASAITECHNOLOGIES",
-"t": "2026-12-14T11:41+05:30"
 },
 "SUNSHINE": {
 "d": "2026-12-14",
@@ -664,6 +650,9 @@
 },
 "ANN-sme-106890680-SATECH": {
 "t": "2026-12-18T11:15+05:30"
+},
+"ANN-sme-106890712-NEWJAISA": {
+"t": "2026-12-18T11:44+05:30"
 },
 "BANN-213197b9-e22d-4c96-a4ef-54abd617b91b": {
 "t": "2026-12-17T16:23+05:30"
@@ -2280,6 +2269,7 @@
 "t": "2026-12-14T12:16+05:30"
 },
 "N:NEWJAISATECHNOLOGIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NEWJAISA2020_17122026173321_NEWJAISA_NSE_reply_H1_FY27_FINAL.pdf",
 "t": "2026-12-15T15:39+05:30"
 },
 "N:NFPSAMPOORNAFOODS": {
@@ -2577,6 +2567,7 @@
 "t": "2026-12-14T12:16+05:30"
 },
 "NEWJAISA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NEWJAISA2020_17122026173321_NEWJAISA_NSE_reply_H1_FY27_FINAL.pdf",
 "t": "2026-12-15T15:39+05:30"
 },
 "NFPSAMPOOR": {
