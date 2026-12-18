@@ -457,14 +457,8 @@
 "ANN-equities-106890958-APOLLOHOSP": {
 "t": "2026-12-18T15:15+05:30"
 },
-"ANN-sme-106887438-NEWJAISA": {
-"t": "2026-12-15T15:45+05:30"
-},
-"ANN-sme-106887441-MOXSH": {
-"t": "2026-12-15T15:45+05:30"
-},
-"ANN-sme-106887445-NEELAM": {
-"t": "2026-12-15T15:45+05:30"
+"ANN-equities-106890996-IL&FSENGG": {
+"t": "2026-12-18T15:50+05:30"
 },
 "ANN-sme-106887473-MAXENGS": {
 "t": "2026-12-15T16:02+05:30"
@@ -1333,6 +1327,10 @@
 "IEML": {
 "t": "2026-12-15T17:16+05:30"
 },
+"IL&FSENGG": {
+"pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
+"t": "2026-12-18T15:49+05:30"
+},
 "INDUSFILA": {
 "t": "2026-12-15T14:22+05:30"
 },
@@ -1548,6 +1546,10 @@
 "INE365I01012": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NBIFIN_15122026111708_NBI_reply_Dec2026.pdf",
 "t": "2026-12-14T16:45+05:30"
+},
+"INE369I01014": {
+"pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
+"t": "2026-12-18T15:49+05:30"
 },
 "INE370E01029": {
 "t": "2026-12-14T14:45+05:30"
@@ -2113,6 +2115,10 @@
 "N:IDENTICALBRAINSSTUDIOS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/IDENTICAL_17122026182718_NSE_Reply.pdf",
 "t": "2026-12-18T12:44+05:30"
+},
+"N:ILANDFSENGINEERINGANDCONSTRUCTIONCOMPANY": {
+"pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
+"t": "2026-12-18T15:49+05:30"
 },
 "N:INDIANEMULSIFIERS": {
 "t": "2026-12-15T17:16+05:30"
@@ -2919,6 +2925,10 @@
 "HGS": {
 "t": "2026-12-16T16:29+05:30",
 "v": 1497.0
+},
+"IL&FSENGG": {
+"t": "2026-12-18T15:50+05:30",
+"v": 445.2
 },
 "MONTEIL": {
 "t": "2026-12-17T17:59+05:30",
