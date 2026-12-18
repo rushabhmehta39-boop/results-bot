@@ -670,6 +670,9 @@
 "ANN-sme-106890628-GREENLEAF": {
 "t": "2026-12-18T10:34+05:30"
 },
+"ANN-sme-106890654-TRANSWIND": {
+"t": "2026-12-18T10:52+05:30"
+},
 "BANN-213197b9-e22d-4c96-a4ef-54abd617b91b": {
 "t": "2026-12-17T16:23+05:30"
 },
@@ -1093,9 +1096,6 @@
 },
 "NSE SME|REPL|2026-09-30": {
 "t": "2026-12-16T16:00+05:30"
-},
-"NSE SME|UTKAL|2026-09-30": {
-"t": "2026-12-15T10:50+05:30"
 },
 "NSE|AHLUCONT|2026-09-30": {
 "t": "2026-12-17T17:08+05:30"
@@ -1573,9 +1573,6 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81042628-9cde-46ed-97d6-f6a5cc249afb.pdf",
 "t": "2026-12-17T19:57+05:30"
-},
-"INE319Y01016": {
-"t": "2026-12-11T10:51+05:30"
 },
 "INE342A01018": {
 "t": "2026-12-15T16:07+05:30"
@@ -2353,9 +2350,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PRIMO607_16122026165143_Clarification_Letter_dated_16122026_to_NSE.pdf",
 "t": "2026-12-14T12:15+05:30"
 },
-"N:PROFXTECH": {
-"t": "2026-12-11T10:52+05:30"
-},
 "N:PROPSHOPEVENTSANDEXHIBITIONS": {
 "t": "2026-12-11T11:59+05:30"
 },
@@ -2393,12 +2387,6 @@
 },
 "N:SATECHSOFTWAREINDIA": {
 "t": "2026-12-11T11:18+05:30"
-},
-"N:SAVYINFRAANDLOGISTICS": {
-"t": "2026-12-11T10:50+05:30"
-},
-"N:SDRETAIL": {
-"t": "2026-12-11T10:52+05:30"
 },
 "N:SESHAASAITECHNOLOGIES": {
 "t": "2026-12-14T11:37+05:30"
@@ -2519,15 +2507,16 @@
 "N:TECHERAENGINEERINGINDIA": {
 "t": "2026-12-11T11:24+05:30"
 },
-"N:TIRUPATIFORGE": {
-"t": "2026-12-11T10:51+05:30"
-},
 "N:TOLINSTYRES": {
 "t": "2026-12-14T09:50+05:30"
 },
 "N:TRANSWARRANTYFINANCE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
 "t": "2026-12-16T14:25+05:30"
+},
+"N:TRANSWINDINFRASTRUCTURES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TRANSWIND_17122026161844_Clarification_2.pdf",
+"t": "2026-12-18T10:50+05:30"
 },
 "N:TWAMEVCONSTRUCTIONANDINFRASTRUCTURE": {
 "t": "2026-12-11T18:58+05:30"
@@ -2691,9 +2680,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PRIMO607_16122026165143_Clarification_Letter_dated_16122026_to_NSE.pdf",
 "t": "2026-12-14T12:15+05:30"
 },
-"PROFX": {
-"t": "2026-12-11T10:52+05:30"
-},
 "PROPSHOP": {
 "t": "2026-12-11T11:59+05:30"
 },
@@ -2731,12 +2717,6 @@
 },
 "SATECH": {
 "t": "2026-12-11T11:18+05:30"
-},
-"SAVY": {
-"t": "2026-12-11T10:50+05:30"
-},
-"SDREAMS": {
-"t": "2026-12-11T10:52+05:30"
 },
 "SEYAIND": {
 "t": "2026-12-14T14:42+05:30"
@@ -2844,14 +2824,15 @@
 "TICL": {
 "t": "2026-12-11T18:58+05:30"
 },
-"TIRUPATIFL": {
-"t": "2026-12-11T10:51+05:30"
-},
 "TNTELE": {
 "t": "2026-12-14T14:44+05:30"
 },
 "TOLINS": {
 "t": "2026-12-14T09:50+05:30"
+},
+"TRANSWIND": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TRANSWIND_17122026161844_Clarification_2.pdf",
+"t": "2026-12-18T10:50+05:30"
 },
 "UNIVPHOTO": {
 "pdf": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf",
