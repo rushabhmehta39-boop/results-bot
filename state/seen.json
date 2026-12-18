@@ -310,9 +310,6 @@
 }
 },
 "ann": {
-"ANN-equities-106887402-ORIENTCABL": {
-"t": "2026-12-15T15:11+05:30"
-},
 "ANN-equities-106887423-SUPREME": {
 "t": "2026-12-15T15:34+05:30"
 },
@@ -460,8 +457,8 @@
 "ANN-equities-106890926-UNIVAFOODS": {
 "t": "2026-12-18T14:46+05:30"
 },
-"ANN-sme-106887404-KRMAYURVED": {
-"t": "2026-12-15T15:11+05:30"
+"ANN-equities-106890958-APOLLOHOSP": {
+"t": "2026-12-18T15:15+05:30"
 },
 "ANN-sme-106887408-PAPADMALJI": {
 "t": "2026-12-15T15:17+05:30"
@@ -727,6 +724,10 @@
 "BSE-Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-17T11:59+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml": {
+"s": "superseded",
+"t": "2026-12-18T15:15+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_543594_17122026194744_IFIndAs.xml": {
 "s": "small",
@@ -1102,6 +1103,10 @@
 },
 "ANONDITA": {
 "t": "2026-12-16T21:44+05:30"
+},
+"APOLLOHOSP": {
+"pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
+"t": "2026-12-18T15:14+05:30"
 },
 "ARMOUR": {
 "t": "2026-12-16T20:48+05:30"
@@ -1604,6 +1609,10 @@
 "INE430N01014": {
 "t": "2026-12-14T14:44+05:30"
 },
+"INE437A01016": {
+"pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
+"t": "2026-12-18T15:14+05:30"
+},
 "INE448G01010": {
 "t": "2026-12-15T17:05+05:30"
 },
@@ -1925,6 +1934,10 @@
 },
 "N:ANONDITAMEDICARE": {
 "t": "2026-12-16T21:44+05:30"
+},
+"N:APOLLOHOSPITALSENTERPRISE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
+"t": "2026-12-18T15:14+05:30"
 },
 "N:ARCHIDPLYDECOR": {
 "t": "2026-12-14T09:57+05:30"
@@ -3091,22 +3104,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532811_18122026115939_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_18122026115939_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532811_18122026115939_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml": {
-"company": "Shyam Metalics and Energy Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "543299",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-17T15:15+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543299_17122026030928_IFIndAs.xml"
 }
 },
 "posted": {
