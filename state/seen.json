@@ -678,6 +678,9 @@
 },
 "BANN-f6d55fc4-b951-403f-9e58-ba93115a056f": {
 "t": "2026-12-15T18:52+05:30"
+},
+"BANN-f86c82cc-1ef8-462b-be7b-9895f5b757db": {
+"t": "2026-12-18T12:30+05:30"
 }
 },
 "filings": {
@@ -1169,6 +1172,10 @@
 "BSE:526827": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bb24c5b-7470-4159-92bb-4f528b1ed1b1.pdf",
 "t": "2026-12-14T18:24+05:30"
+},
+"BSE:530733": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
+"t": "2026-12-18T12:28+05:30"
 },
 "BSE:531497": {
 "c": 1,
@@ -1760,6 +1767,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bb24c5b-7470-4159-92bb-4f528b1ed1b1.pdf",
 "t": "2026-12-14T18:24+05:30"
 },
+"INE900O01014": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
+"t": "2026-12-18T12:28+05:30"
+},
 "INE908V01012": {
 "t": "2026-12-16T13:39+05:30"
 },
@@ -2016,6 +2027,10 @@
 },
 "N:EASYTRIPPLANNERS": {
 "t": "2026-12-14T09:33+05:30"
+},
+"N:ENCODEPACKAGINGINDIA": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
+"t": "2026-12-18T12:28+05:30"
 },
 "N:ENSERCOMMUNICATIONS": {
 "t": "2026-12-16T20:47+05:30"
@@ -2834,6 +2849,10 @@
 "BSE:523164": {
 "t": "2026-12-16T17:39+05:30",
 "v": 2.8
+},
+"BSE:530733": {
+"t": "2026-12-18T12:30+05:30",
+"v": 3.9
 },
 "BSE:538351": {
 "t": "2026-12-17T13:25+05:30",
