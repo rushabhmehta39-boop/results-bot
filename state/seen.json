@@ -560,6 +560,10 @@
 "s": "small",
 "t": "2026-12-17T20:34+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml": {
+"s": "posted",
+"t": "2026-12-19T17:16+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_543272_16122026115221_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-17T11:59+05:30"
@@ -579,10 +583,6 @@
 "BSE-Integrated_Finance_NBFC533398_18122026061728_IFNBFC.xml": {
 "s": "posted",
 "t": "2026-12-18T20:25+05:30"
-},
-"NSE-equities-IF-218611": {
-"s": "small",
-"t": "2026-12-12T17:16+05:30"
 },
 "NSE-equities-IF-218697": {
 "s": "old",
@@ -824,6 +824,14 @@
 "NSE-sme-IF-219596": {
 "s": "small",
 "t": "2026-12-18T22:54+05:30"
+},
+"NSE-sme-IF-219667": {
+"s": "superseded",
+"t": "2026-12-19T17:16+05:30"
+},
+"NSE-sme-IF-219668": {
+"s": "small",
+"t": "2026-12-19T17:16+05:30"
 }
 },
 "first_seen": {
@@ -880,6 +888,9 @@
 },
 "NSE SME|MICROPRO|2026-09-30": {
 "t": "2026-12-17T11:47+05:30"
+},
+"NSE SME|RBMINFRA|2026-09-30": {
+"t": "2026-12-19T17:15+05:30"
 },
 "NSE SME|VIVIANA|2026-09-30": {
 "t": "2026-12-18T22:54+05:30"
@@ -2855,22 +2866,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml": {
-"company": "MTAR Technologies Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "543270",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-19T15:13+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.xml": {
 "company": "Easy Trip Planners Ltd",
 "consolidated": false,
@@ -6225,6 +6220,13 @@
 "pe": "2026-09-30",
 "t": "2026-11-12T18:21+05:30"
 },
+"INE864I01014|2026-09-30|S": {
+"b": "S",
+"mid": 1081,
+"n": "MTARTECHNOLOGIES",
+"pe": "2026-09-30",
+"t": "2026-12-19T17:16+05:30"
+},
 "INE866R01028|2026-09-30|C": {
 "b": "C",
 "n": "MATRIMONYCOM",
@@ -6622,8 +6624,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-18T22:54+05:30",
-"v": "INE0MEG01014"
+"t": "2026-12-19T17:16+05:30",
+"v": "INE0NA301016"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -12581,6 +12583,10 @@
 "t": "2026-11-13T22:27+05:30",
 "v": "INE179G01029"
 },
+"543270": {
+"t": "2026-12-19T17:16+05:30",
+"v": "INE864I01014"
+},
 "543272": {
 "t": "2026-11-14T22:28+05:30",
 "v": "INE07O001026"
@@ -15770,6 +15776,10 @@
 "INE0N7S01028": {
 "t": "2026-11-14T17:39+05:30",
 "v": 257440500
+},
+"INE0NA301016": {
+"t": "2026-12-19T17:16+05:30",
+"v": 10633000
 },
 "INE0NA501011": {
 "t": "2026-11-12T22:04+05:30",
@@ -22570,6 +22580,10 @@
 "INE864D01015": {
 "t": "2026-11-13T19:08+05:30",
 "v": 5486400
+},
+"INE864I01014": {
+"t": "2026-12-19T17:16+05:30",
+"v": 30759000
 },
 "INE865B01016": {
 "t": "2026-11-13T08:06+05:30",
