@@ -272,9 +272,6 @@
 }
 },
 "ann": {
-"ANN-equities-106888864-3PLAND": {
-"t": "2026-12-16T17:56+05:30"
-},
 "ANN-equities-106889499-CLEAN": {
 "t": "2026-12-17T10:16+05:30"
 },
@@ -709,6 +706,10 @@
 "NSE-equities-IF-219411": {
 "s": "dup",
 "t": "2026-12-18T12:07+05:30"
+},
+"NSE-equities-IF-219535": {
+"s": "dup",
+"t": "2026-12-19T17:56+05:30"
 },
 "NSE-equities-IF-219595": {
 "s": "superseded",
@@ -2895,22 +2896,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.xml"
-},
-"NSE-equities-IF-219535": {
-"company": "Muthoot Finance Limited",
-"consolidated": false,
-"filed_at": "2026-12-18T17:50:32+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "MUTHOOTFIN",
-"t": "2026-12-18T17:52+05:30",
-"uid": "NSE-equities-IF-219535",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_219535_18122026175031_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1766464_18122026055030_WEB.xml"
 },
 "NSE-equities-IF-219640": {
 "company": "Mtar Technologies Limited",
