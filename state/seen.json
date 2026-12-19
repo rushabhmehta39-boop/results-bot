@@ -554,6 +554,10 @@
 "s": "small",
 "t": "2026-12-17T20:34+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_539917_19122026172118_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-19T18:01+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml": {
 "s": "posted",
 "t": "2026-12-19T17:16+05:30"
@@ -734,11 +738,6 @@
 "NSE-equities-IF-219672": {
 "s": "superseded",
 "t": "2026-12-19T17:27+05:30"
-},
-"NSE-sme-IF-218699": {
-"n": 6,
-"s": "failed",
-"t": "2026-12-12T18:01+05:30"
 },
 "NSE-sme-IF-218849": {
 "s": "small",
@@ -2811,10 +2810,6 @@
 "t": "2026-12-18T15:50+05:30",
 "v": 445.2
 },
-"MONTEIL": {
-"t": "2026-12-17T17:59+05:30",
-"v": 139.9
-},
 "MSTCLTD": {
 "t": "2026-12-18T14:11+05:30",
 "v": 4453.1
@@ -2865,22 +2860,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_539917_19122026172118_IFIndAs.xml": {
-"company": "Nagarjuna Fertilizers and Chemicals Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "539917",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-19T17:27+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_539917_19122026172118_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_539917_19122026172118_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_539917_19122026172118_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.xml": {
 "company": "Easy Trip Planners Ltd",
 "consolidated": false,
@@ -12023,7 +12002,7 @@
 "v": "INE833C01012"
 },
 "539917": {
-"t": "2026-12-19T17:27+05:30",
+"t": "2026-12-19T18:01+05:30",
 "v": "INE454M01024"
 },
 "539922": {
@@ -19977,7 +19956,7 @@
 "v": 23112200
 },
 "INE454M01024": {
-"t": "2026-12-19T17:27+05:30",
+"t": "2026-12-19T18:01+05:30",
 "v": 598065000
 },
 "INE455D01012": {
