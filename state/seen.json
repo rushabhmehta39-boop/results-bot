@@ -696,6 +696,14 @@
 "s": "small",
 "t": "2026-12-18T22:54+05:30"
 },
+"NSE-equities-IF-219643": {
+"s": "superseded",
+"t": "2026-12-19T15:49+05:30"
+},
+"NSE-equities-IF-219644": {
+"s": "dup",
+"t": "2026-12-19T15:49+05:30"
+},
 "NSE-sme-IF-218699": {
 "n": 6,
 "s": "failed",
@@ -824,6 +832,9 @@
 "BSE|543270|2026-09-30": {
 "t": "2026-12-19T15:13+05:30"
 },
+"BSE|543272|2026-09-30": {
+"t": "2026-12-19T15:49+05:30"
+},
 "BSE|543299|2026-09-30": {
 "t": "2026-12-17T15:15+05:30"
 },
@@ -951,10 +962,6 @@
 "BSE:523164": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
 "t": "2026-12-16T17:37+05:30"
-},
-"BSE:526799": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d064d3f-a984-4dd5-ad7b-a85597b24aea.pdf",
-"t": "2026-12-12T15:46+05:30"
 },
 "BSE:526827": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bb24c5b-7470-4159-92bb-4f528b1ed1b1.pdf",
@@ -2286,10 +2293,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TRANSWIND_17122026161844_Clarification_2.pdf",
 "t": "2026-12-18T10:50+05:30"
 },
-"N:UNIONQUALITYPLASTICS": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d064d3f-a984-4dd5-ad7b-a85597b24aea.pdf",
-"t": "2026-12-12T15:46+05:30"
-},
 "N:UNITECHINTERNATIONAL": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67907336-6b36-42c4-82af-e83eb1445495.pdf",
 "t": "2026-12-18T17:08+05:30"
@@ -2780,6 +2783,22 @@
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml"
 },
+"BSE-Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.xml": {
+"company": "Easy Trip Planners Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "543272",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-19T15:49+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.xml"
+},
 "NSE-equities-IF-219535": {
 "company": "Muthoot Finance Limited",
 "consolidated": false,
@@ -2811,22 +2830,6 @@
 "uid": "NSE-equities-IF-219640",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219640_19122026150928_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766648_19122026030928_WEB.xml"
-},
-"NSE-equities-IF-219643": {
-"company": "Easy Trip Planners Limited",
-"consolidated": false,
-"filed_at": "2026-12-19T15:42:24+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "EASEMYTRIP",
-"t": "2026-12-19T15:43+05:30",
-"uid": "NSE-equities-IF-219643",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219643_19122026154223_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766654_19122026034222_WEB.xml"
 }
 },
 "posted": {
