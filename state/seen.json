@@ -256,9 +256,6 @@
 }
 },
 "ann": {
-"ANN-equities-106888678-SIGMAADV": {
-"t": "2026-12-16T15:43+05:30"
-},
 "ANN-equities-106888721-HINDCOMPOS": {
 "t": "2026-12-16T16:23+05:30"
 },
@@ -862,6 +859,9 @@
 },
 "NSE|AHLUCONT|2026-09-30": {
 "t": "2026-12-17T17:08+05:30"
+},
+"NSE|EASEMYTRIP|2026-09-30": {
+"t": "2026-12-19T15:43+05:30"
 },
 "NSE|GICL|2026-09-30": {
 "t": "2026-12-17T15:54+05:30"
@@ -2811,6 +2811,22 @@
 "uid": "NSE-equities-IF-219640",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219640_19122026150928_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766648_19122026030928_WEB.xml"
+},
+"NSE-equities-IF-219643": {
+"company": "Easy Trip Planners Limited",
+"consolidated": false,
+"filed_at": "2026-12-19T15:42:24+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "EASEMYTRIP",
+"t": "2026-12-19T15:43+05:30",
+"uid": "NSE-equities-IF-219643",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219643_19122026154223_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766654_19122026034222_WEB.xml"
 }
 },
 "posted": {
