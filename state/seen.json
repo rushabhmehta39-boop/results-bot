@@ -533,6 +533,9 @@
 "BANN-354253da-0d35-4a1b-979d-9558e0979a6e": {
 "t": "2026-12-18T12:07+05:30"
 },
+"BANN-50654c87-cce5-4c9b-8fef-9dc753c3db80": {
+"t": "2026-12-19T08:02+05:30"
+},
 "BANN-521dd285-f4cc-4346-affc-c30dca54e5ad": {
 "t": "2026-12-16T19:22+05:30"
 },
@@ -1054,6 +1057,11 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
 "t": "2026-12-16T15:05+05:30"
+},
+"BSE:507984": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb8fbd4-21be-4082-8386-fe1a297a14f9.pdf",
+"t": "2026-12-19T02:11+05:30"
 },
 "BSE:511585": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c284c52-51ae-426e-b829-517a3190882b.pdf",
@@ -1908,6 +1916,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CUPID_18122026160113_NSE_Clarification_and_BM_Outcome_11112026_Revised.pdf",
 "t": "2026-12-14T15:54+05:30"
 },
+"N:DESIFARMSINDIA": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb8fbd4-21be-4082-8386-fe1a297a14f9.pdf",
+"t": "2026-12-19T02:11+05:30"
+},
 "N:DHANSALABS": {
 "t": "2026-12-16T20:45+05:30"
 },
@@ -2741,6 +2754,10 @@
 "BASF": {
 "t": "2026-12-18T14:17+05:30",
 "v": 12955.4
+},
+"BSE:507984": {
+"t": "2026-12-19T08:02+05:30",
+"v": 67.0
 },
 "BSE:511585": {
 "t": "2026-12-18T12:07+05:30",
