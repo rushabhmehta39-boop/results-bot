@@ -95,13 +95,6 @@
 "pdf": 6,
 "t": "2026-12-17T15:03+05:30"
 },
-"INE0J1N01028": {
-"d": "2026-12-15",
-"mcap": 3836.2,
-"mid": 1050,
-"n": "ORIENTCABLESINDIA",
-"t": "2026-12-15T15:11+05:30"
-},
 "INE170I01016": {
 "d": "2026-12-16",
 "mcap": 1497.0,
@@ -206,13 +199,6 @@
 "pdf": 6,
 "t": "2026-12-18T14:11+05:30"
 },
-"ORIENTCABL": {
-"d": "2026-12-15",
-"mcap": 3836.2,
-"mid": 1050,
-"n": "ORIENTCABLESINDIA",
-"t": "2026-12-15T15:11+05:30"
-},
 "PARADEEP": {
 "d": "2026-12-17",
 "mcap": 16003.6,
@@ -270,9 +256,6 @@
 }
 },
 "ann": {
-"ANN-equities-106888647-BFUTILITIE": {
-"t": "2026-12-16T15:09+05:30"
-},
 "ANN-equities-106888678-SIGMAADV": {
 "t": "2026-12-16T15:43+05:30"
 },
@@ -841,6 +824,9 @@
 "BSE|538401|2026-03-31": {
 "t": "2026-12-17T19:59+05:30"
 },
+"BSE|543270|2026-09-30": {
+"t": "2026-12-19T15:13+05:30"
+},
 "BSE|543299|2026-09-30": {
 "t": "2026-12-17T15:15+05:30"
 },
@@ -879,6 +865,9 @@
 },
 "NSE|GICL|2026-09-30": {
 "t": "2026-12-17T15:54+05:30"
+},
+"NSE|MTARTECH|2026-09-30": {
+"t": "2026-12-19T15:13+05:30"
 },
 "NSE|MUTHOOTFIN|2026-09-30": {
 "t": "2026-12-18T17:52+05:30"
@@ -2669,10 +2658,6 @@
 "t": "2026-12-18T22:30+05:30",
 "v": 16.7
 },
-"BSE:539099": {
-"t": "2026-12-17T15:09+05:30",
-"v": 3.5
-},
 "BSE:542924": {
 "t": "2026-12-18T17:23+05:30",
 "v": 11.8
@@ -2783,6 +2768,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml": {
+"company": "MTAR Technologies Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "543270",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-19T15:13+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml"
+},
 "NSE-equities-IF-219535": {
 "company": "Muthoot Finance Limited",
 "consolidated": false,
@@ -2798,6 +2799,22 @@
 "uid": "NSE-equities-IF-219535",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_219535_18122026175031_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1766464_18122026055030_WEB.xml"
+},
+"NSE-equities-IF-219640": {
+"company": "Mtar Technologies Limited",
+"consolidated": false,
+"filed_at": "2026-12-19T15:09:29+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "MTARTECH",
+"t": "2026-12-19T15:13+05:30",
+"uid": "NSE-equities-IF-219640",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219640_19122026150928_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766648_19122026030928_WEB.xml"
 }
 },
 "posted": {
