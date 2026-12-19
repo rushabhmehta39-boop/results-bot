@@ -256,9 +256,6 @@
 }
 },
 "ann": {
-"ANN-equities-106888726-HGS": {
-"t": "2026-12-16T16:29+05:30"
-},
 "ANN-equities-106888752-NBIFIN": {
 "t": "2026-12-16T16:41+05:30"
 },
@@ -465,6 +462,9 @@
 },
 "BANN-bef8ecf3-4b4d-4372-b1e7-4f5fa0e4f5aa": {
 "t": "2026-12-16T17:39+05:30"
+},
+"BANN-d6a2fc1b-fc43-4d07-9761-773eec43240e": {
+"t": "2026-12-19T16:30+05:30"
 },
 "BANN-d734b780-3591-467b-9c7d-04ae4dc4b8d9": {
 "t": "2026-12-17T18:28+05:30"
@@ -1011,6 +1011,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2fb74541-09aa-4f2c-86d1-319cf9dd2e8b.pdf",
 "t": "2026-12-16T19:20+05:30"
 },
+"BSE:544409": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64582caf-f85d-4a88-8c29-2edfaf580e96.pdf",
+"t": "2026-12-19T16:26+05:30"
+},
 "BSE:544686": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
 "t": "2026-12-15T10:18+05:30"
@@ -1256,6 +1261,11 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2fb74541-09aa-4f2c-86d1-319cf9dd2e8b.pdf",
 "t": "2026-12-16T19:20+05:30"
+},
+"INE0TG901011": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64582caf-f85d-4a88-8c29-2edfaf580e96.pdf",
+"t": "2026-12-19T16:26+05:30"
 },
 "INE0UCL01011": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
@@ -1733,6 +1743,11 @@
 "N:ASHIANAISPAT": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
 "t": "2026-12-15T17:46+05:30"
+},
+"N:ASTONEALABS": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64582caf-f85d-4a88-8c29-2edfaf580e96.pdf",
+"t": "2026-12-19T16:26+05:30"
 },
 "N:ATHENACONSTRUCTIONS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4343d2e9-74b0-48f4-a778-487106eb9c7c.pdf",
@@ -2675,6 +2690,10 @@
 "BSE:544171": {
 "t": "2026-12-18T19:31+05:30",
 "v": 52.1
+},
+"BSE:544409": {
+"t": "2026-12-19T16:30+05:30",
+"v": 397.3
 },
 "BSE:544883": {
 "t": "2026-12-17T20:58+05:30",
