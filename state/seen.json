@@ -494,6 +494,9 @@
 "BANN-d94eea89-2e18-41b2-8f23-3a32fa987792": {
 "t": "2026-12-18T17:35+05:30"
 },
+"BANN-e6299c60-41b3-4dc2-9032-da6226eac95a": {
+"t": "2026-12-19T18:07+05:30"
+},
 "BANN-f1d962a6-13cf-49ee-bca3-d11eca358f53": {
 "t": "2026-12-17T19:09+05:30"
 },
@@ -1080,6 +1083,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/37f51af6-c284-4e11-9914-b93e9f60a81f.pdf",
 "t": "2026-12-17T20:55+05:30"
 },
+"BSE:544928": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
+"t": "2026-12-19T18:04+05:30"
+},
 "CANDC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
 "t": "2026-12-18T10:57+05:30"
@@ -1341,6 +1348,10 @@
 },
 "INE141D01018": {
 "t": "2026-12-14T14:44+05:30"
+},
+"INE16VF01010": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
+"t": "2026-12-19T18:04+05:30"
 },
 "INE170I01016": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HGSN_16122026161827_Letter16122026.pdf",
@@ -1841,6 +1852,10 @@
 },
 "N:CASHURDRIVEMARKETING": {
 "t": "2026-12-16T20:45+05:30"
+},
+"N:CENTURYBUSINESSMEDIA": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
+"t": "2026-12-19T18:04+05:30"
 },
 "N:CEREBRAINTEGRATEDTECHNOLOGIES": {
 "t": "2026-12-14T15:51+05:30"
@@ -2798,13 +2813,9 @@
 "t": "2026-12-17T20:58+05:30",
 "v": 18.5
 },
-"DBREALTY": {
-"t": "2026-12-17T18:05+05:30",
-"v": 4200.4
-},
-"DVL": {
-"t": "2026-12-17T18:05+05:30",
-"v": 1003.1
+"BSE:544928": {
+"t": "2026-12-19T18:07+05:30",
+"v": 39.1
 },
 "IL&FSENGG": {
 "t": "2026-12-18T15:50+05:30",
