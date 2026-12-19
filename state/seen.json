@@ -448,6 +448,9 @@
 "BANN-713e3c06-43fd-4c35-aa8b-651d001d6933": {
 "t": "2026-12-18T22:30+05:30"
 },
+"BANN-77bec970-11fa-49e8-bf0d-6a8e12bcd64e": {
+"t": "2026-12-19T16:58+05:30"
+},
 "BANN-7e8c2746-7167-4383-a6d7-e57d8a416098": {
 "t": "2026-12-17T13:25+05:30"
 },
@@ -459,6 +462,12 @@
 },
 "BANN-bef8ecf3-4b4d-4372-b1e7-4f5fa0e4f5aa": {
 "t": "2026-12-16T17:39+05:30"
+},
+"BANN-c358994d-2c60-4cb0-b836-dc025b342a20": {
+"t": "2026-12-19T16:58+05:30"
+},
+"BANN-d267f306-f8d4-4059-990c-cc5125e3595a": {
+"t": "2026-12-19T16:58+05:30"
 },
 "BANN-d6a2fc1b-fc43-4d07-9761-773eec43240e": {
 "t": "2026-12-19T16:30+05:30"
@@ -985,6 +994,16 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4343d2e9-74b0-48f4-a778-487106eb9c7c.pdf",
 "t": "2026-12-17T15:04+05:30"
 },
+"BSE:539291": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e4b75e8-2b56-4690-844f-68f93439aa4f.pdf",
+"t": "2026-12-19T16:58+05:30"
+},
+"BSE:539917": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
+"t": "2026-12-19T16:58+05:30"
+},
 "BSE:542924": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/901011ae-2ba7-4654-af3a-532355abaec2.pdf",
@@ -1012,6 +1031,10 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64582caf-f85d-4a88-8c29-2edfaf580e96.pdf",
 "t": "2026-12-19T16:26+05:30"
+},
+"BSE:544648": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a58cb7c-86d8-4424-8214-f8a101872ed0.pdf",
+"t": "2026-12-19T16:56+05:30"
 },
 "BSE:544686": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
@@ -2060,7 +2083,8 @@
 "t": "2026-12-15T13:59+05:30"
 },
 "N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_19122026160532_Disclosure.pdf",
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
 "t": "2026-12-19T16:10+05:30"
 },
 "N:NAHARINDUSTRIALENTERPRISES": {
@@ -2304,6 +2328,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TRANSWIND_17122026161844_Clarification_2.pdf",
 "t": "2026-12-18T10:50+05:30"
 },
+"N:UNISEMAGRITECH": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a58cb7c-86d8-4424-8214-f8a101872ed0.pdf",
+"t": "2026-12-19T16:56+05:30"
+},
 "N:UNITECHINTERNATIONAL": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67907336-6b36-42c4-82af-e83eb1445495.pdf",
 "t": "2026-12-18T17:08+05:30"
@@ -2315,6 +2343,11 @@
 "N:VALORESTATE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DBR_17122026174619_Clarification_Letter__NSE.pdf",
 "t": "2026-12-14T17:43+05:30"
+},
+"N:VASUDHAGAMAENTERPRISES": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e4b75e8-2b56-4690-844f-68f93439aa4f.pdf",
+"t": "2026-12-19T16:58+05:30"
 },
 "N:VIKASECOTECH": {
 "t": "2026-12-14T09:51+05:30"
@@ -2672,6 +2705,14 @@
 "t": "2026-12-18T22:30+05:30",
 "v": 16.7
 },
+"BSE:539291": {
+"t": "2026-12-19T16:58+05:30",
+"v": 4.0
+},
+"BSE:539917": {
+"t": "2026-12-19T16:58+05:30",
+"v": 81.9
+},
 "BSE:542924": {
 "t": "2026-12-18T17:23+05:30",
 "v": 11.8
@@ -2691,6 +2732,10 @@
 "BSE:544409": {
 "t": "2026-12-19T16:30+05:30",
 "v": 397.3
+},
+"BSE:544648": {
+"t": "2026-12-19T16:58+05:30",
+"v": 38.0
 },
 "BSE:544883": {
 "t": "2026-12-17T20:58+05:30",
