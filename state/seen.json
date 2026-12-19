@@ -799,6 +799,9 @@
 }
 },
 "first_seen": {
+"BSE|507984|2026-09-30": {
+"t": "2026-12-19T22:19+05:30"
+},
 "BSE|519319|2026-09-30": {
 "t": "2026-12-17T18:33+05:30"
 },
@@ -2819,6 +2822,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_507984_19122026221740_IFIndAs.xml": {
+"company": "Desi Farms India Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "507984",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-19T22:19+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_507984_19122026221740_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_507984_19122026221740_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_507984_19122026221740_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_543272_19122026034234_IFIndAs.xml": {
 "company": "Easy Trip Planners Ltd",
 "consolidated": false,
