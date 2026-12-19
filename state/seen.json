@@ -16,6 +16,14 @@
 "pdf": 6,
 "t": "2026-12-18T14:17+05:30"
 },
+"BELRISE": {
+"d": "2026-12-19",
+"mcap": 23424.4,
+"mid": 1080,
+"n": "BELRISEINDUSTRIES",
+"pdf": 6,
+"t": "2026-12-19T17:04+05:30"
+},
 "BFUTILITIE": {
 "d": "2026-12-16",
 "mcap": 1655.7,
@@ -183,6 +191,14 @@
 "pdf": 6,
 "t": "2026-12-17T18:05+05:30"
 },
+"INE894V01022": {
+"d": "2026-12-19",
+"mcap": 23424.4,
+"mid": 1080,
+"n": "BELRISEINDUSTRIES",
+"pdf": 6,
+"t": "2026-12-19T17:04+05:30"
+},
 "INE933B01012": {
 "d": "2026-12-16",
 "mcap": 18575.0,
@@ -343,6 +359,9 @@
 "ANN-equities-106891856-NAGAFERT": {
 "t": "2026-12-19T16:12+05:30"
 },
+"ANN-equities-106891888-BELRISE": {
+"t": "2026-12-19T17:04+05:30"
+},
 "ANN-sme-106889079-CUDML": {
 "t": "2026-12-16T20:49+05:30"
 },
@@ -417,6 +436,9 @@
 },
 "ANN-sme-106891854-NRVANDANA": {
 "t": "2026-12-19T16:12+05:30"
+},
+"ANN-sme-106891894-RBMINFRA": {
+"t": "2026-12-19T17:04+05:30"
 },
 "BANN-06026ebe-5310-4a7e-8606-4f7ecd0c91ce": {
 "t": "2026-12-18T19:31+05:30"
@@ -929,6 +951,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
 "t": "2026-12-18T14:15+05:30"
+},
+"BELRISE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
+"t": "2026-12-19T16:59+05:30"
 },
 "BFUTILITIE": {
 "c": 1,
@@ -1581,6 +1607,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bb24c5b-7470-4159-92bb-4f528b1ed1b1.pdf",
 "t": "2026-12-14T18:24+05:30"
 },
+"INE894V01022": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
+"t": "2026-12-19T16:59+05:30"
+},
 "INE900O01014": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
 "t": "2026-12-18T12:28+05:30"
@@ -1784,6 +1814,10 @@
 "N:BEFOUNDMOVEMENT": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c284c52-51ae-426e-b829-517a3190882b.pdf",
 "t": "2026-12-18T12:05+05:30"
+},
+"N:BELRISEINDUSTRIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
+"t": "2026-12-19T16:59+05:30"
 },
 "N:BFUTILITIES": {
 "c": 1,
@@ -2193,6 +2227,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/QTLIPO_17122026104904_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-15T15:28+05:30"
 },
+"N:RBMINFRACON": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RBMINFRACON_19122026165828_Outcome_signed.pdf",
+"t": "2026-12-19T17:03+05:30"
+},
 "N:RELIANCEINFRASTRUCTURE": {
 "t": "2026-12-15T17:13+05:30"
 },
@@ -2502,6 +2540,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/QTLIPO_17122026104904_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-15T15:28+05:30"
 },
+"RBMINFRA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RBMINFRACON_19122026165828_Outcome_signed.pdf",
+"t": "2026-12-19T17:03+05:30"
+},
 "RELINFRA": {
 "t": "2026-12-15T17:13+05:30"
 },
@@ -2676,6 +2718,10 @@
 "BASF": {
 "t": "2026-12-18T14:17+05:30",
 "v": 12955.4
+},
+"BELRISE": {
+"t": "2026-12-19T17:04+05:30",
+"v": 23424.4
 },
 "BSE:507984": {
 "t": "2026-12-19T08:02+05:30",
