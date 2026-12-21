@@ -32,6 +32,14 @@
 "pdf": 6,
 "t": "2026-12-21T11:07+05:30"
 },
+"BSE:545019": {
+"d": "2026-12-21",
+"mcap": 809.6,
+"mid": 1090,
+"n": "BAHETIRECYCLINGINDUSTRIES",
+"pdf": 6,
+"t": "2026-12-21T16:11+05:30"
+},
 "DBREALTY": {
 "d": "2026-12-17",
 "mcap": 4200.4,
@@ -300,6 +308,9 @@
 },
 "BANN-06026ebe-5310-4a7e-8606-4f7ecd0c91ce": {
 "t": "2026-12-18T19:31+05:30"
+},
+"BANN-1af71632-ab7a-4c5e-b908-90468ed022b4": {
+"t": "2026-12-21T16:11+05:30"
 },
 "BANN-208fd2d6-3f6a-4dfa-97a4-cbc384328fa1": {
 "t": "2026-12-18T17:12+05:30"
@@ -884,6 +895,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
 "t": "2026-12-19T18:04+05:30"
 },
+"BSE:545019": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf",
+"t": "2026-12-21T16:08+05:30"
+},
 "CANDC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
 "t": "2026-12-18T10:57+05:30"
@@ -1093,9 +1108,6 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
 "t": "2026-12-17T10:10+05:30"
-},
-"INE235C01010": {
-"t": "2026-12-14T16:07+05:30"
 },
 "INE239D01028": {
 "pdf": "https://nsearchives.nseindia.in/corporate/OMINFRAL_17122026172901_ilovepdf_merged-5.pdf",
@@ -1460,6 +1472,10 @@
 },
 "N:ATMASTCO": {
 "t": "2026-12-16T21:40+05:30"
+},
+"N:BAHETIRECYCLINGINDUSTRIES": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf",
+"t": "2026-12-21T16:08+05:30"
 },
 "N:BASFINDIA": {
 "c": 1,
@@ -1912,9 +1928,6 @@
 "N:SUMAXENGINEERING": {
 "t": "2026-12-15T16:08+05:30"
 },
-"N:SUMEETINDUSTRIES": {
-"t": "2026-12-14T16:07+05:30"
-},
 "N:SUNDARAMMULTIPAP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUNDARAM_17122026111553_ClarificationLetterFinancials.pdf",
 "t": "2026-12-17T11:24+05:30"
@@ -2134,9 +2147,6 @@
 "SUMAX": {
 "t": "2026-12-15T16:08+05:30"
 },
-"SUMEETINDS": {
-"t": "2026-12-14T16:07+05:30"
-},
 "SUNDARAM": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUNDARAM_17122026111553_ClarificationLetterFinancials.pdf",
 "t": "2026-12-17T11:24+05:30"
@@ -2232,6 +2242,10 @@
 "BSE:544928": {
 "t": "2026-12-19T18:07+05:30",
 "v": 39.1
+},
+"BSE:545019": {
+"t": "2026-12-21T16:11+05:30",
+"v": 809.6
 },
 "DSSL": {
 "t": "2026-12-21T10:14+05:30",
