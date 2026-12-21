@@ -801,6 +801,9 @@
 "NSE SME|BAHETI|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
 },
+"NSE SME|NIRMAN|2026-09-30": {
+"t": "2026-12-21T19:27+05:30"
+},
 "NSE SME|RBMINFRA|2026-09-30": {
 "t": "2026-12-19T17:15+05:30"
 },
@@ -2598,6 +2601,22 @@
 "uid": "NSE-equities-IF-219852",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219852_21122026174118_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766946_21122026054118_WEB.xml"
+},
+"NSE-sme-IF-219897": {
+"company": "Nirman Agri Genetics Limited",
+"consolidated": false,
+"filed_at": "2026-12-21T19:18:08+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "NIRMAN",
+"t": "2026-12-21T19:27+05:30",
+"uid": "NSE-sme-IF-219897",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219897_21122026191807_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1767038_21122026071807_WEB.xml"
 }
 },
 "posted": {
