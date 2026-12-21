@@ -197,6 +197,12 @@
 "ANN-equities-106882692-BELRISE": {
 "t": "2026-12-21T11:07+05:30"
 },
+"ANN-equities-106882801-TIJARIA": {
+"t": "2026-12-21T11:13+05:30"
+},
+"ANN-equities-106884589-BLBLIMITED": {
+"t": "2026-12-21T11:13+05:30"
+},
 "ANN-equities-106890801-OMINFRAL": {
 "t": "2026-12-18T12:19+05:30"
 },
@@ -745,6 +751,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
 "t": "2026-12-16T15:05+05:30"
 },
+"BLBLIMITED": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
+"t": "2026-12-21T11:10+05:30"
+},
 "BSE:507984": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb8fbd4-21be-4082-8386-fe1a297a14f9.pdf",
@@ -1230,6 +1240,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
 "t": "2026-12-18T15:14+05:30"
 },
+"INE440L01017": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
+"t": "2026-12-21T11:09+05:30"
+},
 "INE448G01010": {
 "t": "2026-12-15T17:05+05:30"
 },
@@ -1320,6 +1334,10 @@
 "INE763M01028": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
 "t": "2026-12-16T10:59+05:30"
+},
+"INE791A01024": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
+"t": "2026-12-21T11:10+05:30"
 },
 "INE802C01017": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SSWL_17122026123444_ReplytoNSESignedreadable.pdf",
@@ -1570,6 +1588,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
 "t": "2026-12-16T15:05+05:30"
+},
+"N:BLB": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
+"t": "2026-12-21T11:10+05:30"
 },
 "N:CANDCCONSTRUCTIONS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
@@ -2096,6 +2118,10 @@
 "N:TAMILNADUTELECOMMUNICATION": {
 "t": "2026-12-14T14:44+05:30"
 },
+"N:TIJARIAPOLYPIPES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
+"t": "2026-12-21T11:09+05:30"
+},
 "N:TRANSWARRANTYFINANCE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
 "t": "2026-12-16T14:25+05:30"
@@ -2384,6 +2410,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
 "t": "2026-12-16T14:25+05:30"
 },
+"TIJARIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
+"t": "2026-12-21T11:09+05:30"
+},
 "TNTELE": {
 "t": "2026-12-14T14:44+05:30"
 },
@@ -2438,6 +2468,10 @@
 "t": "2026-12-21T11:07+05:30",
 "v": 26147.0
 },
+"BLBLIMITED": {
+"t": "2026-12-21T11:13+05:30",
+"v": 69.8
+},
 "BSE:514386": {
 "t": "2026-12-19T18:55+05:30",
 "v": 24.5
@@ -2469,6 +2503,10 @@
 "FLAIR": {
 "t": "2026-12-21T09:57+05:30",
 "v": 2376.1
+},
+"TIJARIA": {
+"t": "2026-12-21T11:13+05:30",
+"v": 13.7
 },
 "VINEETLAB": {
 "t": "2026-12-21T10:44+05:30",
