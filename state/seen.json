@@ -319,9 +319,6 @@
 "ANN-equities-106885980-ALKALI": {
 "t": "2026-12-21T17:57+05:30"
 },
-"ANN-equities-106891340-SHK": {
-"t": "2026-12-18T18:50+05:30"
-},
 "ANN-equities-106891519-VIVIANA": {
 "t": "2026-12-18T22:48+05:30"
 },
@@ -651,6 +648,10 @@
 "s": "superseded",
 "t": "2026-12-19T17:27+05:30"
 },
+"NSE-equities-IF-219879": {
+"s": "posted",
+"t": "2026-12-21T18:51+05:30"
+},
 "NSE-sme-IF-218849": {
 "s": "small",
 "t": "2026-12-14T22:41+05:30"
@@ -753,6 +754,10 @@
 "NSE-sme-IF-219851": {
 "s": "dup",
 "t": "2026-12-21T18:03+05:30"
+},
+"NSE-sme-IF-219879": {
+"s": "dup",
+"t": "2026-12-21T18:51+05:30"
 }
 },
 "first_seen": {
@@ -994,6 +999,7 @@
 },
 "BSE:545019": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf",
+"pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf|card|6",
 "t": "2026-12-21T16:08+05:30"
 },
 "CANDC": {
@@ -1593,6 +1599,7 @@
 },
 "N:BAHETIRECYCLINGINDUSTRIES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf",
+"pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf|card|6",
 "t": "2026-12-21T16:08+05:30"
 },
 "N:BASFINDIA": {
@@ -2554,38 +2561,6 @@
 "uid": "NSE-equities-IF-219852",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219852_21122026174118_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766946_21122026054118_WEB.xml"
-},
-"NSE-equities-IF-219879": {
-"company": "Baheti Recycling Industries Limited",
-"consolidated": false,
-"filed_at": "2026-12-21T18:34:36+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "BAHETI",
-"t": "2026-12-21T18:38+05:30",
-"uid": "NSE-equities-IF-219879",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219879_21122026183435_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1767010_21122026063435_WEB.xml"
-},
-"NSE-sme-IF-219879": {
-"company": "Baheti Recycling Industries Limited",
-"consolidated": false,
-"filed_at": "2026-12-21T18:34:36+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "BAHETI",
-"t": "2026-12-21T18:38+05:30",
-"uid": "NSE-sme-IF-219879",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219879_21122026183435_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1767010_21122026063435_WEB.xml"
 }
 },
 "posted": {
@@ -2957,6 +2932,14 @@
 "n": "RASHTRIYACHEMCIALSANDFERTILIZERS",
 "pe": "2026-09-30",
 "t": "2026-11-12T17:55+05:30"
+},
+"INE029Q01017|2026-09-30|S": {
+"b": "S",
+"mid": 1098,
+"n": "BAHETIRECYCLINGINDUSTRIES",
+"pe": "2026-09-30",
+"span": 6,
+"t": "2026-12-21T18:51+05:30"
 },
 "INE02RE01045|2026-09-30|C": {
 "b": "C",
@@ -13874,6 +13857,10 @@
 "t": "2026-11-23T22:06+05:30",
 "v": "INE0XFY01011"
 },
+"545019": {
+"t": "2026-12-21T18:51+05:30",
+"v": "INE029Q01017"
+},
 "545021": {
 "t": "2026-11-26T19:56+05:30",
 "v": "INE1ZSR01011"
@@ -14195,6 +14182,10 @@
 "INE029N01014": {
 "t": "2026-11-14T22:13+05:30",
 "v": 15754000
+},
+"INE029Q01017": {
+"t": "2026-12-21T18:51+05:30",
+"v": 10446900
 },
 "INE02AP01013": {
 "t": "2026-11-14T16:25+05:30",
