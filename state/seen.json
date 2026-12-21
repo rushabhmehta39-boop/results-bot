@@ -72,14 +72,6 @@
 "pdf": 6,
 "t": "2026-12-21T09:57+05:30"
 },
-"GABRIEL": {
-"d": "2026-12-17",
-"mcap": 28810.3,
-"mid": 1066,
-"n": "GABRIELINDIA",
-"pdf": 6,
-"t": "2026-12-17T16:34+05:30"
-},
 "INE00Y201027": {
 "d": "2026-12-21",
 "mcap": 2376.1,
@@ -151,14 +143,6 @@
 "n": "SHKELKARANDCOMPANY",
 "pdf": 6,
 "t": "2026-12-18T18:50+05:30"
-},
-"INE524A01029": {
-"d": "2026-12-17",
-"mcap": 28810.3,
-"mid": 1066,
-"n": "GABRIELINDIA",
-"pdf": 6,
-"t": "2026-12-17T16:34+05:30"
 },
 "INE758C01029": {
 "d": "2026-12-18",
@@ -281,6 +265,9 @@
 },
 "ANN-equities-106892609-ORCHASP": {
 "t": "2026-12-21T15:41+05:30"
+},
+"ANN-equities-106892670-MANBA": {
+"t": "2026-12-21T16:36+05:30"
 },
 "ANN-sme-106891775-NRVANDANA": {
 "t": "2026-12-19T13:23+05:30"
@@ -1315,6 +1302,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf",
 "t": "2026-12-16T15:42+05:30"
 },
+"INE939X01013": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
+"t": "2026-12-21T16:35+05:30"
+},
 "INE947T01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf",
 "t": "2026-12-17T15:52+05:30"
@@ -1365,6 +1356,10 @@
 },
 "MADHURKNIT": {
 "t": "2026-12-15T17:03+05:30"
+},
+"MANBA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
+"t": "2026-12-21T16:35+05:30"
 },
 "MANDEEP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/mandeepauto_18122026114421_Clarification_Letter_SIGNED.pdf",
@@ -1698,6 +1693,10 @@
 },
 "N:MAHENDRAREALTORSANDINFRASTRUCTURE": {
 "t": "2026-12-14T16:48+05:30"
+},
+"N:MANBAFINANCE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
+"t": "2026-12-21T16:35+05:30"
 },
 "N:MANDEEPAUTOINDUSTRIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/mandeepauto_18122026114421_Clarification_Letter_SIGNED.pdf",
@@ -2247,6 +2246,10 @@
 "FLAIR": {
 "t": "2026-12-21T09:57+05:30",
 "v": 2376.1
+},
+"MANBA": {
+"t": "2026-12-21T16:36+05:30",
+"v": 653.4
 },
 "ORCHASP": {
 "t": "2026-12-21T15:41+05:30",
