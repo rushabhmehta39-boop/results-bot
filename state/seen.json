@@ -48,6 +48,14 @@
 "pdf": 6,
 "t": "2026-12-21T16:11+05:30"
 },
+"COALINDIA": {
+"d": "2026-12-21",
+"mcap": 238805.7,
+"mid": 1092,
+"n": "COALINDIA",
+"pdf": 6,
+"t": "2026-12-21T17:22+05:30"
+},
 "DBREALTY": {
 "d": "2026-12-17",
 "mcap": 4200.4,
@@ -152,6 +160,14 @@
 "pdf": 6,
 "t": "2026-12-18T18:50+05:30"
 },
+"INE522F01014": {
+"d": "2026-12-21",
+"mcap": 238805.7,
+"mid": 1092,
+"n": "COALINDIA",
+"pdf": 6,
+"t": "2026-12-21T17:22+05:30"
+},
 "INE758C01029": {
 "d": "2026-12-18",
 "mcap": 3374.5,
@@ -240,6 +256,9 @@
 },
 "ANN-equities-106884589-BLBLIMITED": {
 "t": "2026-12-21T11:13+05:30"
+},
+"ANN-equities-106884592-COALINDIA": {
+"t": "2026-12-21T17:22+05:30"
 },
 "ANN-equities-106884630-SHAREINDIA": {
 "t": "2026-12-21T17:04+05:30"
@@ -916,6 +935,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
 "t": "2026-12-17T10:10+05:30"
 },
+"COALINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
+"t": "2026-12-21T17:20+05:30"
+},
 "CRAYONS": {
 "t": "2026-12-16T21:32+05:30"
 },
@@ -1232,6 +1255,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/VINEETLAB_09102026150453_Upload_FF.pdf",
 "t": "2026-12-21T10:43+05:30"
 },
+"INE522F01014": {
+"pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
+"t": "2026-12-21T17:20+05:30"
+},
 "INE524A01029": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
@@ -1526,6 +1553,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
 "t": "2026-12-17T10:10+05:30"
+},
+"N:COALINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
+"t": "2026-12-21T17:20+05:30"
 },
 "N:CRAYONSADVERTISING": {
 "t": "2026-12-16T21:32+05:30"
@@ -2221,6 +2252,10 @@
 "BSE:545019": {
 "t": "2026-12-21T16:11+05:30",
 "v": 809.6
+},
+"COALINDIA": {
+"t": "2026-12-21T17:22+05:30",
+"v": 238805.7
 },
 "DSSL": {
 "t": "2026-12-21T10:14+05:30",
