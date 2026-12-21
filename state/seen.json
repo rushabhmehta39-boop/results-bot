@@ -56,6 +56,14 @@
 "pdf": 6,
 "t": "2026-12-21T17:22+05:30"
 },
+"CREDITACC": {
+"d": "2026-12-21",
+"mcap": 14500.0,
+"mid": 1094,
+"n": "CREDITACCESSGRAMEEN",
+"pdf": 6,
+"t": "2026-12-21T17:34+05:30"
+},
 "DBREALTY": {
 "d": "2026-12-17",
 "mcap": 4200.4,
@@ -176,6 +184,14 @@
 "pdf": 6,
 "t": "2026-12-21T17:22+05:30"
 },
+"INE741K01010": {
+"d": "2026-12-21",
+"mcap": 14500.0,
+"mid": 1094,
+"n": "CREDITACCESSGRAMEEN",
+"pdf": 6,
+"t": "2026-12-21T17:34+05:30"
+},
 "INE758C01029": {
 "d": "2026-12-18",
 "mcap": 3374.5,
@@ -266,6 +282,9 @@
 },
 "ANN-equities-106882801-TIJARIA": {
 "t": "2026-12-21T11:13+05:30"
+},
+"ANN-equities-106882873-CREDITACC": {
+"t": "2026-12-21T17:34+05:30"
 },
 "ANN-equities-106883027-INFOBEAN": {
 "t": "2026-12-21T17:28+05:30"
@@ -961,6 +980,11 @@
 "CRAYONS": {
 "t": "2026-12-16T21:32+05:30"
 },
+"CREDITACC": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
+"t": "2026-12-21T17:30+05:30"
+},
 "CUDML": {
 "t": "2026-12-16T20:45+05:30"
 },
@@ -1313,6 +1337,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/LAL_16122026175614_Coverreply.pdf",
 "t": "2026-12-15T15:03+05:30"
 },
+"INE741K01010": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
+"t": "2026-12-21T17:30+05:30"
+},
 "INE763M01028": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
 "t": "2026-12-16T10:59+05:30"
@@ -1591,6 +1620,11 @@
 },
 "N:CRAYONSADVERTISING": {
 "t": "2026-12-16T21:32+05:30"
+},
+"N:CREDITACCESSGRAMEEN": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
+"t": "2026-12-21T17:30+05:30"
 },
 "N:DESIFARMSINDIA": {
 "c": 1,
@@ -2299,6 +2333,10 @@
 "COALINDIA": {
 "t": "2026-12-21T17:22+05:30",
 "v": 238805.7
+},
+"CREDITACC": {
+"t": "2026-12-21T17:34+05:30",
+"v": 14500.0
 },
 "DSSL": {
 "t": "2026-12-21T10:14+05:30",
