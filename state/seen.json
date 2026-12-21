@@ -48,6 +48,14 @@
 "pdf": 6,
 "t": "2026-12-17T18:05+05:30"
 },
+"FLAIR": {
+"d": "2026-12-21",
+"mcap": 2376.1,
+"mid": 1084,
+"n": "FLAIRWRITINGINDUSTRIES",
+"pdf": 6,
+"t": "2026-12-21T09:57+05:30"
+},
 "GABRIEL": {
 "d": "2026-12-17",
 "mcap": 28810.3,
@@ -55,6 +63,14 @@
 "n": "GABRIELINDIA",
 "pdf": 6,
 "t": "2026-12-17T16:34+05:30"
+},
+"INE00Y201027": {
+"d": "2026-12-21",
+"mcap": 2376.1,
+"mid": 1084,
+"n": "FLAIRWRITINGINDUSTRIES",
+"pdf": 6,
+"t": "2026-12-21T09:57+05:30"
 },
 "INE088F01024": {
 "d": "2026-12-17",
@@ -219,6 +235,9 @@
 },
 "ANN-equities-106891888-BELRISE": {
 "t": "2026-12-19T17:04+05:30"
+},
+"ANN-equities-106892227-FLAIR": {
+"t": "2026-12-21T09:57+05:30"
 },
 "ANN-sme-106890602-MEGAFLEX": {
 "t": "2026-12-18T10:28+05:30"
@@ -696,9 +715,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
 "t": "2026-12-16T13:08+05:30"
 },
-"ADL": {
-"t": "2026-12-14T09:57+05:30"
-},
 "AMBAAUTO": {
 "t": "2026-12-16T21:34+05:30"
 },
@@ -861,13 +877,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
 "t": "2026-12-17T10:10+05:30"
 },
-"COASTCORP": {
-"pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
-"t": "2026-12-14T09:52+05:30"
-},
-"CONFIPET": {
-"t": "2026-12-14T09:56+05:30"
-},
 "CORDELIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
 "t": "2026-12-14T15:00+05:30"
@@ -892,9 +901,6 @@
 "DIRL": {
 "t": "2026-12-16T21:38+05:30"
 },
-"DJML": {
-"t": "2026-12-14T09:54+05:30"
-},
 "DVL": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/DVL_17122026173856_Revised_Outcome_061126.pdf",
@@ -905,6 +911,10 @@
 },
 "ENSER": {
 "t": "2026-12-16T20:47+05:30"
+},
+"FLAIR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
+"t": "2026-12-21T09:57+05:30"
 },
 "FWSTC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/FLYWINGSINC_08122026190839_Final_flywings_results_sep_26_081226_signed.pdf",
@@ -976,6 +986,10 @@
 "INE008Z01012": {
 "t": "2026-12-15T16:09+05:30"
 },
+"INE00Y201027": {
+"pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
+"t": "2026-12-21T09:57+05:30"
+},
 "INE010B01027": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
@@ -1015,12 +1029,6 @@
 },
 "INE0ATZ01017": {
 "t": "2026-12-14T16:46+05:30"
-},
-"INE0B1K01014": {
-"t": "2026-12-14T09:54+05:30"
-},
-"INE0CHO01012": {
-"t": "2026-12-14T09:57+05:30"
 },
 "INE0DB001013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3788ed5e-d70c-4d48-ad8e-d9ff436f9e89.pdf",
@@ -1194,10 +1202,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
 "t": "2026-12-18T14:15+05:30"
 },
-"INE377E01016": {
-"pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
-"t": "2026-12-14T09:52+05:30"
-},
 "INE378D01032": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf",
@@ -1266,9 +1270,6 @@
 },
 "INE551D01018": {
 "t": "2026-12-14T12:06+05:30"
-},
-"INE552D01024": {
-"t": "2026-12-14T09:56+05:30"
 },
 "INE558R01013": {
 "t": "2026-12-14T12:24+05:30"
@@ -1522,9 +1523,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
 "t": "2026-12-18T15:14+05:30"
 },
-"N:ARCHIDPLYDECOR": {
-"t": "2026-12-14T09:57+05:30"
-},
 "N:ARMOURSECURITYINDIA": {
 "t": "2026-12-16T20:48+05:30"
 },
@@ -1584,13 +1582,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
 "t": "2026-12-17T10:10+05:30"
 },
-"N:COASTALCORPORATION": {
-"pdf": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf",
-"t": "2026-12-14T09:52+05:30"
-},
-"N:CONFIDENCEPETROLEUMINDIA": {
-"t": "2026-12-14T09:56+05:30"
-},
 "N:CRAYONSADVERTISING": {
 "t": "2026-12-16T21:32+05:30"
 },
@@ -1618,9 +1609,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
 "t": "2026-12-17T19:07+05:30"
 },
-"N:DJMEDIAPRINTANDLOGISTICS": {
-"t": "2026-12-14T09:54+05:30"
-},
 "N:ENCODEPACKAGINGINDIA": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
 "t": "2026-12-18T12:28+05:30"
@@ -1630,6 +1618,10 @@
 },
 "N:EUROINDIAFRESHFOODS": {
 "t": "2026-12-14T19:36+05:30"
+},
+"N:FLAIRWRITINGINDUSTRIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
+"t": "2026-12-21T09:57+05:30"
 },
 "N:FLYWINGSSIMULATORTRAININGCENTRE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/FLYWINGSINC_08122026190839_Final_flywings_results_sep_26_081226_signed.pdf",
@@ -2443,6 +2435,10 @@
 "BSE:544928": {
 "t": "2026-12-19T18:07+05:30",
 "v": 39.1
+},
+"FLAIR": {
+"t": "2026-12-21T09:57+05:30",
+"v": 2376.1
 }
 },
 "pdfper": {
@@ -2476,7 +2472,21 @@
 "t": "2026-12-17T16:34+05:30"
 }
 },
-"pdfq": {},
+"pdfq": {
+"ANN-equities-106892227-FLAIR": {
+"company": "Flair Writing Industries Limited",
+"isin": "INE00Y201027",
+"mcap": 2376.1,
+"mid": 1084,
+"pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
+"scrip": "",
+"source": "NSE",
+"symbol": "FLAIR",
+"t": "2026-12-21T09:57+05:30",
+"tries": 1,
+"ts": "2026-12-21T09:57+05:30"
+}
+},
 "pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
