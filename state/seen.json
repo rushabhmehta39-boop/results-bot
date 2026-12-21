@@ -233,6 +233,9 @@
 "ANN-equities-106884589-BLBLIMITED": {
 "t": "2026-12-21T11:13+05:30"
 },
+"ANN-equities-106884630-SHAREINDIA": {
+"t": "2026-12-21T17:04+05:30"
+},
 "ANN-equities-106884842-VRLLOG": {
 "t": "2026-12-21T15:52+05:30"
 },
@@ -1287,6 +1290,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67907336-6b36-42c4-82af-e83eb1445495.pdf",
 "t": "2026-12-18T17:30+05:30"
 },
+"INE932X01018": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf",
+"t": "2026-12-21T17:03+05:30"
+},
 "INE933B01012": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf",
@@ -1819,6 +1826,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SATECH_11122026144135_Reply_to_Clarification-_Financial_Results.pdf",
 "t": "2026-12-18T11:11+05:30"
 },
+"N:SHAREINDIASECURITIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf",
+"t": "2026-12-21T17:03+05:30"
+},
 "N:SHAYONAENGINEERING": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
 "t": "2026-12-15T10:18+05:30"
@@ -2041,6 +2052,10 @@
 "SATECH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SATECH_11122026144135_Reply_to_Clarification-_Financial_Results.pdf",
 "t": "2026-12-18T11:11+05:30"
+},
+"SHAREINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf",
+"t": "2026-12-21T17:03+05:30"
 },
 "SHIVASHRIT": {
 "t": "2026-12-16T10:43+05:30"
