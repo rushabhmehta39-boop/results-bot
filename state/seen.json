@@ -112,6 +112,14 @@
 "pdf": 6,
 "t": "2026-12-21T11:19+05:30"
 },
+"INE344S01016": {
+"d": "2026-12-21",
+"mcap": 1408.6,
+"mid": 1093,
+"n": "INFOBEANSTECHNOLOGIES",
+"pdf": 6,
+"t": "2026-12-21T17:28+05:30"
+},
 "INE363L01045": {
 "d": "2026-12-21",
 "mcap": 1087.7,
@@ -200,6 +208,14 @@
 "pdf": 6,
 "t": "2026-12-21T11:07+05:30"
 },
+"INFOBEAN": {
+"d": "2026-12-21",
+"mcap": 1408.6,
+"mid": 1093,
+"n": "INFOBEANSTECHNOLOGIES",
+"pdf": 6,
+"t": "2026-12-21T17:28+05:30"
+},
 "MSTCLTD": {
 "d": "2026-12-18",
 "mcap": 4453.1,
@@ -251,6 +267,9 @@
 "ANN-equities-106882801-TIJARIA": {
 "t": "2026-12-21T11:13+05:30"
 },
+"ANN-equities-106883027-INFOBEAN": {
+"t": "2026-12-21T17:28+05:30"
+},
 "ANN-equities-106883433-RUSTOMJEE": {
 "t": "2026-12-21T11:19+05:30"
 },
@@ -262,6 +281,9 @@
 },
 "ANN-equities-106884630-SHAREINDIA": {
 "t": "2026-12-21T17:04+05:30"
+},
+"ANN-equities-106884706-NESCO": {
+"t": "2026-12-21T17:28+05:30"
 },
 "ANN-equities-106884842-VRLLOG": {
 "t": "2026-12-21T15:52+05:30"
@@ -331,9 +353,6 @@
 },
 "BANN-1af71632-ab7a-4c5e-b908-90468ed022b4": {
 "t": "2026-12-21T16:11+05:30"
-},
-"BANN-34f13199-3eea-412d-816b-81c2da3a457b": {
-"t": "2026-12-18T17:23+05:30"
 },
 "BANN-50654c87-cce5-4c9b-8fef-9dc753c3db80": {
 "t": "2026-12-19T08:02+05:30"
@@ -1170,6 +1189,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
 "t": "2026-12-14T17:44+05:30"
 },
+"INE317F01027": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NESCO_07122026184818_Reply.pdf",
+"t": "2026-12-21T17:26+05:30"
+},
 "INE318N01011": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81042628-9cde-46ed-97d6-f6a5cc249afb.pdf",
@@ -1177,6 +1200,10 @@
 },
 "INE342A01018": {
 "t": "2026-12-15T16:07+05:30"
+},
+"INE344S01016": {
+"pdf": "https://nsearchives.nseindia.in/corporate/INFOBEAN_09122026195332_Clarification_09122026pdf.pdf",
+"t": "2026-12-21T17:24+05:30"
 },
 "INE353A01023": {
 "t": "2026-12-15T17:00+05:30"
@@ -1355,6 +1382,10 @@
 "INE947T01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf",
 "t": "2026-12-17T15:52+05:30"
+},
+"INFOBEAN": {
+"pdf": "https://nsearchives.nseindia.in/corporate/INFOBEAN_09122026195332_Clarification_09122026pdf.pdf",
+"t": "2026-12-21T17:24+05:30"
 },
 "ISHAN": {
 "t": "2026-12-14T19:29+05:30"
@@ -1669,6 +1700,10 @@
 "N:INDUSFILA": {
 "t": "2026-12-15T14:22+05:30"
 },
+"N:INFOBEANSTECHNOLOGIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/INFOBEAN_09122026195332_Clarification_09122026pdf.pdf",
+"t": "2026-12-21T17:24+05:30"
+},
 "N:ISHANINTERNATIONAL": {
 "t": "2026-12-14T19:29+05:30"
 },
@@ -1810,6 +1845,10 @@
 },
 "N:NEELAMLINENSANDGARMENTSINDIA": {
 "t": "2026-12-15T15:40+05:30"
+},
+"N:NESCO": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NESCO_07122026184818_Reply.pdf",
+"t": "2026-12-21T17:26+05:30"
 },
 "N:NEWJAISATECHNOLOGIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NEWJAISA2020_17122026173321_NEWJAISA_NSE_reply_H1_FY27_FINAL.pdf",
@@ -2038,6 +2077,10 @@
 "NEELAM": {
 "t": "2026-12-15T15:40+05:30"
 },
+"NESCO": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NESCO_07122026184818_Reply.pdf",
+"t": "2026-12-21T17:26+05:30"
+},
 "NEWJAISA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NEWJAISA2020_17122026173321_NEWJAISA_NSE_reply_H1_FY27_FINAL.pdf",
 "t": "2026-12-15T15:39+05:30"
@@ -2264,6 +2307,10 @@
 "FLAIR": {
 "t": "2026-12-21T09:57+05:30",
 "v": 2376.1
+},
+"INFOBEAN": {
+"t": "2026-12-21T17:28+05:30",
+"v": 1408.6
 },
 "MANBA": {
 "t": "2026-12-21T16:36+05:30",
