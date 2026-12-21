@@ -332,6 +332,9 @@
 "ANN-equities-106885965-TARIL": {
 "t": "2026-12-21T17:51+05:30"
 },
+"ANN-equities-106885980-ALKALI": {
+"t": "2026-12-21T17:57+05:30"
+},
 "ANN-equities-106891340-SHK": {
 "t": "2026-12-18T18:50+05:30"
 },
@@ -752,9 +755,9 @@
 "t": "2026-12-19T17:16+05:30"
 },
 "NSE-sme-IF-219851": {
-"n": 2,
+"n": 3,
 "s": "retry",
-"t": "2026-12-21T17:51+05:30"
+"t": "2026-12-21T17:57+05:30"
 }
 },
 "first_seen": {
@@ -800,9 +803,6 @@
 "NSE|MTARTECH|2026-09-30": {
 "t": "2026-12-19T15:13+05:30"
 },
-"NSE|MUTHOOTFIN|2026-09-30": {
-"t": "2026-12-18T17:52+05:30"
-},
 "NSE|NAGAFERT|2026-09-30": {
 "t": "2026-12-19T17:27+05:30"
 },
@@ -825,6 +825,10 @@
 "ADL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ADL_12082026164745_nse_reply.pdf",
 "t": "2026-12-21T14:46+05:30"
+},
+"ALKALI": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
+"t": "2026-12-21T17:52+05:30"
 },
 "AMBAAUTO": {
 "t": "2026-12-16T21:34+05:30"
@@ -1361,6 +1365,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
 "t": "2026-12-16T10:59+05:30"
 },
+"INE773I01017": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
+"t": "2026-12-21T17:52+05:30"
+},
 "INE791A01024": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
@@ -1533,6 +1541,10 @@
 "N:AFENTERPRISES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9522137-a04a-4bdf-846d-18b5ecd5d8e9.pdf",
 "t": "2026-12-17T13:21+05:30"
+},
+"N:ALKALIMETALS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
+"t": "2026-12-21T17:52+05:30"
 },
 "N:AMBAAUTOSALESANDSERVICES": {
 "t": "2026-12-16T21:34+05:30"
@@ -2313,6 +2325,10 @@
 "ADL": {
 "t": "2026-12-21T14:52+05:30",
 "v": 39.2
+},
+"ALKALI": {
+"t": "2026-12-21T17:57+05:30",
+"v": 75.8
 },
 "BELDING": {
 "t": "2026-12-21T11:19+05:30",
