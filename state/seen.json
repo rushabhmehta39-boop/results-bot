@@ -16,6 +16,14 @@
 "pdf": 6,
 "t": "2026-12-18T14:17+05:30"
 },
+"BELDING": {
+"d": "2026-12-21",
+"mcap": 1087.7,
+"mid": 1088,
+"n": "BELDINGINDIA",
+"pdf": 6,
+"t": "2026-12-21T11:19+05:30"
+},
 "BELRISE": {
 "d": "2026-12-21",
 "mcap": 26147.0,
@@ -87,6 +95,22 @@
 "n": "MSTC",
 "pdf": 6,
 "t": "2026-12-18T14:11+05:30"
+},
+"INE263M01029": {
+"d": "2026-12-21",
+"mcap": 5244.1,
+"mid": 1087,
+"n": "KEYSTONEREALTORS",
+"pdf": 6,
+"t": "2026-12-21T11:19+05:30"
+},
+"INE363L01045": {
+"d": "2026-12-21",
+"mcap": 1087.7,
+"mid": 1088,
+"n": "BELDINGINDIA",
+"pdf": 6,
+"t": "2026-12-21T11:19+05:30"
 },
 "INE373A01013": {
 "d": "2026-12-18",
@@ -176,6 +200,14 @@
 "pdf": 6,
 "t": "2026-12-17T15:03+05:30"
 },
+"RUSTOMJEE": {
+"d": "2026-12-21",
+"mcap": 5244.1,
+"mid": 1087,
+"n": "KEYSTONEREALTORS",
+"pdf": 6,
+"t": "2026-12-21T11:19+05:30"
+},
 "SHK": {
 "d": "2026-12-18",
 "mcap": 1772.5,
@@ -197,8 +229,14 @@
 "ANN-equities-106882692-BELRISE": {
 "t": "2026-12-21T11:07+05:30"
 },
+"ANN-equities-106882795-BELDING": {
+"t": "2026-12-21T11:19+05:30"
+},
 "ANN-equities-106882801-TIJARIA": {
 "t": "2026-12-21T11:13+05:30"
+},
+"ANN-equities-106883433-RUSTOMJEE": {
+"t": "2026-12-21T11:19+05:30"
 },
 "ANN-equities-106884589-BLBLIMITED": {
 "t": "2026-12-21T11:13+05:30"
@@ -250,9 +288,6 @@
 },
 "ANN-equities-106892273-VINEETLAB": {
 "t": "2026-12-21T10:50+05:30"
-},
-"ANN-sme-106890680-SATECH": {
-"t": "2026-12-18T11:15+05:30"
 },
 "ANN-sme-106890712-NEWJAISA": {
 "t": "2026-12-18T11:44+05:30"
@@ -742,6 +777,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
 "t": "2026-12-18T14:15+05:30"
 },
+"BELDING": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BELDING_09122026154819_Reply_Final.pdf",
+"t": "2026-12-21T11:17+05:30"
+},
 "BELRISE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
 "t": "2026-12-19T16:59+05:30"
@@ -1161,6 +1201,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MSTCLTD_18122026121321_NSE793.pdf",
 "t": "2026-12-14T15:53+05:30"
 },
+"INE263M01029": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
+"t": "2026-12-21T11:15+05:30"
+},
 "INE275F01019": {
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
@@ -1201,6 +1245,11 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb8fbd4-21be-4082-8386-fe1a297a14f9.pdf",
 "t": "2026-12-19T02:11+05:30"
+},
+"INE363L01045": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BELDING_09122026154819_Reply_Final.pdf",
+"t": "2026-12-21T11:17+05:30"
 },
 "INE365I01012": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NBIFIN_15122026111708_NBI_reply_Dec2026.pdf",
@@ -1580,6 +1629,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c284c52-51ae-426e-b829-517a3190882b.pdf",
 "t": "2026-12-18T12:05+05:30"
 },
+"N:BELDINGINDIA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BELDING_09122026154819_Reply_Final.pdf",
+"t": "2026-12-21T11:17+05:30"
+},
 "N:BELRISEINDUSTRIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
 "t": "2026-12-19T16:59+05:30"
@@ -1761,6 +1815,10 @@
 },
 "N:KCKINDUSTRIES": {
 "t": "2026-12-15T15:34+05:30"
+},
+"N:KEYSTONEREALTORS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
+"t": "2026-12-21T11:15+05:30"
 },
 "N:KKVAGROPOWERS": {
 "t": "2026-12-15T13:54+05:30"
@@ -2030,9 +2088,6 @@
 "N:SHKELKARANDCOMPANY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/aditya_joshi_keva_co_in_18122026160302_SHKNSEClarificationStandaloneFinancialsV1FinalSigned.pdf",
 "t": "2026-12-18T18:49+05:30"
-},
-"N:SHREEDHARSPINNERS": {
-"t": "2026-12-14T11:18+05:30"
 },
 "N:SHREERAMPROTEINS": {
 "t": "2026-12-15T16:09+05:30"
@@ -2315,6 +2370,10 @@
 "ROXHITECH": {
 "t": "2026-12-15T15:16+05:30"
 },
+"RUSTOMJEE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
+"t": "2026-12-21T11:15+05:30"
+},
 "SADHAV": {
 "t": "2026-12-14T16:37+05:30"
 },
@@ -2334,9 +2393,6 @@
 },
 "SHKSIL": {
 "t": "2026-12-15T16:58+05:30"
-},
-"SHREEDHAR": {
-"t": "2026-12-14T11:18+05:30"
 },
 "SHYAMCENT": {
 "t": "2026-12-14T14:56+05:30"
@@ -2464,6 +2520,10 @@
 }
 },
 "mcap": {
+"BELDING": {
+"t": "2026-12-21T11:19+05:30",
+"v": 1087.7
+},
 "BELRISE": {
 "t": "2026-12-21T11:07+05:30",
 "v": 26147.0
@@ -2503,6 +2563,10 @@
 "FLAIR": {
 "t": "2026-12-21T09:57+05:30",
 "v": 2376.1
+},
+"RUSTOMJEE": {
+"t": "2026-12-21T11:19+05:30",
+"v": 5244.1
 },
 "TIJARIA": {
 "t": "2026-12-21T11:13+05:30",
