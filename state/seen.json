@@ -352,6 +352,9 @@
 "ANN-equities-106892910-GNA": {
 "t": "2026-12-21T18:44+05:30"
 },
+"ANN-equities-106892923-ATLANTAA": {
+"t": "2026-12-21T19:04+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -378,6 +381,9 @@
 },
 "ANN-sme-106892735-MARUSHIKA": {
 "t": "2026-12-21T17:10+05:30"
+},
+"ANN-sme-106892933-NIRMAN": {
+"t": "2026-12-21T19:04+05:30"
 },
 "BANN-06026ebe-5310-4a7e-8606-4f7ecd0c91ce": {
 "t": "2026-12-18T19:31+05:30"
@@ -648,6 +654,10 @@
 "s": "superseded",
 "t": "2026-12-19T17:27+05:30"
 },
+"NSE-equities-IF-219742": {
+"s": "small",
+"t": "2026-12-21T19:04+05:30"
+},
 "NSE-equities-IF-219879": {
 "s": "posted",
 "t": "2026-12-21T18:51+05:30"
@@ -797,6 +807,9 @@
 "NSE SME|VIVIANA|2026-09-30": {
 "t": "2026-12-18T22:54+05:30"
 },
+"NSE|ATLANTAA|2026-09-30": {
+"t": "2026-12-21T19:03+05:30"
+},
 "NSE|BAHETI|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
 },
@@ -845,6 +858,10 @@
 },
 "ARMOUR": {
 "t": "2026-12-16T20:48+05:30"
+},
+"ATLANTAA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
+"t": "2026-12-21T18:52+05:30"
 },
 "ATMASTCO": {
 "t": "2026-12-16T21:40+05:30"
@@ -1233,6 +1250,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
 },
+"INE285H01022": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
+"t": "2026-12-21T18:52+05:30"
+},
 "INE289A01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
 "t": "2026-12-15T17:41+05:30"
@@ -1598,6 +1619,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4343d2e9-74b0-48f4-a778-487106eb9c7c.pdf",
 "t": "2026-12-17T15:04+05:30"
 },
+"N:ATLANTAA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
+"t": "2026-12-21T18:52+05:30"
+},
 "N:ATMASTCO": {
 "t": "2026-12-16T21:40+05:30"
 },
@@ -1933,6 +1958,10 @@
 "N:NFPSAMPOORNAFOODS": {
 "t": "2026-12-15T16:09+05:30"
 },
+"N:NIRMANAGRIGENETICS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NIRMANAGRI_21122026185535_Outcome-Financial_Nirman.pdf",
+"t": "2026-12-21T18:57+05:30"
+},
 "N:NITINFIREPROTECTIONINDUSTRIES": {
 "t": "2026-12-15T17:25+05:30"
 },
@@ -2164,6 +2193,10 @@
 "NFPSAMPOOR": {
 "t": "2026-12-15T16:09+05:30"
 },
+"NIRMAN": {
+"pdf": "https://nsearchives.nseindia.in/corporate/NIRMANAGRI_21122026185535_Outcome-Financial_Nirman.pdf",
+"t": "2026-12-21T18:57+05:30"
+},
 "NITINFIRE": {
 "t": "2026-12-15T17:25+05:30"
 },
@@ -2346,6 +2379,10 @@
 "ALKALI": {
 "t": "2026-12-21T17:57+05:30",
 "v": 75.8
+},
+"ATLANTAA": {
+"t": "2026-12-21T19:04+05:30",
+"v": 245.7
 },
 "BELDING": {
 "t": "2026-12-21T11:19+05:30",
@@ -10525,6 +10562,10 @@
 "t": "2026-11-14T08:02+05:30",
 "v": "INE367G01038"
 },
+"532759": {
+"t": "2026-12-21T19:03+05:30",
+"v": "INE285H01022"
+},
 "532761": {
 "t": "2026-11-13T15:28+05:30",
 "v": "INE596H01014"
@@ -18374,6 +18415,10 @@
 "INE283H01019": {
 "t": "2026-11-13T17:01+05:30",
 "v": 27425200
+},
+"INE285H01022": {
+"t": "2026-12-21T19:03+05:30",
+"v": 81500000
 },
 "INE285K01026": {
 "t": "2026-11-12T18:56+05:30",
