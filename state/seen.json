@@ -913,6 +913,7 @@
 "t": "2026-12-16T20:47+05:30"
 },
 "FLAIR": {
+"c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
 "t": "2026-12-21T09:57+05:30"
 },
@@ -987,6 +988,7 @@
 "t": "2026-12-15T16:09+05:30"
 },
 "INE00Y201027": {
+"c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
 "t": "2026-12-21T09:57+05:30"
 },
@@ -1620,6 +1622,7 @@
 "t": "2026-12-14T19:36+05:30"
 },
 "N:FLAIRWRITINGINDUSTRIES": {
+"c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
 "t": "2026-12-21T09:57+05:30"
 },
@@ -2472,21 +2475,7 @@
 "t": "2026-12-17T16:34+05:30"
 }
 },
-"pdfq": {
-"ANN-equities-106892227-FLAIR": {
-"company": "Flair Writing Industries Limited",
-"isin": "INE00Y201027",
-"mcap": 2376.1,
-"mid": 1084,
-"pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
-"scrip": "",
-"source": "NSE",
-"symbol": "FLAIR",
-"t": "2026-12-21T09:57+05:30",
-"tries": 1,
-"ts": "2026-12-21T09:57+05:30"
-}
-},
+"pdfq": {},
 "pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
