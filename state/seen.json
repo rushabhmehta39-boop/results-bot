@@ -200,6 +200,14 @@
 "pdf": 6,
 "t": "2026-12-18T13:31+05:30"
 },
+"INE763I01026": {
+"d": "2026-12-21",
+"mcap": 8418.1,
+"mid": 1095,
+"n": "TRANSFORMERSANDRECTIFIERSINDIA",
+"pdf": 6,
+"t": "2026-12-21T17:51+05:30"
+},
 "INE810G01011": {
 "d": "2026-12-18",
 "mcap": 36097.3,
@@ -264,6 +272,14 @@
 "pdf": 6,
 "t": "2026-12-18T10:40+05:30"
 },
+"TARIL": {
+"d": "2026-12-21",
+"mcap": 8418.1,
+"mid": 1095,
+"n": "TRANSFORMERSANDRECTIFIERSINDIA",
+"pdf": 6,
+"t": "2026-12-21T17:51+05:30"
+},
 "VRLLOG": {
 "d": "2026-12-21",
 "mcap": 5340.8,
@@ -285,6 +301,9 @@
 },
 "ANN-equities-106882873-CREDITACC": {
 "t": "2026-12-21T17:34+05:30"
+},
+"ANN-equities-106882935-TALWALKARS": {
+"t": "2026-12-21T17:51+05:30"
 },
 "ANN-equities-106883027-INFOBEAN": {
 "t": "2026-12-21T17:28+05:30"
@@ -309,6 +328,9 @@
 },
 "ANN-equities-106884915-SHAILY": {
 "t": "2026-12-21T17:16+05:30"
+},
+"ANN-equities-106885965-TARIL": {
+"t": "2026-12-21T17:51+05:30"
 },
 "ANN-equities-106891340-SHK": {
 "t": "2026-12-18T18:50+05:30"
@@ -730,9 +752,9 @@
 "t": "2026-12-19T17:16+05:30"
 },
 "NSE-sme-IF-219851": {
-"n": 1,
+"n": 2,
 "s": "retry",
-"t": "2026-12-21T17:45+05:30"
+"t": "2026-12-21T17:51+05:30"
 }
 },
 "first_seen": {
@@ -1282,6 +1304,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/aditya_joshi_keva_co_in_18122026160302_SHKNSEClarificationStandaloneFinancialsV1FinalSigned.pdf",
 "t": "2026-12-18T18:49+05:30"
 },
+"INE502K01016": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TALWALKARS1_02122026122412_Clarification_Letter_FIn_Result_30092026_Signed.pdf",
+"t": "2026-12-21T17:46+05:30"
+},
 "INE503B01013": {
 "pdf": "https://nsearchives.nseindia.in/corporate/STEELXIND_14122026191058_NSE_Clarification_Letter_on_Financial_Results_09122026.pdf",
 "t": "2026-12-16T10:51+05:30"
@@ -1325,6 +1351,11 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
 "t": "2026-12-21T17:30+05:30"
+},
+"INE763I01026": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf",
+"t": "2026-12-21T17:49+05:30"
 },
 "INE763M01028": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
@@ -2013,9 +2044,18 @@
 "N:SUPREMEINFRASTRUCTUREINDIA": {
 "t": "2026-12-15T17:08+05:30"
 },
+"N:TALWALKARSBETTERVALUEFITNESS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TALWALKARS1_02122026122412_Clarification_Letter_FIn_Result_30092026_Signed.pdf",
+"t": "2026-12-21T17:46+05:30"
+},
 "N:TIJARIAPOLYPIPES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
 "t": "2026-12-21T11:09+05:30"
+},
+"N:TRANSFORMERSANDRECTIFIERSINDIA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf",
+"t": "2026-12-21T17:49+05:30"
 },
 "N:TRANSWARRANTYFINANCE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
@@ -2227,6 +2267,15 @@
 "SUPREMEINF": {
 "t": "2026-12-15T17:08+05:30"
 },
+"TALWALKARS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TALWALKARS1_02122026122412_Clarification_Letter_FIn_Result_30092026_Signed.pdf",
+"t": "2026-12-21T17:46+05:30"
+},
+"TARIL": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf",
+"t": "2026-12-21T17:49+05:30"
+},
 "TFL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
 "t": "2026-12-16T14:25+05:30"
@@ -2329,6 +2378,14 @@
 "t": "2026-12-21T11:19+05:30",
 "v": 5244.1
 },
+"TALWALKARS": {
+"t": "2026-12-21T17:51+05:30",
+"v": 4.5
+},
+"TARIL": {
+"t": "2026-12-21T17:51+05:30",
+"v": 8418.1
+},
 "TIJARIA": {
 "t": "2026-12-21T11:13+05:30",
 "v": 13.7
@@ -2371,6 +2428,35 @@
 }
 },
 "t": "2026-12-17T16:34+05:30"
+},
+"INE763I01026|2026-09-30|C": {
+"p": {
+"2025-07-01_2025-09-30": {
+"depreciation": 7.27,
+"finance": 12.87,
+"other_income": 13.92,
+"pat": 37.35,
+"pbe": 45.3,
+"pbt": 45.3,
+"revenue": 460.03,
+"tax": 7.95,
+"total_expenses": 428.65,
+"total_income": 473.95
+},
+"2026-04-01_2026-06-30": {
+"depreciation": 6.82,
+"finance": 14.8,
+"other_income": 16.31,
+"pat": 64.29,
+"pbe": 88.03,
+"pbt": 88.03,
+"revenue": 572.34,
+"tax": 23.74,
+"total_expenses": 500.62,
+"total_income": 588.65
+}
+},
+"t": "2026-12-21T17:51+05:30"
 }
 },
 "pdfq": {},
@@ -5576,6 +5662,16 @@
 "n": "PAGEINDUSTRIES",
 "pe": "2026-09-30",
 "t": "2026-11-12T17:32+05:30"
+},
+"INE763I01026|2026-09-30|C": {
+"b": "C",
+"mid": 1096,
+"n": "TRANSFORMERSANDRECTIFIERSINDIA",
+"pat": 81.38,
+"pe": "2026-09-30",
+"rev": 739.44,
+"src": "pdf",
+"t": "2026-12-21T17:51+05:30"
 },
 "INE764D01017|2026-09-30|C": {
 "b": "C",
