@@ -336,6 +336,9 @@
 "ANN-equities-106892670-MANBA": {
 "t": "2026-12-21T16:36+05:30"
 },
+"ANN-sme-106884626-KARNIKA": {
+"t": "2026-12-21T18:15+05:30"
+},
 "ANN-sme-106891775-NRVANDANA": {
 "t": "2026-12-19T13:23+05:30"
 },
@@ -734,6 +737,9 @@
 "BSE|500342|2026-09-30": {
 "t": "2026-12-21T17:45+05:30"
 },
+"BSE|503685|2026-09-30": {
+"t": "2026-12-21T18:14+05:30"
+},
 "BSE|507984|2026-09-30": {
 "t": "2026-12-19T22:19+05:30"
 },
@@ -1045,10 +1051,6 @@
 "HIMALAYAN": {
 "t": "2026-12-16T10:44+05:30"
 },
-"HOMESFY": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HOMESFY_15122026124345_NSE_Clarification.pdf",
-"t": "2026-12-14T18:10+05:30"
-},
 "IDENTICAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/IDENTICAL_17122026182718_NSE_Reply.pdf",
 "t": "2026-12-18T12:44+05:30"
@@ -1157,9 +1159,6 @@
 "INE186B01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
 "t": "2026-12-16T17:37+05:30"
-},
-"INE195N01013": {
-"t": "2026-12-14T18:11+05:30"
 },
 "INE198H01019": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
@@ -1417,6 +1416,10 @@
 },
 "JIWANRAM": {
 "t": "2026-12-15T16:12+05:30"
+},
+"KARNIKA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/KARNIKA_27112026181406_NSE_clarification__and_FS.pdf",
+"t": "2026-12-21T18:12+05:30"
 },
 "KCK": {
 "t": "2026-12-15T15:34+05:30"
@@ -1704,10 +1707,6 @@
 "N:HIMALAYANSOLAR": {
 "t": "2026-12-16T10:44+05:30"
 },
-"N:HOMESFYREALTY": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HOMESFY_15122026124345_NSE_Clarification.pdf",
-"t": "2026-12-14T18:10+05:30"
-},
 "N:IDENTICALBRAINSSTUDIOS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/IDENTICAL_17122026182718_NSE_Reply.pdf",
 "t": "2026-12-18T12:44+05:30"
@@ -1743,6 +1742,10 @@
 },
 "N:JIWANRAMSHEODUTTRAIINDUSTRIES": {
 "t": "2026-12-15T16:12+05:30"
+},
+"N:KARNIKAINDUSTRIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/KARNIKA_27112026181406_NSE_clarification__and_FS.pdf",
+"t": "2026-12-21T18:12+05:30"
 },
 "N:KCKINDUSTRIES": {
 "t": "2026-12-15T15:34+05:30"
@@ -1927,9 +1930,6 @@
 },
 "N:PREMIER": {
 "t": "2026-12-15T16:07+05:30"
-},
-"N:PROZONEREALTY": {
-"t": "2026-12-14T18:11+05:30"
 },
 "N:PRUDENTIALSUGARCORPORATION": {
 "t": "2026-12-16T10:45+05:30"
@@ -2163,9 +2163,6 @@
 },
 "PREMIER": {
 "t": "2026-12-15T16:07+05:30"
-},
-"PROZONER": {
-"t": "2026-12-14T18:11+05:30"
 },
 "PRUDMOULI": {
 "t": "2026-12-16T10:45+05:30"
@@ -2470,6 +2467,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.xml": {
+"company": "Mediaone Global Entertainment Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "503685",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-21T18:14+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.xml"
 },
 "NSE-equities-IF-219852": {
 "company": "Prudential Sugar Corporation Limited",
