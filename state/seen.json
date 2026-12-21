@@ -104,6 +104,14 @@
 "pdf": 6,
 "t": "2026-12-21T11:19+05:30"
 },
+"INE366I01010": {
+"d": "2026-12-21",
+"mcap": 5340.8,
+"mid": 1089,
+"n": "VRLLOGISTICS",
+"pdf": 6,
+"t": "2026-12-21T15:52+05:30"
+},
 "INE373A01013": {
 "d": "2026-12-18",
 "mcap": 12955.4,
@@ -207,6 +215,14 @@
 "n": "SHYAMMETALICSANDENERGY",
 "pdf": 6,
 "t": "2026-12-18T10:40+05:30"
+},
+"VRLLOG": {
+"d": "2026-12-21",
+"mcap": 5340.8,
+"mid": 1089,
+"n": "VRLLOGISTICS",
+"pdf": 6,
+"t": "2026-12-21T15:52+05:30"
 }
 },
 "ann": {
@@ -225,8 +241,8 @@
 "ANN-equities-106884589-BLBLIMITED": {
 "t": "2026-12-21T11:13+05:30"
 },
-"ANN-equities-106890996-IL&FSENGG": {
-"t": "2026-12-18T15:50+05:30"
+"ANN-equities-106884842-VRLLOG": {
+"t": "2026-12-21T15:52+05:30"
 },
 "ANN-equities-106891049-CUPID": {
 "t": "2026-12-18T16:24+05:30"
@@ -872,9 +888,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
 "t": "2026-12-18T10:57+05:30"
 },
-"CEREBRAINT": {
-"t": "2026-12-14T15:51+05:30"
-},
 "CHANDAN": {
 "t": "2026-12-16T20:46+05:30"
 },
@@ -945,10 +958,6 @@
 "HALDER": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
 "t": "2026-12-17T17:37+05:30"
-},
-"HGS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HGSN_16122026161827_Letter16122026.pdf",
-"t": "2026-12-14T15:52+05:30"
 },
 "HGSINDIALT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HGSINDIA_14122026124944_NSE_REPLY_14122026.pdf",
@@ -1073,10 +1082,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
 "t": "2026-12-19T18:04+05:30"
 },
-"INE170I01016": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HGSN_16122026161827_Letter16122026.pdf",
-"t": "2026-12-14T15:52+05:30"
-},
 "INE186B01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
 "t": "2026-12-16T17:37+05:30"
@@ -1112,10 +1117,6 @@
 "INE245C01019": {
 "t": "2026-12-15T14:17+05:30"
 },
-"INE255X01014": {
-"pdf": "https://nsearchives.nseindia.in/corporate/MSTCLTD_18122026121321_NSE793.pdf",
-"t": "2026-12-14T15:53+05:30"
-},
 "INE263M01029": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
 "t": "2026-12-21T11:15+05:30"
@@ -1144,9 +1145,6 @@
 "INE342A01018": {
 "t": "2026-12-15T16:07+05:30"
 },
-"INE345B01019": {
-"t": "2026-12-14T15:51+05:30"
-},
 "INE353A01023": {
 "t": "2026-12-15T17:00+05:30"
 },
@@ -1163,6 +1161,10 @@
 "INE365I01012": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NBIFIN_15122026111708_NBI_reply_Dec2026.pdf",
 "t": "2026-12-14T16:45+05:30"
+},
+"INE366I01010": {
+"pdf": "https://nsearchives.nseindia.in/corporate/VRLLOGI_11122026123452_Clarification_with_Outcome11122026.pdf",
+"t": "2026-12-21T15:52+05:30"
 },
 "INE369I01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
@@ -1419,10 +1421,6 @@
 "MRIL": {
 "t": "2026-12-14T16:48+05:30"
 },
-"MSTCLTD": {
-"pdf": "https://nsearchives.nseindia.in/corporate/MSTCLTD_18122026121321_NSE793.pdf",
-"t": "2026-12-14T15:53+05:30"
-},
 "MVELECTRO": {
 "t": "2026-12-15T13:59+05:30"
 },
@@ -1516,9 +1514,6 @@
 "N:CENTURYBUSINESSMEDIA": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
 "t": "2026-12-19T18:04+05:30"
-},
-"N:CEREBRAINTEGRATEDTECHNOLOGIES": {
-"t": "2026-12-14T15:51+05:30"
 },
 "N:CHANDANHEALTHCARE": {
 "t": "2026-12-16T20:46+05:30"
@@ -1616,10 +1611,6 @@
 },
 "N:HIMALAYANSOLAR": {
 "t": "2026-12-16T10:44+05:30"
-},
-"N:HINDUJAGLOBALSOLUTIONS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HGSN_16122026161827_Letter16122026.pdf",
-"t": "2026-12-14T15:52+05:30"
 },
 "N:HINDUSTANCOMPOSITES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
@@ -1767,10 +1758,6 @@
 },
 "N:MOXSHOVERSEASEDUCON": {
 "t": "2026-12-15T15:40+05:30"
-},
-"N:MSTC": {
-"pdf": "https://nsearchives.nseindia.in/corporate/MSTCLTD_18122026121321_NSE793.pdf",
-"t": "2026-12-14T15:53+05:30"
 },
 "N:MVELECTROSYSTEMS": {
 "t": "2026-12-15T13:59+05:30"
@@ -2006,6 +1993,10 @@
 "N:VINODTEXWORLD": {
 "t": "2026-12-14T16:52+05:30"
 },
+"N:VRLLOGISTICS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/VRLLOGI_11122026123452_Clarification_with_Outcome11122026.pdf",
+"t": "2026-12-21T15:52+05:30"
+},
 "N:WATRANARENTALS": {
 "t": "2026-12-15T16:01+05:30"
 },
@@ -2210,6 +2201,10 @@
 "VINOD": {
 "t": "2026-12-14T16:52+05:30"
 },
+"VRLLOG": {
+"pdf": "https://nsearchives.nseindia.in/corporate/VRLLOGI_11122026123452_Clarification_with_Outcome11122026.pdf",
+"t": "2026-12-21T15:52+05:30"
+},
 "WATRANA": {
 "t": "2026-12-15T16:01+05:30"
 },
@@ -2287,6 +2282,10 @@
 "VINEETLAB": {
 "t": "2026-12-21T10:44+05:30",
 "v": 76.0
+},
+"VRLLOG": {
+"t": "2026-12-21T15:52+05:30",
+"v": 5340.8
 }
 },
 "pdfper": {
