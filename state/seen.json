@@ -434,6 +434,10 @@
 "s": "small",
 "t": "2026-12-18T08:05+05:30"
 },
+"BSE-IFOtherthan_545019_2112202618348_IFOtherthan.xml": {
+"s": "dup",
+"t": "2026-12-21T20:39+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-21T19:46+05:30"
@@ -2516,22 +2520,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-IFOtherthan_545019_2112202618348_IFOtherthan.xml": {
-"company": "Baheti Recycling Industries Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "545019",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-21T18:38+05:30",
-"uid": "BSE-IFOtherthan_545019_2112202618348_IFOtherthan.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545019_2112202618348_IFOtherthan.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545019_2112202618348_IFOtherthan.xml"
-},
 "NSE-equities-IF-219852": {
 "company": "Prudential Sugar Corporation Limited",
 "consolidated": false,
@@ -13852,7 +13840,7 @@
 "v": "INE0XFY01011"
 },
 "545019": {
-"t": "2026-12-21T18:51+05:30",
+"t": "2026-12-21T20:39+05:30",
 "v": "INE029Q01017"
 },
 "545021": {
@@ -14178,7 +14166,7 @@
 "v": 15754000
 },
 "INE029Q01017": {
-"t": "2026-12-21T18:51+05:30",
+"t": "2026-12-21T20:39+05:30",
 "v": 10446900
 },
 "INE02AP01013": {
