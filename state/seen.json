@@ -274,6 +274,9 @@
 "ANN-equities-106892273-VINEETLAB": {
 "t": "2026-12-21T10:50+05:30"
 },
+"ANN-equities-106892535-ADL": {
+"t": "2026-12-21T14:52+05:30"
+},
 "ANN-sme-106891775-NRVANDANA": {
 "t": "2026-12-19T13:23+05:30"
 },
@@ -722,6 +725,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
 "t": "2026-12-16T13:08+05:30"
 },
+"ADL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADL_12082026164745_nse_reply.pdf",
+"t": "2026-12-21T14:46+05:30"
+},
 "AMBAAUTO": {
 "t": "2026-12-16T21:34+05:30"
 },
@@ -1031,11 +1038,12 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cdfdd6a-0f9e-4e0f-898f-1a1e2389a430.pdf",
 "t": "2026-12-18T22:24+05:30"
 },
-"INE07RO01027": {
-"t": "2026-12-14T14:52+05:30"
-},
 "INE0ATZ01017": {
 "t": "2026-12-14T16:46+05:30"
+},
+"INE0CHO01012": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADL_12082026164745_nse_reply.pdf",
+"t": "2026-12-21T14:46+05:30"
 },
 "INE0DB001013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3788ed5e-d70c-4d48-ad8e-d9ff436f9e89.pdf",
@@ -1105,9 +1113,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf",
 "t": "2026-12-16T13:08+05:30"
 },
-"INE1B3O01011": {
-"t": "2026-12-14T14:50+05:30"
-},
 "INE215B01022": {
 "t": "2026-12-15T13:56+05:30"
 },
@@ -1143,9 +1148,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
 },
-"INE286H01012": {
-"t": "2026-12-14T14:51+05:30"
-},
 "INE289A01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
 "t": "2026-12-15T17:41+05:30"
@@ -1157,9 +1159,6 @@
 "INE310C01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
 "t": "2026-12-14T17:44+05:30"
-},
-"INE318D01020": {
-"t": "2026-12-14T14:49+05:30"
 },
 "INE318N01011": {
 "c": 1,
@@ -1244,10 +1243,6 @@
 "INE503B01013": {
 "pdf": "https://nsearchives.nseindia.in/corporate/STEELXIND_14122026191058_NSE_Clarification_Letter_on_Financial_Results_09122026.pdf",
 "t": "2026-12-16T10:51+05:30"
-},
-"INE505Y01010": {
-"pdf": "https://nsearchives.nseindia.in/corporate/VINEETLAB_09102026150453_Upload_FF.pdf",
-"t": "2026-12-14T14:50+05:30"
 },
 "INE508K01013": {
 "t": "2026-12-14T14:57+05:30"
@@ -1485,6 +1480,10 @@
 "N:APOLLOHOSPITALSENTERPRISE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
 "t": "2026-12-18T15:14+05:30"
+},
+"N:ARCHIDPLYDECOR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADL_12082026164745_nse_reply.pdf",
+"t": "2026-12-21T14:46+05:30"
 },
 "N:ARMOURSECURITYINDIA": {
 "t": "2026-12-16T20:48+05:30"
@@ -1991,9 +1990,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SUNRESTLIFESCIENCE_15122026165717_Sunrest.pdf",
 "t": "2026-12-16T11:10+05:30"
 },
-"N:SUNSHINEPICTURES": {
-"t": "2026-12-14T14:50+05:30"
-},
 "N:SUPERSPINNINGMILLS": {
 "t": "2026-12-14T14:55+05:30"
 },
@@ -2002,9 +1998,6 @@
 },
 "N:SUPREMEINFRASTRUCTUREINDIA": {
 "t": "2026-12-15T17:08+05:30"
-},
-"N:SUPRIYALIFESCIENCE": {
-"t": "2026-12-14T14:52+05:30"
 },
 "N:TIJARIAPOLYPIPES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
@@ -2039,15 +2032,8 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e4b75e8-2b56-4690-844f-68f93439aa4f.pdf",
 "t": "2026-12-19T16:58+05:30"
 },
-"N:VINEETLABORATORIES": {
-"pdf": "https://nsearchives.nseindia.in/corporate/VINEETLAB_09102026150453_Upload_FF.pdf",
-"t": "2026-12-14T14:50+05:30"
-},
 "N:VINODTEXWORLD": {
 "t": "2026-12-14T16:52+05:30"
-},
-"N:VISACHROME": {
-"t": "2026-12-14T14:51+05:30"
 },
 "N:WATERWAYSLEISURETOURISM": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
@@ -2055,9 +2041,6 @@
 },
 "N:WATRANARENTALS": {
 "t": "2026-12-15T16:01+05:30"
-},
-"N:ZENITHSTEELPIPESANDINDUSTRIES": {
-"t": "2026-12-14T14:49+05:30"
 },
 "N:ZYDUSLIFESCIENCES": {
 "c": 1,
@@ -2236,9 +2219,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SUNRESTLIFESCIENCE_15122026165717_Sunrest.pdf",
 "t": "2026-12-16T11:10+05:30"
 },
-"SUNSHINE": {
-"t": "2026-12-14T14:50+05:30"
-},
 "SUPERSPIN": {
 "t": "2026-12-14T14:55+05:30"
 },
@@ -2247,9 +2227,6 @@
 },
 "SUPREMEINF": {
 "t": "2026-12-15T17:08+05:30"
-},
-"SUPRIYA": {
-"t": "2026-12-14T14:52+05:30"
 },
 "TFL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
@@ -2267,21 +2244,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
 },
-"VINEETLAB": {
-"pdf": "https://nsearchives.nseindia.in/corporate/VINEETLAB_09102026150453_Upload_FF.pdf",
-"t": "2026-12-14T14:50+05:30"
-},
 "VINOD": {
 "t": "2026-12-14T16:52+05:30"
 },
-"VISACHROME": {
-"t": "2026-12-14T14:51+05:30"
-},
 "WATRANA": {
 "t": "2026-12-15T16:01+05:30"
-},
-"ZENITHSTL": {
-"t": "2026-12-14T14:49+05:30"
 },
 "ZYDUSLIFE": {
 "c": 1,
@@ -2290,6 +2257,10 @@
 }
 },
 "mcap": {
+"ADL": {
+"t": "2026-12-21T14:52+05:30",
+"v": 39.2
+},
 "BELDING": {
 "t": "2026-12-21T11:19+05:30",
 "v": 1087.7
