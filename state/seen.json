@@ -40,6 +40,14 @@
 "pdf": 6,
 "t": "2026-12-17T18:05+05:30"
 },
+"DSSL": {
+"d": "2026-12-21",
+"mcap": 1482.8,
+"mid": 1085,
+"n": "DYNACONSSYSTEMSANDSOLUTIONS",
+"pdf": 6,
+"t": "2026-12-21T10:14+05:30"
+},
 "DVL": {
 "d": "2026-12-17",
 "mcap": 1003.1,
@@ -103,6 +111,14 @@
 "n": "BASFINDIA",
 "pdf": 6,
 "t": "2026-12-18T14:17+05:30"
+},
+"INE417B01040": {
+"d": "2026-12-21",
+"mcap": 1482.8,
+"mid": 1085,
+"n": "DYNACONSSYSTEMSANDSOLUTIONS",
+"pdf": 6,
+"t": "2026-12-21T10:14+05:30"
 },
 "INE477B01010": {
 "d": "2026-12-17",
@@ -238,6 +254,9 @@
 },
 "ANN-equities-106892227-FLAIR": {
 "t": "2026-12-21T09:57+05:30"
+},
+"ANN-equities-106892239-DSSL": {
+"t": "2026-12-21T10:14+05:30"
 },
 "ANN-sme-106890602-MEGAFLEX": {
 "t": "2026-12-18T10:28+05:30"
@@ -901,6 +920,10 @@
 "DIRL": {
 "t": "2026-12-16T21:38+05:30"
 },
+"DSSL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
+"t": "2026-12-21T10:09+05:30"
+},
 "DVL": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/DVL_17122026173856_Revised_Outcome_061126.pdf",
@@ -1211,6 +1234,10 @@
 },
 "INE414G01012": {
 "t": "2026-12-14T11:53+05:30"
+},
+"INE417B01040": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
+"t": "2026-12-21T10:09+05:30"
 },
 "INE417C01014": {
 "t": "2026-12-14T19:37+05:30"
@@ -1610,6 +1637,10 @@
 "N:DIPNAPHARMACHEM": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
 "t": "2026-12-17T19:07+05:30"
+},
+"N:DYNACONSSYSTEMSANDSOLUTIONS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
+"t": "2026-12-21T10:09+05:30"
 },
 "N:ENCODEPACKAGINGINDIA": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
@@ -2438,6 +2469,10 @@
 "BSE:544928": {
 "t": "2026-12-19T18:07+05:30",
 "v": 39.1
+},
+"DSSL": {
+"t": "2026-12-21T10:14+05:30",
+"v": 1482.8
 },
 "FLAIR": {
 "t": "2026-12-21T09:57+05:30",
