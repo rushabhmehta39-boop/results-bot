@@ -385,9 +385,6 @@
 "ANN-sme-106892933-NIRMAN": {
 "t": "2026-12-21T19:04+05:30"
 },
-"BANN-06026ebe-5310-4a7e-8606-4f7ecd0c91ce": {
-"t": "2026-12-18T19:31+05:30"
-},
 "BANN-1af71632-ab7a-4c5e-b908-90468ed022b4": {
 "t": "2026-12-21T16:11+05:30"
 },
@@ -768,6 +765,10 @@
 "NSE-sme-IF-219879": {
 "s": "dup",
 "t": "2026-12-21T18:51+05:30"
+},
+"NSE-sme-IF-219897": {
+"s": "small",
+"t": "2026-12-21T19:34+05:30"
 }
 },
 "first_seen": {
@@ -1473,9 +1474,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/INFOBEAN_09122026195332_Clarification_09122026pdf.pdf",
 "t": "2026-12-21T17:24+05:30"
 },
-"ISHAN": {
-"t": "2026-12-14T19:29+05:30"
-},
 "IWARE": {
 "t": "2026-12-15T17:23+05:30"
 },
@@ -1799,9 +1797,6 @@
 "N:INFOBEANSTECHNOLOGIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/INFOBEAN_09122026195332_Clarification_09122026pdf.pdf",
 "t": "2026-12-21T17:24+05:30"
-},
-"N:ISHANINTERNATIONAL": {
-"t": "2026-12-14T19:29+05:30"
 },
 "N:IWARESUPPLYCHAINSERVICES": {
 "t": "2026-12-15T17:23+05:30"
@@ -2601,22 +2596,6 @@
 "uid": "NSE-equities-IF-219852",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219852_21122026174118_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766946_21122026054118_WEB.xml"
-},
-"NSE-sme-IF-219897": {
-"company": "Nirman Agri Genetics Limited",
-"consolidated": false,
-"filed_at": "2026-12-21T19:18:08+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "NIRMAN",
-"t": "2026-12-21T19:27+05:30",
-"uid": "NSE-sme-IF-219897",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219897_21122026191807_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1767038_21122026071807_WEB.xml"
 }
 },
 "posted": {
@@ -6346,8 +6325,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-19T17:16+05:30",
-"v": "INE0NA301016"
+"t": "2026-12-21T19:34+05:30",
+"v": "INE0OK701014"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -15650,6 +15629,10 @@
 "INE0OFM01015": {
 "t": "2026-11-16T08:27+05:30",
 "v": 86992000
+},
+"INE0OK701014": {
+"t": "2026-12-21T19:34+05:30",
+"v": 8009700
 },
 "INE0OLS01010": {
 "t": "2026-11-11T16:58+05:30",
