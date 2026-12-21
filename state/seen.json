@@ -728,9 +728,17 @@
 "NSE-sme-IF-219668": {
 "s": "small",
 "t": "2026-12-19T17:16+05:30"
+},
+"NSE-sme-IF-219851": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-21T17:45+05:30"
 }
 },
 "first_seen": {
+"BSE|500342|2026-09-30": {
+"t": "2026-12-21T17:45+05:30"
+},
 "BSE|507984|2026-09-30": {
 "t": "2026-12-19T22:19+05:30"
 },
@@ -755,6 +763,9 @@
 "BSE|544171|2026-09-30": {
 "t": "2026-12-18T19:55+05:30"
 },
+"NSE SME|ANONDITA|2026-09-30": {
+"t": "2026-12-21T17:45+05:30"
+},
 "NSE SME|RBMINFRA|2026-09-30": {
 "t": "2026-12-19T17:15+05:30"
 },
@@ -772,6 +783,9 @@
 },
 "NSE|NAGAFERT|2026-09-30": {
 "t": "2026-12-19T17:27+05:30"
+},
+"NSE|PRUDMOULI|2026-09-30": {
+"t": "2026-12-21T17:45+05:30"
 },
 "NSE|VIVIANA|2026-09-30": {
 "t": "2026-12-18T22:54+05:30"
@@ -873,11 +887,6 @@
 "BSE:530927": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95a80130-9a00-4e31-a913-6bfe61349583.pdf",
 "t": "2026-12-21T17:15+05:30"
-},
-"BSE:531497": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/afb854c9-67cb-4fad-a076-164219b2a364.pdf",
-"t": "2026-12-14T17:43+05:30"
 },
 "BSE:531867": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67907336-6b36-42c4-82af-e83eb1445495.pdf",
@@ -985,10 +994,6 @@
 "CUDML": {
 "t": "2026-12-16T20:45+05:30"
 },
-"DBREALTY": {
-"pdf": "https://nsearchives.nseindia.in/corporate/DBR_17122026174619_Clarification_Letter__NSE.pdf",
-"t": "2026-12-14T17:43+05:30"
-},
 "DHANSA": {
 "t": "2026-12-16T20:45+05:30"
 },
@@ -998,11 +1003,6 @@
 "DSSL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
 "t": "2026-12-21T10:09+05:30"
-},
-"DVL": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/DVL_17122026173856_Revised_Outcome_061126.pdf",
-"t": "2026-12-14T17:42+05:30"
 },
 "EIFFL": {
 "t": "2026-12-14T19:36+05:30"
@@ -1044,10 +1044,6 @@
 },
 "HIMALAYAN": {
 "t": "2026-12-16T10:44+05:30"
-},
-"HINDCOMPOS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
-"t": "2026-12-14T17:44+05:30"
 },
 "HOMESFY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HOMESFY_15122026124345_NSE_Clarification.pdf",
@@ -1206,10 +1202,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/37f51af6-c284-4e11-9914-b93e9f60a81f.pdf",
 "t": "2026-12-17T20:55+05:30"
 },
-"INE310C01011": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
-"t": "2026-12-14T17:44+05:30"
-},
 "INE317F01027": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NESCO_07122026184818_Reply.pdf",
 "t": "2026-12-21T17:26+05:30"
@@ -1282,11 +1274,6 @@
 },
 "INE463301015": {
 "t": "2026-12-16T10:45+05:30"
-},
-"INE477B01010": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/DVL_17122026173856_Revised_Outcome_061126.pdf",
-"t": "2026-12-14T17:42+05:30"
 },
 "INE489H01012": {
 "t": "2026-12-15T17:25+05:30"
@@ -1368,10 +1355,6 @@
 "INE874H01015": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
 "t": "2026-12-18T10:57+05:30"
-},
-"INE879I01012": {
-"pdf": "https://nsearchives.nseindia.in/corporate/DBR_17122026174619_Clarification_Letter__NSE.pdf",
-"t": "2026-12-14T17:43+05:30"
 },
 "INE882D01025": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bb24c5b-7470-4159-92bb-4f528b1ed1b1.pdf",
@@ -1634,11 +1617,6 @@
 "N:DHANUKAINFRAREALTY": {
 "t": "2026-12-16T21:38+05:30"
 },
-"N:DHUNSERIVENTURES": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/DVL_17122026173856_Revised_Outcome_061126.pdf",
-"t": "2026-12-14T17:42+05:30"
-},
 "N:DIPNAPHARMACHEM": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
 "t": "2026-12-17T19:07+05:30"
@@ -1708,10 +1686,6 @@
 },
 "N:HIMALAYANSOLAR": {
 "t": "2026-12-16T10:44+05:30"
-},
-"N:HINDUSTANCOMPOSITES": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf",
-"t": "2026-12-14T17:44+05:30"
 },
 "N:HOMESFYREALTY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HOMESFY_15122026124345_NSE_Clarification.pdf",
@@ -2063,10 +2037,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
 },
-"N:VALORESTATE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/DBR_17122026174619_Clarification_Letter__NSE.pdf",
-"t": "2026-12-14T17:43+05:30"
-},
 "N:VASUDHAGAMAENTERPRISES": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e4b75e8-2b56-4690-844f-68f93439aa4f.pdf",
@@ -2404,7 +2374,56 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.xml": {
+"company": "Prudential Sugar Corporation Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "500342",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-21T17:45+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.xml"
+},
+"NSE-equities-IF-219852": {
+"company": "Prudential Sugar Corporation Limited",
+"consolidated": false,
+"filed_at": "2026-12-21T17:41:19+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "PRUDMOULI",
+"t": "2026-12-21T17:45+05:30",
+"uid": "NSE-equities-IF-219852",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219852_21122026174118_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766946_21122026054118_WEB.xml"
+},
+"NSE-sme-IF-219851": {
+"company": "Anondita Medicare Limited",
+"consolidated": true,
+"filed_at": "2026-12-21T17:40:52+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "ANONDITA",
+"t": "2026-12-21T17:45+05:30",
+"uid": "NSE-sme-IF-219851",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219851_21122026174051_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1766945_21122026054050_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
