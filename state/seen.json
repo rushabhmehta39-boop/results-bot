@@ -64,14 +64,6 @@
 "pdf": 6,
 "t": "2026-12-21T17:34+05:30"
 },
-"DBREALTY": {
-"d": "2026-12-17",
-"mcap": 4200.4,
-"mid": 1068,
-"n": "VALORESTATE",
-"pdf": 6,
-"t": "2026-12-17T18:05+05:30"
-},
 "DSSL": {
 "d": "2026-12-21",
 "mcap": 1482.8,
@@ -79,14 +71,6 @@
 "n": "DYNACONSSYSTEMSANDSOLUTIONS",
 "pdf": 6,
 "t": "2026-12-21T10:14+05:30"
-},
-"DVL": {
-"d": "2026-12-17",
-"mcap": 1003.1,
-"mid": 1069,
-"n": "DHUNSERIVENTURES",
-"pdf": 6,
-"t": "2026-12-17T18:05+05:30"
 },
 "FLAIR": {
 "d": "2026-12-21",
@@ -160,14 +144,6 @@
 "pdf": 6,
 "t": "2026-12-21T10:14+05:30"
 },
-"INE477B01010": {
-"d": "2026-12-17",
-"mcap": 1003.1,
-"mid": 1069,
-"n": "DHUNSERIVENTURES",
-"pdf": 6,
-"t": "2026-12-17T18:05+05:30"
-},
 "INE500L01026": {
 "d": "2026-12-18",
 "mcap": 1772.5,
@@ -215,14 +191,6 @@
 "n": "SHYAMMETALICSANDENERGY",
 "pdf": 6,
 "t": "2026-12-18T10:40+05:30"
-},
-"INE879I01012": {
-"d": "2026-12-17",
-"mcap": 4200.4,
-"mid": 1068,
-"n": "VALORESTATE",
-"pdf": 6,
-"t": "2026-12-17T18:05+05:30"
 },
 "INE894V01022": {
 "d": "2026-12-21",
@@ -397,6 +365,9 @@
 },
 "BANN-1af71632-ab7a-4c5e-b908-90468ed022b4": {
 "t": "2026-12-21T16:11+05:30"
+},
+"BANN-4c5514f4-4e1d-4cad-baba-8bd7ca2737ca": {
+"t": "2026-12-21T18:09+05:30"
 },
 "BANN-50654c87-cce5-4c9b-8fef-9dc753c3db80": {
 "t": "2026-12-19T08:02+05:30"
@@ -867,6 +838,10 @@
 "BLBLIMITED": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
+},
+"BSE:503685": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9884dfbc-acbd-4266-ac77-afff66a1cedb.pdf",
+"t": "2026-12-21T18:05+05:30"
 },
 "BSE:503823": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a02b2722-eb37-451c-9c42-4a23901826e5.pdf",
@@ -1843,6 +1818,10 @@
 "N:MAYASHEELVENTURES": {
 "t": "2026-12-16T10:42+05:30"
 },
+"N:MEDIAONEGLOBALENTERTAINMENT": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9884dfbc-acbd-4266-ac77-afff66a1cedb.pdf",
+"t": "2026-12-21T18:05+05:30"
+},
 "N:MERCURYEVTECH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
 "t": "2026-12-16T10:59+05:30"
@@ -2341,6 +2320,10 @@
 "t": "2026-12-21T11:13+05:30",
 "v": 69.8
 },
+"BSE:503685": {
+"t": "2026-12-21T18:09+05:30",
+"v": 20.5
+},
 "BSE:503823": {
 "t": "2026-12-21T15:05+05:30",
 "v": 2.1
@@ -2352,10 +2335,6 @@
 "BSE:530927": {
 "t": "2026-12-21T17:16+05:30",
 "v": 1057.3
-},
-"BSE:544928": {
-"t": "2026-12-19T18:07+05:30",
-"v": 39.1
 },
 "BSE:545019": {
 "t": "2026-12-21T16:11+05:30",
