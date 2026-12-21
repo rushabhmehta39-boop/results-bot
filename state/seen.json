@@ -80,14 +80,6 @@
 "pdf": 6,
 "t": "2026-12-21T09:57+05:30"
 },
-"INE088F01024": {
-"d": "2026-12-17",
-"mcap": 16003.6,
-"mid": 1064,
-"n": "PARADEEPPHOSPHATES",
-"pdf": 6,
-"t": "2026-12-17T15:03+05:30"
-},
 "INE255X01014": {
 "d": "2026-12-18",
 "mcap": 4453.1,
@@ -191,14 +183,6 @@
 "n": "MSTC",
 "pdf": 6,
 "t": "2026-12-18T14:11+05:30"
-},
-"PARADEEP": {
-"d": "2026-12-17",
-"mcap": 16003.6,
-"mid": 1064,
-"n": "PARADEEPPHOSPHATES",
-"pdf": 6,
-"t": "2026-12-17T15:03+05:30"
 },
 "RUSTOMJEE": {
 "d": "2026-12-21",
@@ -315,6 +299,9 @@
 },
 "BANN-77bec970-11fa-49e8-bf0d-6a8e12bcd64e": {
 "t": "2026-12-19T16:58+05:30"
+},
+"BANN-7c8bb1e5-bb70-44e2-8f72-51bd3e6ca167": {
+"t": "2026-12-21T15:05+05:30"
 },
 "BANN-c358994d-2c60-4cb0-b836-dc025b342a20": {
 "t": "2026-12-19T16:58+05:30"
@@ -768,6 +755,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
 },
+"BSE:503823": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a02b2722-eb37-451c-9c42-4a23901826e5.pdf",
+"t": "2026-12-21T15:03+05:30"
+},
 "BSE:507984": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb8fbd4-21be-4082-8386-fe1a297a14f9.pdf",
@@ -899,10 +890,6 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
 "t": "2026-12-17T10:10+05:30"
-},
-"CORDELIA": {
-"pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
-"t": "2026-12-14T15:00+05:30"
 },
 "CRAYONS": {
 "t": "2026-12-16T21:32+05:30"
@@ -1051,10 +1038,6 @@
 },
 "INE0J1N01028": {
 "t": "2026-12-15T15:06+05:30"
-},
-"INE0LZF01013": {
-"pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
-"t": "2026-12-14T15:00+05:30"
 },
 "INE0MC401013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
@@ -1222,7 +1205,7 @@
 },
 "INE454M01024": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_19122026160532_Disclosure.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
 "t": "2026-12-19T16:10+05:30"
 },
 "INE463301015": {
@@ -1522,6 +1505,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
 "t": "2026-12-16T15:05+05:30"
 },
+"N:BIRLATRANSASIACARPETS": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a02b2722-eb37-451c-9c42-4a23901826e5.pdf",
+"t": "2026-12-21T15:03+05:30"
+},
 "N:BLB": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
@@ -1797,7 +1784,7 @@
 },
 "N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_19122026160532_Disclosure.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
 "t": "2026-12-19T16:10+05:30"
 },
 "N:NAHARINDUSTRIALENTERPRISES": {
@@ -2024,10 +2011,6 @@
 },
 "N:VINODTEXWORLD": {
 "t": "2026-12-14T16:52+05:30"
-},
-"N:WATERWAYSLEISURETOURISM": {
-"pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
-"t": "2026-12-14T15:00+05:30"
 },
 "N:WATRANARENTALS": {
 "t": "2026-12-15T16:01+05:30"
@@ -2257,6 +2240,10 @@
 "BLBLIMITED": {
 "t": "2026-12-21T11:13+05:30",
 "v": 69.8
+},
+"BSE:503823": {
+"t": "2026-12-21T15:05+05:30",
+"v": 2.1
 },
 "BSE:514386": {
 "t": "2026-12-19T18:55+05:30",
