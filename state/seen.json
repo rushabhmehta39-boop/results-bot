@@ -438,6 +438,10 @@
 "s": "small",
 "t": "2026-12-21T19:46+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-21T20:15+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_507984_19122026221740_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-21T08:28+05:30"
@@ -1527,10 +1531,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MARUSHIKA_19112026111331_NSE_query_reply_revised_final_Signed.pdf",
 "t": "2026-12-21T17:06+05:30"
 },
-"MASON": {
-"pdf": "https://nsearchives.nseindia.in/corporate/MASON_14122026200830_Outcome_Board_Meeting_Annexures_signed.pdf",
-"t": "2026-12-14T20:14+05:30"
-},
 "MAXENGS": {
 "t": "2026-12-15T16:00+05:30"
 },
@@ -1865,10 +1865,6 @@
 "N:MARUSHIKATECHNOLOGY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MARUSHIKA_19112026111331_NSE_query_reply_revised_final_Signed.pdf",
 "t": "2026-12-21T17:06+05:30"
-},
-"N:MASONINFRATECH": {
-"pdf": "https://nsearchives.nseindia.in/corporate/MASON_14122026200830_Outcome_Board_Meeting_Annexures_signed.pdf",
-"t": "2026-12-14T20:14+05:30"
 },
 "N:MATRIXGEOSOLUTIONS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MATRIXGEO_17122026154820_NSE_Reply.pdf",
@@ -2531,22 +2527,6 @@
 "uid": "BSE-IFOtherthan_545019_2112202618348_IFOtherthan.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545019_2112202618348_IFOtherthan.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545019_2112202618348_IFOtherthan.xml"
-},
-"BSE-Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.xml": {
-"company": "Mediaone Global Entertainment Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "503685",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-21T18:14+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_503685_2112202618736_IFIndAs.xml"
 },
 "NSE-equities-IF-219852": {
 "company": "Prudential Sugar Corporation Limited",
@@ -6762,6 +6742,10 @@
 "503675": {
 "t": "2026-11-14T19:45+05:30",
 "v": "INE786K01023"
+},
+"503685": {
+"t": "2026-12-21T20:15+05:30",
+"v": "INE828I01019"
 },
 "503696": {
 "t": "2026-11-12T22:06+05:30",
@@ -22068,6 +22052,10 @@
 "INE827D01020": {
 "t": "2026-11-13T08:06+05:30",
 "v": 9000000
+},
+"INE828I01019": {
+"t": "2026-12-21T20:15+05:30",
+"v": 14720000
 },
 "INE829A01014": {
 "t": "2026-11-14T21:50+05:30",
