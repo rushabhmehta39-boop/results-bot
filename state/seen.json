@@ -241,9 +241,6 @@
 "ANN-equities-106884589-BLBLIMITED": {
 "t": "2026-12-21T11:13+05:30"
 },
-"ANN-equities-106890926-UNIVAFOODS": {
-"t": "2026-12-18T14:46+05:30"
-},
 "ANN-equities-106890958-APOLLOHOSP": {
 "t": "2026-12-18T15:15+05:30"
 },
@@ -291,6 +288,12 @@
 },
 "ANN-sme-106892520-KKVAPOW": {
 "t": "2026-12-21T14:27+05:30"
+},
+"ANN-sme-106892530-SABAR": {
+"t": "2026-12-21T14:46+05:30"
+},
+"ANN-sme-106892532-MARC": {
+"t": "2026-12-21T14:46+05:30"
 },
 "BANN-06026ebe-5310-4a7e-8606-4f7ecd0c91ce": {
 "t": "2026-12-18T19:31+05:30"
@@ -1083,9 +1086,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
 "t": "2026-12-17T17:37+05:30"
 },
-"INE141D01018": {
-"t": "2026-12-14T14:44+05:30"
-},
 "INE16VF01010": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
 "t": "2026-12-19T18:04+05:30"
@@ -1093,9 +1093,6 @@
 "INE170I01016": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HGSN_16122026161827_Letter16122026.pdf",
 "t": "2026-12-14T15:52+05:30"
-},
-"INE183H01011": {
-"t": "2026-12-14T14:43+05:30"
 },
 "INE186B01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
@@ -1196,9 +1193,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
 "t": "2026-12-18T15:49+05:30"
 },
-"INE370E01029": {
-"t": "2026-12-14T14:45+05:30"
-},
 "INE373A01013": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
@@ -1216,9 +1210,6 @@
 "INE417C01014": {
 "t": "2026-12-14T19:37+05:30"
 },
-"INE430N01014": {
-"t": "2026-12-14T14:44+05:30"
-},
 "INE437A01016": {
 "pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
 "t": "2026-12-18T15:14+05:30"
@@ -1232,7 +1223,7 @@
 },
 "INE454M01024": {
 "c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_19122026160532_Disclosure.pdf",
 "t": "2026-12-19T16:10+05:30"
 },
 "INE463301015": {
@@ -1275,9 +1266,6 @@
 },
 "INE550H01011": {
 "t": "2026-12-15T17:08+05:30"
-},
-"INE573R01012": {
-"t": "2026-12-14T14:42+05:30"
 },
 "INE587D01012": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
@@ -1326,9 +1314,6 @@
 },
 "INE854S01022": {
 "t": "2026-12-16T09:59+05:30"
-},
-"INE855C01015": {
-"t": "2026-12-14T14:41+05:30"
 },
 "INE874H01015": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
@@ -1422,6 +1407,10 @@
 },
 "MANILAM": {
 "t": "2026-12-15T16:11+05:30"
+},
+"MARC": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MARC_27102026163519_FINAL_CLARIFICATION.pdf",
+"t": "2026-12-21T14:43+05:30"
 },
 "MASON": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MASON_14122026200830_Outcome_Board_Meeting_Annexures_signed.pdf",
@@ -1759,6 +1748,10 @@
 "N:MANILAMINDUSTRIESINDIA": {
 "t": "2026-12-15T16:11+05:30"
 },
+"N:MARCTECHNOCRATS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MARC_27102026163519_FINAL_CLARIFICATION.pdf",
+"t": "2026-12-21T14:43+05:30"
+},
 "N:MASONINFRATECH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MASON_14122026200830_Outcome_Board_Meeting_Annexures_signed.pdf",
 "t": "2026-12-14T20:14+05:30"
@@ -1810,7 +1803,7 @@
 },
 "N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
 "c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_19122026160532_Disclosure.pdf",
 "t": "2026-12-19T16:10+05:30"
 },
 "N:NAHARINDUSTRIALENTERPRISES": {
@@ -1917,15 +1910,16 @@
 "N:ROXHITECH": {
 "t": "2026-12-15T15:16+05:30"
 },
+"N:SABARFLEXINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SABAR_03122026143727_Clarifiaction_Signed.pdf",
+"t": "2026-12-21T14:40+05:30"
+},
 "N:SADHAVSHIPPING": {
 "t": "2026-12-14T16:37+05:30"
 },
 "N:SATECHSOFTWAREINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SATECH_11122026144135_Reply_to_Clarification-_Financial_Results.pdf",
 "t": "2026-12-18T11:11+05:30"
-},
-"N:SEYAINDUSTRIES": {
-"t": "2026-12-14T14:42+05:30"
 },
 "N:SHAYONAENGINEERING": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
@@ -2012,9 +2006,6 @@
 "N:SUPRIYALIFESCIENCE": {
 "t": "2026-12-14T14:52+05:30"
 },
-"N:TAMILNADUTELECOMMUNICATION": {
-"t": "2026-12-14T14:44+05:30"
-},
 "N:TIJARIAPOLYPIPES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
 "t": "2026-12-21T11:09+05:30"
@@ -2058,24 +2049,12 @@
 "N:VISACHROME": {
 "t": "2026-12-14T14:51+05:30"
 },
-"N:VISAGARPOLYTEX": {
-"t": "2026-12-14T14:45+05:30"
-},
-"N:VISHWARAJSUGARINDUSTRIES": {
-"t": "2026-12-14T14:44+05:30"
-},
 "N:WATERWAYSLEISURETOURISM": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf",
 "t": "2026-12-14T15:00+05:30"
 },
 "N:WATRANARENTALS": {
 "t": "2026-12-15T16:01+05:30"
-},
-"N:WEBSOLENERGYSYSTEM": {
-"t": "2026-12-14T14:41+05:30"
-},
-"N:XLENERGY": {
-"t": "2026-12-14T14:43+05:30"
 },
 "N:ZENITHSTEELPIPESANDINDUSTRIES": {
 "t": "2026-12-14T14:49+05:30"
@@ -2193,15 +2172,16 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
 "t": "2026-12-21T11:15+05:30"
 },
+"SABAR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SABAR_03122026143727_Clarifiaction_Signed.pdf",
+"t": "2026-12-21T14:40+05:30"
+},
 "SADHAV": {
 "t": "2026-12-14T16:37+05:30"
 },
 "SATECH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SATECH_11122026144135_Reply_to_Clarification-_Financial_Results.pdf",
 "t": "2026-12-18T11:11+05:30"
-},
-"SEYAIND": {
-"t": "2026-12-14T14:42+05:30"
 },
 "SHIVASHRIT": {
 "t": "2026-12-16T10:43+05:30"
@@ -2279,9 +2259,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
 "t": "2026-12-21T11:09+05:30"
 },
-"TNTELE": {
-"t": "2026-12-14T14:44+05:30"
-},
 "TRANSWIND": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TRANSWIND_17122026161844_Clarification_2.pdf",
 "t": "2026-12-18T10:50+05:30"
@@ -2300,20 +2277,8 @@
 "VISACHROME": {
 "t": "2026-12-14T14:51+05:30"
 },
-"VISHWARAJ": {
-"t": "2026-12-14T14:44+05:30"
-},
-"VIVIDHA": {
-"t": "2026-12-14T14:45+05:30"
-},
 "WATRANA": {
 "t": "2026-12-15T16:01+05:30"
-},
-"WEBELSOLAR": {
-"t": "2026-12-14T14:41+05:30"
-},
-"XLENERGY": {
-"t": "2026-12-14T14:43+05:30"
 },
 "ZENITHSTL": {
 "t": "2026-12-14T14:49+05:30"
