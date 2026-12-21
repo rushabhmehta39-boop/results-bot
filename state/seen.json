@@ -80,6 +80,14 @@
 "pdf": 6,
 "t": "2026-12-21T09:57+05:30"
 },
+"GNA": {
+"d": "2026-12-21",
+"mcap": 2055.1,
+"mid": 1097,
+"n": "GNAAXLES",
+"pdf": 6,
+"t": "2026-12-21T18:44+05:30"
+},
 "INE00Y201027": {
 "d": "2026-12-21",
 "mcap": 2376.1,
@@ -199,6 +207,14 @@
 "n": "BELRISEINDUSTRIES",
 "pdf": 6,
 "t": "2026-12-21T11:07+05:30"
+},
+"INE934S01014": {
+"d": "2026-12-21",
+"mcap": 2055.1,
+"mid": 1097,
+"n": "GNAAXLES",
+"pdf": 6,
+"t": "2026-12-21T18:44+05:30"
 },
 "INFOBEAN": {
 "d": "2026-12-21",
@@ -335,6 +351,9 @@
 },
 "ANN-equities-106892670-MANBA": {
 "t": "2026-12-21T16:36+05:30"
+},
+"ANN-equities-106892910-GNA": {
+"t": "2026-12-21T18:44+05:30"
 },
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
@@ -1041,6 +1060,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf",
 "t": "2026-12-17T15:52+05:30"
 },
+"GNA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/GNA_21122026141812_NSEREPLYDEC212026.pdf",
+"t": "2026-12-21T18:42+05:30"
+},
 "GREENASIA": {
 "t": "2026-12-15T13:58+05:30"
 },
@@ -1081,9 +1105,6 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
 "t": "2026-12-16T11:09+05:30"
-},
-"INE01II01013": {
-"t": "2026-12-14T18:41+05:30"
 },
 "INE023H01027": {
 "t": "2026-12-15T17:18+05:30"
@@ -1401,6 +1422,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf",
 "t": "2026-12-16T15:42+05:30"
 },
+"INE934S01014": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/GNA_21122026141812_NSEREPLYDEC212026.pdf",
+"t": "2026-12-21T18:42+05:30"
+},
 "INE939X01013": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
 "t": "2026-12-21T16:35+05:30"
@@ -1689,6 +1715,11 @@
 "N:GLOBEINTERNATIONALCARRIERS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf",
 "t": "2026-12-17T15:52+05:30"
+},
+"N:GNAAXLES": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/GNA_21122026141812_NSEREPLYDEC212026.pdf",
+"t": "2026-12-21T18:42+05:30"
 },
 "N:GREENASIAIMPEX": {
 "t": "2026-12-15T13:58+05:30"
@@ -1991,9 +2022,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf",
 "t": "2026-12-16T15:42+05:30"
 },
-"N:SILGORETAIL": {
-"t": "2026-12-14T18:41+05:30"
-},
 "N:SIPINDUSTRIES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
 "t": "2026-12-16T17:37+05:30"
@@ -2222,9 +2250,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf",
 "t": "2026-12-16T15:42+05:30"
 },
-"SILGO": {
-"t": "2026-12-14T18:41+05:30"
-},
 "SPCON": {
 "t": "2026-12-15T17:09+05:30"
 },
@@ -2362,6 +2387,10 @@
 "FLAIR": {
 "t": "2026-12-21T09:57+05:30",
 "v": 2376.1
+},
+"GNA": {
+"t": "2026-12-21T18:44+05:30",
+"v": 2055.1
 },
 "INFOBEAN": {
 "t": "2026-12-21T17:28+05:30",
