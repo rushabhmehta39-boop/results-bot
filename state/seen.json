@@ -377,6 +377,9 @@
 "ANN-equities-106893397-KRISHIVAL": {
 "t": "2026-12-22T10:22+05:30"
 },
+"ANN-equities-106893398-FCSSOFT": {
+"t": "2026-12-22T10:28+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -1116,6 +1119,10 @@
 "ENSER": {
 "t": "2026-12-16T20:47+05:30"
 },
+"FCSSOFT": {
+"pdf": "https://nsearchives.nseindia.in/corporate/FCSSOFT_10122026144155_Clarification_Letter_NSE_10122026_SD_.pdf",
+"t": "2026-12-22T10:24+05:30"
+},
 "FLAIR": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
@@ -1413,6 +1420,10 @@
 "INE506Z01015": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DHRUV_10122026155456_ReplytoNSE.pdf",
 "t": "2026-12-22T10:15+05:30"
+},
+"INE512B01022": {
+"pdf": "https://nsearchives.nseindia.in/corporate/FCSSOFT_10122026144155_Clarification_Letter_NSE_10122026_SD_.pdf",
+"t": "2026-12-22T10:24+05:30"
 },
 "INE522F01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
@@ -1780,6 +1791,10 @@
 },
 "N:ENSERCOMMUNICATIONS": {
 "t": "2026-12-16T20:47+05:30"
+},
+"N:FCSSOFTWARESOLUTIONS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/FCSSOFT_10122026144155_Clarification_Letter_NSE_10122026_SD_.pdf",
+"t": "2026-12-22T10:24+05:30"
 },
 "N:FLAIRWRITINGINDUSTRIES": {
 "c": 1,
@@ -2487,6 +2502,10 @@
 "DSSL": {
 "t": "2026-12-21T10:14+05:30",
 "v": 1482.8
+},
+"FCSSOFT": {
+"t": "2026-12-22T10:28+05:30",
+"v": 215.4
 },
 "FLAIR": {
 "t": "2026-12-21T09:57+05:30",
