@@ -884,10 +884,13 @@
 "s": "small",
 "t": "2026-12-21T19:34+05:30"
 },
+"NSE-sme-IF-219971": {
+"s": "superseded",
+"t": "2026-12-22T13:53+05:30"
+},
 "NSE-sme-IF-219972": {
-"n": 4,
-"s": "retry",
-"t": "2026-12-22T13:47+05:30"
+"s": "small",
+"t": "2026-12-22T13:53+05:30"
 }
 },
 "first_seen": {
@@ -2851,38 +2854,6 @@
 "uid": "NSE-equities-IF-219852",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219852_21122026174118_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766946_21122026054118_WEB.xml"
-},
-"NSE-sme-IF-219971": {
-"company": "Rox Hi Tech Limited",
-"consolidated": false,
-"filed_at": "2026-12-22T13:26:07+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "ROXHITECH",
-"t": "2026-12-22T13:29+05:30",
-"uid": "NSE-sme-IF-219971",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219971_22122026132606_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1767117_22122026012605_WEB.xml"
-},
-"NSE-sme-IF-219972": {
-"company": "Rox Hi Tech Limited",
-"consolidated": true,
-"filed_at": "2026-12-22T13:26:31+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "ROXHITECH",
-"t": "2026-12-22T13:29+05:30",
-"uid": "NSE-sme-IF-219972",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_219972_22122026132630_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1767119_22122026012630_WEB.xml"
 }
 },
 "posted": {
@@ -6623,8 +6594,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-21T19:34+05:30",
-"v": "INE0OK701014"
+"t": "2026-12-22T13:53+05:30",
+"v": "INE0PDJ01013"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -16065,7 +16036,7 @@
 "v": 19915500
 },
 "INE0PDJ01013": {
-"t": "2026-11-13T20:51+05:30",
+"t": "2026-12-22T13:53+05:30",
 "v": 23968600
 },
 "INE0PE401018": {
