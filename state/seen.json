@@ -539,6 +539,10 @@
 "s": "superseded",
 "t": "2026-12-18T15:15+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_543305_2212202619151_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-22T19:23+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_543594_17122026194744_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-17T21:56+05:30"
@@ -2478,22 +2482,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_539291_221220261854_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_539291_221220261854_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_539291_221220261854_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_Ind_As_543305_2212202619151_IFIndAs.xml": {
-"company": "Navoday Enterprises Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "543305",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-22T19:05+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_543305_2212202619151_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543305_2212202619151_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_543305_2212202619151_IFIndAs.xml"
 }
 },
 "posted": {
@@ -12245,7 +12233,7 @@
 "v": "INE810G01011"
 },
 "543305": {
-"t": "2026-11-17T19:36+05:30",
+"t": "2026-12-22T19:23+05:30",
 "v": "INE0DB001013"
 },
 "543309": {
