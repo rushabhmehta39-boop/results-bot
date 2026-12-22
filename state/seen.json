@@ -723,6 +723,10 @@
 "s": "old",
 "t": "2026-12-22T06:23+05:30"
 },
+"NSE-equities-IF-219852": {
+"s": "small",
+"t": "2026-12-22T17:44+05:30"
+},
 "NSE-equities-IF-219879": {
 "s": "posted",
 "t": "2026-12-21T18:51+05:30"
@@ -1371,10 +1375,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
 "t": "2026-12-21T18:52+05:30"
 },
-"INE289A01011": {
-"pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
-"t": "2026-12-15T17:41+05:30"
-},
 "INE2F5H01015": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/37f51af6-c284-4e11-9914-b93e9f60a81f.pdf",
 "t": "2026-12-17T20:55+05:30"
@@ -1929,10 +1929,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
 "t": "2026-12-19T16:10+05:30"
 },
-"N:NAHARINDUSTRIALENTERPRISES": {
-"pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
-"t": "2026-12-15T17:41+05:30"
-},
 "N:NAVODAYENTERPRISES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3788ed5e-d70c-4d48-ad8e-d9ff436f9e89.pdf",
 "t": "2026-12-17T18:44+05:30"
@@ -2116,10 +2112,6 @@
 "NAGAFERT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NAGAFERT_19122026160532_Disclosure.pdf",
 "t": "2026-12-19T16:10+05:30"
-},
-"NAHARINDUS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf",
-"t": "2026-12-15T17:41+05:30"
 },
 "NESCO": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NESCO_07122026184818_Reply.pdf",
@@ -2514,22 +2506,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml"
-},
-"NSE-equities-IF-219852": {
-"company": "Prudential Sugar Corporation Limited",
-"consolidated": false,
-"filed_at": "2026-12-21T17:41:19+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "PRUDMOULI",
-"t": "2026-12-21T17:45+05:30",
-"uid": "NSE-equities-IF-219852",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219852_21122026174118_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766946_21122026054118_WEB.xml"
 }
 },
 "posted": {
@@ -6485,7 +6461,7 @@
 "v": "INE032B01021"
 },
 "500342": {
-"t": "2026-12-21T19:46+05:30",
+"t": "2026-12-22T17:44+05:30",
 "v": "INE024D01016"
 },
 "500346": {
@@ -14143,7 +14119,7 @@
 "v": 194261000
 },
 "INE024D01016": {
-"t": "2026-12-21T19:46+05:30",
+"t": "2026-12-22T17:44+05:30",
 "v": 32252000
 },
 "INE025A01027": {
