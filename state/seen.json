@@ -566,6 +566,10 @@
 "s": "small",
 "t": "2026-12-17T08:05+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml": {
+"s": "superseded",
+"t": "2026-12-22T17:50+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.xml": {
 "s": "dup",
 "t": "2026-12-22T08:25+05:30"
@@ -996,10 +1000,6 @@
 "BSE:511585": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c284c52-51ae-426e-b829-517a3190882b.pdf",
 "t": "2026-12-18T12:05+05:30"
-},
-"BSE:513401": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
-"t": "2026-12-15T17:46+05:30"
 },
 "BSE:514386": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bc65b42b-b392-4d17-8f9d-7325c1603eb6.pdf",
@@ -1472,10 +1472,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
 "t": "2026-12-17T16:32+05:30"
 },
-"INE587D01012": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
-"t": "2026-12-15T17:46+05:30"
-},
 "INE663P01015": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9522137-a04a-4bdf-846d-18b5ecd5d8e9.pdf",
 "t": "2026-12-17T13:21+05:30"
@@ -1656,10 +1652,6 @@
 },
 "N:ARMOURSECURITYINDIA": {
 "t": "2026-12-16T20:48+05:30"
-},
-"N:ASHIANAISPAT": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244f0a87-4943-4af5-a178-f58b69ad5bb0.pdf",
-"t": "2026-12-15T17:46+05:30"
 },
 "N:ASTONEALABS": {
 "c": 1,
@@ -2490,24 +2482,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml": {
-"company": "Orkla India Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "544595",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-22T15:47+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
