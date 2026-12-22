@@ -420,6 +420,9 @@
 "ANN-equities-106893602-SONAMLTD": {
 "t": "2026-12-22T12:14+05:30"
 },
+"ANN-equities-106893930-ORKLAINDIA": {
+"t": "2026-12-22T15:48+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -753,6 +756,14 @@
 "s": "dup",
 "t": "2026-12-22T08:02+05:30"
 },
+"NSE-equities-IF-220088": {
+"s": "superseded",
+"t": "2026-12-22T15:48+05:30"
+},
+"NSE-equities-IF-220097": {
+"s": "posted",
+"t": "2026-12-22T15:48+05:30"
+},
 "NSE-sme-IF-218850": {
 "n": 6,
 "s": "failed",
@@ -888,6 +899,9 @@
 "BSE|543272|2026-09-30": {
 "t": "2026-12-19T15:49+05:30"
 },
+"BSE|544595|2026-09-30": {
+"t": "2026-12-22T15:47+05:30"
+},
 "BSE|545019|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
 },
@@ -918,11 +932,11 @@
 "NSE|BAHETI|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
 },
-"NSE|EASEMYTRIP|2026-09-30": {
-"t": "2026-12-19T15:43+05:30"
-},
 "NSE|NAGAFERT|2026-09-30": {
 "t": "2026-12-19T17:27+05:30"
+},
+"NSE|ORKLAINDIA|2026-09-30": {
+"t": "2026-12-22T15:47+05:30"
 },
 "NSE|PRUDMOULI|2026-09-30": {
 "t": "2026-12-21T17:45+05:30"
@@ -1346,6 +1360,11 @@
 "INE151G01010": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf",
 "t": "2026-12-21T17:15+05:30"
+},
+"INE16NZ01023": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ORKLA2025_22122026152301_SIGNEDFurtherClLetterFin.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/ORKLA2025_22122026152301_SIGNEDFurtherClLetterFin.pdf|C|6",
+"t": "2026-12-22T15:42+05:30"
 },
 "INE16VF01010": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
@@ -2063,6 +2082,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ORCHASP_28092026181807_Upload.pdf",
 "t": "2026-12-21T15:38+05:30"
 },
+"N:ORKLAINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ORKLA2025_22122026152301_SIGNEDFurtherClLetterFin.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/ORKLA2025_22122026152301_SIGNEDFurtherClLetterFin.pdf|C|6",
+"t": "2026-12-22T15:42+05:30"
+},
 "N:PATILAUTOMATION": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PAL_17122026142329_Reply_with_Clarification_Letter_PAL.pdf",
 "t": "2026-12-21T10:48+05:30"
@@ -2278,6 +2302,11 @@
 "ORCHASP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ORCHASP_28092026181807_Upload.pdf",
 "t": "2026-12-21T15:38+05:30"
+},
+"ORKLAINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ORKLA2025_22122026152301_SIGNEDFurtherClLetterFin.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/ORKLA2025_22122026152301_SIGNEDFurtherClLetterFin.pdf|C|6",
+"t": "2026-12-22T15:42+05:30"
 },
 "PATILAUTOM": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PAL_17122026142329_Reply_with_Clarification_Letter_PAL.pdf",
@@ -2655,6 +2684,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml": {
+"company": "Orkla India Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "544595",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-22T15:47+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544595_22122026031104_IFIndAs.xml"
+},
 "NSE-equities-IF-219852": {
 "company": "Prudential Sugar Corporation Limited",
 "consolidated": false,
@@ -4190,6 +4235,13 @@
 "n": "GUJARATINDUSTRIESPOWERCOMPANY",
 "pe": "2026-09-30",
 "t": "2026-11-06T23:15+05:30"
+},
+"INE16NZ01023|2026-09-30|C": {
+"b": "C",
+"mid": 1108,
+"n": "PREV",
+"pe": "2026-09-30",
+"t": "2026-12-22T15:48+05:30"
 },
 "INE170I01016|2026-09-30|C": {
 "b": "C",
@@ -13433,6 +13485,10 @@
 "t": "2026-11-13T17:02+05:30",
 "v": "INE1GUJ01014"
 },
+"544595": {
+"t": "2026-12-22T15:48+05:30",
+"v": "INE16NZ01023"
+},
 "544596": {
 "t": "2026-11-14T19:08+05:30",
 "v": "INE0SVZ01015"
@@ -17390,6 +17446,10 @@
 "INE16J201028": {
 "t": "2026-11-08T01:57+05:30",
 "v": 35344000
+},
+"INE16NZ01023": {
+"t": "2026-12-22T15:48+05:30",
+"v": 136990000
 },
 "INE16VF01010": {
 "t": "2026-11-10T23:49+05:30",
