@@ -515,6 +515,10 @@
 "s": "small",
 "t": "2026-12-17T08:05+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.xml": {
+"s": "dup",
+"t": "2026-12-22T08:25+05:30"
+},
 "BSE-Integrated_Finance_NBFC533398_18122026061728_IFNBFC.xml": {
 "s": "posted",
 "t": "2026-12-18T20:25+05:30"
@@ -2582,22 +2586,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.xml": {
-"company": "Travelstack Tech Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "545051",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-22T06:23+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.xml"
-},
 "NSE-equities-IF-219852": {
 "company": "Prudential Sugar Corporation Limited",
 "consolidated": false,
