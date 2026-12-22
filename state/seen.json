@@ -661,9 +661,25 @@
 "s": "small",
 "t": "2026-12-21T19:04+05:30"
 },
+"NSE-equities-IF-219802": {
+"s": "old",
+"t": "2026-12-22T06:23+05:30"
+},
+"NSE-equities-IF-219803": {
+"s": "old",
+"t": "2026-12-22T06:23+05:30"
+},
+"NSE-equities-IF-219804": {
+"s": "old",
+"t": "2026-12-22T06:23+05:30"
+},
 "NSE-equities-IF-219879": {
 "s": "posted",
 "t": "2026-12-21T18:51+05:30"
+},
+"NSE-equities-IF-219900": {
+"s": "old",
+"t": "2026-12-22T06:23+05:30"
 },
 "NSE-sme-IF-218850": {
 "n": 6,
@@ -795,6 +811,9 @@
 "BSE|545019|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
 },
+"BSE|545051|2026-09-30": {
+"t": "2026-12-22T06:23+05:30"
+},
 "NSE SME|ANONDITA|2026-09-30": {
 "t": "2026-12-21T17:45+05:30"
 },
@@ -824,6 +843,9 @@
 },
 "NSE|PRUDMOULI|2026-09-30": {
 "t": "2026-12-21T17:45+05:30"
+},
+"NSE|TRAVELPLUS|2026-09-30": {
+"t": "2026-12-22T06:23+05:30"
 }
 },
 "fresh": {
@@ -874,7 +896,7 @@
 "t": "2026-12-21T11:17+05:30"
 },
 "BELRISE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
 },
 "BFUTILITIE": {
@@ -1016,6 +1038,10 @@
 "pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf|card|6",
 "t": "2026-12-21T16:08+05:30"
 },
+"BSE:545051": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
+"t": "2026-12-22T00:27+05:30"
+},
 "CANDC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
 "t": "2026-12-18T10:57+05:30"
@@ -1144,6 +1170,10 @@
 "INE075K01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cdfdd6a-0f9e-4e0f-898f-1a1e2389a430.pdf",
 "t": "2026-12-18T22:24+05:30"
+},
+"INE077301021": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026001331_TravelPlus21stDec2026BoardMeetingoutcomequarterlyresults.pdf",
+"t": "2026-12-22T00:19+05:30"
 },
 "INE099D01026": {
 "c": 1,
@@ -1422,7 +1452,7 @@
 "t": "2026-12-18T10:57+05:30"
 },
 "INE894V01022": {
-"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
 },
 "INE900O01014": {
@@ -1631,7 +1661,7 @@
 "t": "2026-12-21T11:17+05:30"
 },
 "N:BELRISEINDUSTRIES": {
-"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
 },
 "N:BFUTILITIES": {
@@ -2096,6 +2126,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TRANSWIND_17122026161844_Clarification_2.pdf",
 "t": "2026-12-18T10:50+05:30"
 },
+"N:TRAVELSTACKTECH": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
+"t": "2026-12-22T00:19+05:30"
+},
 "N:UNISEMAGRITECH": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a58cb7c-86d8-4424-8214-f8a101872ed0.pdf",
 "t": "2026-12-19T16:56+05:30"
@@ -2319,6 +2353,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TRANSWIND_17122026161844_Clarification_2.pdf",
 "t": "2026-12-18T10:50+05:30"
 },
+"TRAVELPLUS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026001331_TravelPlus21stDec2026BoardMeetingoutcomequarterlyresults.pdf",
+"t": "2026-12-22T00:19+05:30"
+},
 "UNIVAFOODS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
@@ -2504,6 +2542,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.xml": {
+"company": "Travelstack Tech Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545051",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-22T06:23+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545051_22122026123404_IFIndAs.xml"
+},
 "NSE-equities-IF-219852": {
 "company": "Prudential Sugar Corporation Limited",
 "consolidated": false,
@@ -2519,6 +2573,22 @@
 "uid": "NSE-equities-IF-219852",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219852_21122026174118_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766946_21122026054118_WEB.xml"
+},
+"NSE-equities-IF-219921": {
+"company": "Travelstack Tech Limited",
+"consolidated": false,
+"filed_at": "2026-12-22T00:33:53+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "TRAVELPLUS",
+"t": "2026-12-22T06:23+05:30",
+"uid": "NSE-equities-IF-219921",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219921_22122026003352_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767080_22122026123351_WEB.xml"
 }
 },
 "posted": {
