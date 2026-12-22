@@ -556,6 +556,10 @@
 "s": "small",
 "t": "2026-12-19T18:01+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_542924_22122026142427_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-22T15:01+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_543270_1912202615636_IFIndAs.xml": {
 "s": "posted",
 "t": "2026-12-19T17:16+05:30"
@@ -2753,22 +2757,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_542924_22122026142427_IFIndAs.xml": {
-"company": "Janus Corporation Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "542924",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-22T14:30+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_542924_22122026142427_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_22122026142427_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_542924_22122026142427_IFIndAs.xml"
-},
 "NSE-equities-IF-219852": {
 "company": "Prudential Sugar Corporation Limited",
 "consolidated": false,
@@ -12432,7 +12420,7 @@
 "v": "INE0BIW01023"
 },
 "542924": {
-"t": "2026-12-07T15:33+05:30",
+"t": "2026-12-22T15:01+05:30",
 "v": "INE04OV01018"
 },
 "542933": {
