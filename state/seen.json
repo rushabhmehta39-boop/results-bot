@@ -355,6 +355,9 @@
 "ANN-equities-106893224-TRAVELPLUS": {
 "t": "2026-12-22T08:02+05:30"
 },
+"ANN-equities-106893394-DHRUV": {
+"t": "2026-12-22T10:16+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -1084,6 +1087,10 @@
 "DHANSA": {
 "t": "2026-12-16T20:45+05:30"
 },
+"DHRUV": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DHRUV_10122026155456_ReplytoNSE.pdf",
+"t": "2026-12-22T10:15+05:30"
+},
 "DIRL": {
 "t": "2026-12-16T21:38+05:30"
 },
@@ -1387,6 +1394,10 @@
 "INE505Y01010": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VINEETLAB_09102026150453_Upload_FF.pdf",
 "t": "2026-12-21T10:43+05:30"
+},
+"INE506Z01015": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DHRUV_10122026155456_ReplytoNSE.pdf",
+"t": "2026-12-22T10:15+05:30"
 },
 "INE522F01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
@@ -1731,6 +1742,10 @@
 },
 "N:DHANUKAINFRAREALTY": {
 "t": "2026-12-16T21:38+05:30"
+},
+"N:DHRUVCONSULTANCYSERVICES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DHRUV_10122026155456_ReplytoNSE.pdf",
+"t": "2026-12-22T10:15+05:30"
 },
 "N:DIPNAPHARMACHEM": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
@@ -2445,6 +2460,10 @@
 "CREDITACC": {
 "t": "2026-12-21T17:34+05:30",
 "v": 14500.0
+},
+"DHRUV": {
+"t": "2026-12-22T10:16+05:30",
+"v": 42.7
 },
 "DSSL": {
 "t": "2026-12-21T10:14+05:30",
