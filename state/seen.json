@@ -352,6 +352,9 @@
 "ANN-equities-106892923-ATLANTAA": {
 "t": "2026-12-21T19:04+05:30"
 },
+"ANN-equities-106893224-TRAVELPLUS": {
+"t": "2026-12-22T08:02+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -391,9 +394,6 @@
 "BANN-4c5514f4-4e1d-4cad-baba-8bd7ca2737ca": {
 "t": "2026-12-21T18:09+05:30"
 },
-"BANN-50654c87-cce5-4c9b-8fef-9dc753c3db80": {
-"t": "2026-12-19T08:02+05:30"
-},
 "BANN-77bec970-11fa-49e8-bf0d-6a8e12bcd64e": {
 "t": "2026-12-19T16:58+05:30"
 },
@@ -402,6 +402,9 @@
 },
 "BANN-a8ebde0e-012c-472f-b750-96c48bee5896": {
 "t": "2026-12-21T17:16+05:30"
+},
+"BANN-bfae4ee2-09ac-49da-bf1f-dd8ac29f0cb8": {
+"t": "2026-12-22T08:02+05:30"
 },
 "BANN-c358994d-2c60-4cb0-b836-dc025b342a20": {
 "t": "2026-12-19T16:58+05:30"
@@ -680,6 +683,10 @@
 "NSE-equities-IF-219900": {
 "s": "old",
 "t": "2026-12-22T06:23+05:30"
+},
+"NSE-equities-IF-219921": {
+"s": "dup",
+"t": "2026-12-22T08:02+05:30"
 },
 "NSE-sme-IF-218850": {
 "n": 6,
@@ -1040,6 +1047,7 @@
 },
 "BSE:545051": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
+"pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:27+05:30"
 },
 "CANDC": {
@@ -1173,6 +1181,7 @@
 },
 "INE077301021": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026001331_TravelPlus21stDec2026BoardMeetingoutcomequarterlyresults.pdf",
+"pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:19+05:30"
 },
 "INE099D01026": {
@@ -2128,6 +2137,7 @@
 },
 "N:TRAVELSTACKTECH": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
+"pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:19+05:30"
 },
 "N:UNISEMAGRITECH": {
@@ -2355,6 +2365,7 @@
 },
 "TRAVELPLUS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026001331_TravelPlus21stDec2026BoardMeetingoutcomequarterlyresults.pdf",
+"pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:19+05:30"
 },
 "UNIVAFOODS": {
@@ -2481,6 +2492,35 @@
 }
 },
 "pdfper": {
+"INE077301021|2026-09-30|S": {
+"p": {
+"2025-07-01_2025-09-30": {
+"depreciation": 1.207,
+"finance": 1.877,
+"other_income": 2.039,
+"pat": 36.927,
+"pbe": -0.479,
+"pbt": -0.479,
+"revenue": 219.508,
+"tax": -37.406,
+"total_expenses": 222.026,
+"total_income": 221.547
+},
+"2026-04-01_2026-06-30": {
+"depreciation": 0.857,
+"finance": 2.485,
+"other_income": 2.719,
+"pat": 2.97,
+"pbe": 2.97,
+"pbt": 2.97,
+"revenue": 233.348,
+"tax": 0.0,
+"total_expenses": 233.097,
+"total_income": 236.067
+}
+},
+"t": "2026-12-22T08:02+05:30"
+},
 "INE524A01029|2026-09-30|C": {
 "p": {
 "2025-07-01_2025-09-30": {
@@ -2573,22 +2613,6 @@
 "uid": "NSE-equities-IF-219852",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219852_21122026174118_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1766946_21122026054118_WEB.xml"
-},
-"NSE-equities-IF-219921": {
-"company": "Travelstack Tech Limited",
-"consolidated": false,
-"filed_at": "2026-12-22T00:33:53+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "TRAVELPLUS",
-"t": "2026-12-22T06:23+05:30",
-"uid": "NSE-equities-IF-219921",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219921_22122026003352_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767080_22122026123351_WEB.xml"
 }
 },
 "posted": {
@@ -3176,6 +3200,17 @@
 "rev": 122.6315,
 "src": "pdf",
 "t": "2026-11-14T19:09+05:30"
+},
+"INE077301021|2026-09-30|S": {
+"b": "S",
+"checked": "ok",
+"mid": 1099,
+"n": "TRAVELSTACKTECH",
+"pat": 5.751,
+"pe": "2026-09-30",
+"rev": 277.285,
+"src": "pdf",
+"t": "2026-12-22T08:02+05:30"
 },
 "INE078V01014|2026-09-30|C": {
 "b": "C",
@@ -13901,6 +13936,10 @@
 "t": "2026-11-26T19:56+05:30",
 "v": "INE1ZSR01011"
 },
+"545051": {
+"t": "2026-12-22T08:02+05:30",
+"v": "INE077301021"
+},
 "570005": {
 "t": "2026-11-14T08:06+05:30",
 "v": "INE224E01036"
@@ -14578,6 +14617,10 @@
 "INE075K01013": {
 "t": "2026-11-26T20:42+05:30",
 "v": 29406400
+},
+"INE077301021": {
+"t": "2026-12-22T08:02+05:30",
+"v": 141690000
 },
 "INE078D01012": {
 "t": "2026-11-14T15:49+05:30",
