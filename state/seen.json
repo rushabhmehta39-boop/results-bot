@@ -420,6 +420,9 @@
 "ANN-equities-106894035-CREATIVEYE": {
 "t": "2026-12-22T16:34+05:30"
 },
+"ANN-equities-106894256-SHAHINVEST": {
+"t": "2026-12-22T18:07+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -464,9 +467,6 @@
 },
 "BANN-ce51e4bc-155b-47b2-ac51-100c24aebd6a": {
 "t": "2026-12-19T18:55+05:30"
-},
-"BANN-e6299c60-41b3-4dc2-9032-da6226eac95a": {
-"t": "2026-12-19T18:07+05:30"
 }
 },
 "filings": {
@@ -877,6 +877,9 @@
 "BSE|507984|2026-09-30": {
 "t": "2026-12-19T22:19+05:30"
 },
+"BSE|539291|2026-06-30": {
+"t": "2026-12-22T18:07+05:30"
+},
 "BSE|542924|2026-09-30": {
 "t": "2026-12-22T14:30+05:30"
 },
@@ -1230,6 +1233,9 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
 "t": "2026-12-16T11:09+05:30"
+},
+"INE029N01014": {
+"t": "2026-12-22T18:05+05:30"
 },
 "INE029Q01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf",
@@ -1985,6 +1991,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SATECH_11122026144135_Reply_to_Clarification-_Financial_Results.pdf",
 "t": "2026-12-18T11:11+05:30"
 },
+"N:SHAHINVESTORSHOME": {
+"t": "2026-12-22T18:05+05:30"
+},
 "N:SHAILYENGINEERINGPLASTICS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf",
 "t": "2026-12-21T17:15+05:30"
@@ -2163,6 +2172,9 @@
 "SATECH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SATECH_11122026144135_Reply_to_Clarification-_Financial_Results.pdf",
 "t": "2026-12-18T11:11+05:30"
+},
+"SHAHINVEST": {
+"t": "2026-12-22T18:05+05:30"
 },
 "SHAILY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf",
@@ -2367,6 +2379,10 @@
 "t": "2026-12-21T11:19+05:30",
 "v": 5244.1
 },
+"SHAHINVEST": {
+"t": "2026-12-22T18:07+05:30",
+"v": 270.4
+},
 "SHANTIGOLD": {
 "t": "2026-12-22T10:40+05:30",
 "v": 1470.7
@@ -2482,7 +2498,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_539291_221220261854_IFIndAs.xml": {
+"company": "Vasudhagama Enterprises Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-06-30",
+"revised": false,
+"scrip": "539291",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-22T18:07+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_539291_221220261854_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_539291_221220261854_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_539291_221220261854_IFIndAs.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
