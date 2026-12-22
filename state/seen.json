@@ -96,6 +96,14 @@
 "pdf": 6,
 "t": "2026-12-21T09:57+05:30"
 },
+"INE06ZD01017": {
+"d": "2026-12-22",
+"mcap": 1470.7,
+"mid": 1102,
+"n": "SHANTIGOLDINTERNATIONAL",
+"pdf": 6,
+"t": "2026-12-22T10:40+05:30"
+},
 "INE0GGO01015": {
 "d": "2026-12-22",
 "mcap": 887.0,
@@ -208,14 +216,6 @@
 "pdf": 6,
 "t": "2026-12-21T17:51+05:30"
 },
-"INE810G01011": {
-"d": "2026-12-18",
-"mcap": 36097.3,
-"mid": 1070,
-"n": "SHYAMMETALICSANDENERGY",
-"pdf": 6,
-"t": "2026-12-18T10:40+05:30"
-},
 "INE894V01022": {
 "d": "2026-12-21",
 "mcap": 26147.0,
@@ -272,6 +272,14 @@
 "pdf": 6,
 "t": "2026-12-21T11:19+05:30"
 },
+"SHANTIGOLD": {
+"d": "2026-12-22",
+"mcap": 1470.7,
+"mid": 1102,
+"n": "SHANTIGOLDINTERNATIONAL",
+"pdf": 6,
+"t": "2026-12-22T10:40+05:30"
+},
 "SHK": {
 "d": "2026-12-18",
 "mcap": 1772.5,
@@ -279,14 +287,6 @@
 "n": "SHKELKARANDCOMPANY",
 "pdf": 6,
 "t": "2026-12-18T18:50+05:30"
-},
-"SHYAMMETL": {
-"d": "2026-12-18",
-"mcap": 36097.3,
-"mid": 1070,
-"n": "SHYAMMETALICSANDENERGY",
-"pdf": 6,
-"t": "2026-12-18T10:40+05:30"
 },
 "TARIL": {
 "d": "2026-12-21",
@@ -398,6 +398,9 @@
 },
 "ANN-equities-106893401-OMNI": {
 "t": "2026-12-22T10:34+05:30"
+},
+"ANN-equities-106893409-SHANTIGOLD": {
+"t": "2026-12-22T10:40+05:30"
 },
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
@@ -1226,6 +1229,11 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/901011ae-2ba7-4654-af3a-532355abaec2.pdf",
 "t": "2026-12-18T17:19+05:30"
+},
+"INE06ZD01017": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/SHANTIGOLD_09122026111707_FS_Clarification_Letter_SGIL.pdf",
+"t": "2026-12-22T10:36+05:30"
 },
 "INE075K01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cdfdd6a-0f9e-4e0f-898f-1a1e2389a430.pdf",
@@ -2131,6 +2139,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf",
 "t": "2026-12-21T17:15+05:30"
 },
+"N:SHANTIGOLDINTERNATIONAL": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/SHANTIGOLD_09122026111707_FS_Clarification_Letter_SGIL.pdf",
+"t": "2026-12-22T10:36+05:30"
+},
 "N:SHAREINDIASECURITIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf",
 "t": "2026-12-21T17:03+05:30"
@@ -2372,6 +2385,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf",
 "t": "2026-12-21T17:15+05:30"
 },
+"SHANTIGOLD": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/SHANTIGOLD_09122026111707_FS_Clarification_Letter_SGIL.pdf",
+"t": "2026-12-22T10:36+05:30"
+},
 "SHAREINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf",
 "t": "2026-12-21T17:03+05:30"
@@ -2569,6 +2587,10 @@
 "RUSTOMJEE": {
 "t": "2026-12-21T11:19+05:30",
 "v": 5244.1
+},
+"SHANTIGOLD": {
+"t": "2026-12-22T10:40+05:30",
+"v": 1470.7
 },
 "TALWALKARS": {
 "t": "2026-12-21T17:51+05:30",
