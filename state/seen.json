@@ -465,6 +465,9 @@
 "ANN-equities-106893594-CESC": {
 "t": "2026-12-22T12:08+05:30"
 },
+"ANN-equities-106893602-SONAMLTD": {
+"t": "2026-12-22T12:14+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -1268,6 +1271,10 @@
 },
 "INE008Z01012": {
 "t": "2026-12-15T16:09+05:30"
+},
+"INE00LM01011": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026162828_sonam_clarification.pdf",
+"t": "2026-12-22T12:12+05:30"
 },
 "INE00Y201027": {
 "c": 1,
@@ -2282,6 +2289,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
 "t": "2026-12-16T17:37+05:30"
 },
+"N:SONAM": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026162828_sonam_clarification.pdf",
+"t": "2026-12-22T12:12+05:30"
+},
 "N:SPECTRAATECHNOLOGYSOLUTIONS": {
 "t": "2026-12-15T17:27+05:30"
 },
@@ -2524,6 +2535,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf",
 "t": "2026-12-16T15:42+05:30"
+},
+"SONAMLTD": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026162828_sonam_clarification.pdf",
+"t": "2026-12-22T12:12+05:30"
 },
 "SPCON": {
 "t": "2026-12-15T17:09+05:30"
