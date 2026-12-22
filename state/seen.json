@@ -420,6 +420,9 @@
 "ANN-equities-106893930-ORKLAINDIA": {
 "t": "2026-12-22T15:48+05:30"
 },
+"ANN-equities-106894035-CREATIVEYE": {
+"t": "2026-12-22T16:34+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -476,9 +479,6 @@
 },
 "BANN-d267f306-f8d4-4059-990c-cc5125e3595a": {
 "t": "2026-12-19T16:58+05:30"
-},
-"BANN-d6a2fc1b-fc43-4d07-9761-773eec43240e": {
-"t": "2026-12-19T16:30+05:30"
 },
 "BANN-e6299c60-41b3-4dc2-9032-da6226eac95a": {
 "t": "2026-12-19T18:07+05:30"
@@ -1154,6 +1154,10 @@
 "CRAYONS": {
 "t": "2026-12-16T21:32+05:30"
 },
+"CREATIVEYE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CREATIVEYE_22122026161327_clarification_letter_cel.pdf",
+"t": "2026-12-22T16:33+05:30"
+},
 "CREDITACC": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
@@ -1374,6 +1378,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
 "t": "2026-12-17T10:10+05:30"
+},
+"INE230B01021": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CREATIVEYE_22122026161327_clarification_letter_cel.pdf",
+"t": "2026-12-22T16:33+05:30"
 },
 "INE239D01028": {
 "pdf": "https://nsearchives.nseindia.in/corporate/OMINFRAL_17122026172901_ilovepdf_merged-5.pdf",
@@ -1793,6 +1801,10 @@
 },
 "N:CRAYONSADVERTISING": {
 "t": "2026-12-16T21:32+05:30"
+},
+"N:CREATIVEEYE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CREATIVEYE_22122026161327_clarification_letter_cel.pdf",
+"t": "2026-12-22T16:33+05:30"
 },
 "N:CREDITACCESSGRAMEEN": {
 "c": 1,
@@ -2440,6 +2452,10 @@
 "COALINDIA": {
 "t": "2026-12-21T17:22+05:30",
 "v": 238805.7
+},
+"CREATIVEYE": {
+"t": "2026-12-22T16:34+05:30",
+"v": 10.2
 },
 "CREDITACC": {
 "t": "2026-12-21T17:34+05:30",
