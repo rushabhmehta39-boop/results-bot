@@ -144,6 +144,14 @@
 "pdf": 6,
 "t": "2026-12-22T10:22+05:30"
 },
+"INE0HLU01028": {
+"d": "2026-12-22",
+"mcap": 1698.6,
+"mid": 1105,
+"n": "ONEMOBIKWIKSYSTEMS",
+"pdf": 6,
+"t": "2026-12-22T10:58+05:30"
+},
 "INE0UH301010": {
 "d": "2026-12-22",
 "mcap": 8074.8,
@@ -279,6 +287,14 @@
 "n": "KRISHIVALFOODS",
 "pdf": 6,
 "t": "2026-12-22T10:22+05:30"
+},
+"MOBIKWIK": {
+"d": "2026-12-22",
+"mcap": 1698.6,
+"mid": 1105,
+"n": "ONEMOBIKWIKSYSTEMS",
+"pdf": 6,
+"t": "2026-12-22T10:58+05:30"
 },
 "MSTCLTD": {
 "d": "2026-12-18",
@@ -439,6 +455,9 @@
 },
 "ANN-equities-106893415-ESDS": {
 "t": "2026-12-22T10:52+05:30"
+},
+"ANN-equities-106893434-MOBIKWIK": {
+"t": "2026-12-22T10:58+05:30"
 },
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
@@ -1317,6 +1336,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/EMPYREAN_10122026133455_Clarification.pdf",
 "t": "2026-12-22T10:21+05:30"
 },
+"INE0HLU01028": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf",
+"t": "2026-12-22T10:53+05:30"
+},
 "INE0J1N01028": {
 "t": "2026-12-15T15:06+05:30"
 },
@@ -1711,6 +1735,11 @@
 "MMEL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MOVINGMEDIA_17122026215034_Letter_NSE.pdf",
 "t": "2026-12-15T16:10+05:30"
+},
+"MOBIKWIK": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf",
+"t": "2026-12-22T10:53+05:30"
 },
 "MONTEIL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/LAL_16122026175614_Coverreply.pdf",
@@ -2143,6 +2172,11 @@
 "N:OMNITECHENGINEERING": {
 "pdf": "https://nsearchives.nseindia.in/corporate/OMNITECHENG_10122026162043_Clarification_on_Financial_Results_Q2-H1_2026-27.pdf",
 "t": "2026-12-22T10:28+05:30"
+},
+"N:ONEMOBIKWIKSYSTEMS": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf",
+"t": "2026-12-22T10:53+05:30"
 },
 "N:OPTIVALUETEKCONSULTING": {
 "pdf": "https://nsearchives.nseindia.in/corporate/OPTIVALUETEK_16122026170547_Clarification_Letter_Final.pdf",
@@ -2648,6 +2682,10 @@
 "MANBA": {
 "t": "2026-12-21T16:36+05:30",
 "v": 653.4
+},
+"MOBIKWIK": {
+"t": "2026-12-22T10:58+05:30",
+"v": 1698.6
 },
 "OMNI": {
 "t": "2026-12-22T10:34+05:30",
