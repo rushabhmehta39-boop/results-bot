@@ -473,6 +473,9 @@
 "ANN-equities-106895294-XLENERGY": {
 "t": "2026-12-23T15:32+05:30"
 },
+"ANN-equities-106895313-UNIINFO": {
+"t": "2026-12-23T15:38+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -1435,6 +1438,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
 "t": "2026-12-19T16:10+05:30"
 },
+"INE481Z01011": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UNIINFO_14122026173137_Clarification_Letter_NSE.pdf",
+"t": "2026-12-23T15:35+05:30"
+},
 "INE486A01013": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CESC_18122026183338_1.pdf",
 "t": "2026-12-22T12:04+05:30"
@@ -2008,6 +2015,10 @@
 "pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:19+05:30"
 },
+"N:UNIINFOTELECOMSERVICES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UNIINFO_14122026173137_Clarification_Letter_NSE.pdf",
+"t": "2026-12-23T15:35+05:30"
+},
 "N:UNISEMAGRITECH": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a58cb7c-86d8-4424-8214-f8a101872ed0.pdf",
 "t": "2026-12-19T16:56+05:30"
@@ -2172,6 +2183,10 @@
 "pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:19+05:30"
 },
+"UNIINFO": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UNIINFO_14122026173137_Clarification_Letter_NSE.pdf",
+"t": "2026-12-23T15:35+05:30"
+},
 "UNIVAFOODS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
@@ -2309,6 +2324,10 @@
 "TARIL": {
 "t": "2026-12-21T17:51+05:30",
 "v": 8418.1
+},
+"UNIINFO": {
+"t": "2026-12-23T15:38+05:30",
+"v": 11.2
 },
 "VRLLOG": {
 "t": "2026-12-21T15:52+05:30",
