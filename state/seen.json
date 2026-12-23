@@ -497,6 +497,9 @@
 "ANN-sme-106895209-SAJHOTELS": {
 "t": "2026-12-23T14:45+05:30"
 },
+"ANN-sme-106895253-C2C": {
+"t": "2026-12-23T15:09+05:30"
+},
 "BANN-1af71632-ab7a-4c5e-b908-90468ed022b4": {
 "t": "2026-12-21T16:11+05:30"
 },
@@ -955,11 +958,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
 },
-"BFUTILITIE": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
-"t": "2026-12-16T15:05+05:30"
-},
 "BLBLIMITED": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
@@ -1095,6 +1093,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
 "pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:27+05:30"
+},
+"C2C": {
+"pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_23122026145320_Updated_financials_Sept_2026_23122024.pdf",
+"t": "2026-12-23T15:03+05:30"
 },
 "CANDC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
@@ -1353,11 +1355,6 @@
 "INE230B01021": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CREATIVEYE_22122026161327_clarification_letter_cel.pdf",
 "t": "2026-12-22T16:33+05:30"
-},
-"INE243D01012": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
-"t": "2026-12-16T15:05+05:30"
 },
 "INE263M01029": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
@@ -1651,11 +1648,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
 },
-"N:BFUTILITIES": {
-"c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
-"t": "2026-12-16T15:05+05:30"
-},
 "N:BIRLATRANSASIACARPETS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a02b2722-eb37-451c-9c42-4a23901826e5.pdf",
 "t": "2026-12-21T15:03+05:30"
@@ -1663,6 +1655,10 @@
 "N:BLB": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
+},
+"N:C2CADVANCEDSYSTEMS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_23122026145320_Updated_financials_Sept_2026_23122024.pdf",
+"t": "2026-12-23T15:03+05:30"
 },
 "N:CANDCCONSTRUCTIONS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
@@ -2191,10 +2187,6 @@
 "BSE:503685": {
 "t": "2026-12-21T18:09+05:30",
 "v": 20.5
-},
-"BSE:503823": {
-"t": "2026-12-21T15:05+05:30",
-"v": 2.1
 },
 "BSE:530927": {
 "t": "2026-12-21T17:16+05:30",
