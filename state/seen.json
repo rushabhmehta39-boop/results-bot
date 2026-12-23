@@ -925,6 +925,9 @@
 "NSE|PRUDMOULI|2026-09-30": {
 "t": "2026-12-21T17:45+05:30"
 },
+"NSE|SWARA|2026-09-30": {
+"t": "2026-12-23T18:36+05:30"
+},
 "NSE|TRAVELPLUS|2026-09-30": {
 "t": "2026-12-22T06:23+05:30"
 }
@@ -2255,10 +2258,6 @@
 "t": "2026-12-23T18:19+05:30",
 "v": 66.0
 },
-"BSE:538610": {
-"t": "2026-12-21T18:32+05:30",
-"v": 18.7
-},
 "CHENNPETRO": {
 "t": "2026-12-23T14:38+05:30",
 "v": 17467.3
@@ -2450,6 +2449,22 @@
 "uid": "NSE-equities-IF-220550",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220550_23122026182328_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767817_23122026062327_WEB.xml"
+},
+"NSE-equities-IF-220556": {
+"company": "Swara Baby Products Limited",
+"consolidated": false,
+"filed_at": "2026-12-23T18:35:29+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "SWARA",
+"t": "2026-12-23T18:36+05:30",
+"uid": "NSE-equities-IF-220556",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220556_23122026183528_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767834_23122026063528_WEB.xml"
 }
 },
 "posted": {
