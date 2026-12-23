@@ -40,6 +40,14 @@
 "pdf": 6,
 "t": "2026-12-21T16:11+05:30"
 },
+"BSE:545050": {
+"d": "2026-12-23",
+"mcap": 6672.0,
+"mid": 1115,
+"n": "INTEGRISMEDTECH",
+"pdf": 6,
+"t": "2026-12-23T19:24+05:30"
+},
 "CHENNPETRO": {
 "d": "2026-12-23",
 "mcap": 17467.3,
@@ -532,6 +540,9 @@
 },
 "BANN-3350c83a-9d45-4cb2-9d14-d0c87c9d2950": {
 "t": "2026-12-21T18:32+05:30"
+},
+"BANN-35901943-3a67-48f1-9a09-0436e5d05c94": {
+"t": "2026-12-23T19:24+05:30"
 },
 "BANN-4c5514f4-4e1d-4cad-baba-8bd7ca2737ca": {
 "t": "2026-12-21T18:09+05:30"
@@ -1097,11 +1108,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/988c7fed-caa9-4ce1-b342-d2a2ab0ed4e4.pdf",
 "t": "2026-12-18T19:28+05:30"
 },
-"BSE:544348": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2fb74541-09aa-4f2c-86d1-319cf9dd2e8b.pdf",
-"t": "2026-12-16T19:20+05:30"
-},
 "BSE:544409": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64582caf-f85d-4a88-8c29-2edfaf580e96.pdf",
@@ -1129,6 +1135,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60355a51-72d0-45d9-a09c-8db047de1256.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T14:14+05:30"
+},
+"BSE:545050": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
+"t": "2026-12-23T19:21+05:30"
 },
 "BSE:545051": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
@@ -1326,11 +1337,6 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/988c7fed-caa9-4ce1-b342-d2a2ab0ed4e4.pdf",
 "t": "2026-12-18T19:28+05:30"
-},
-"INE0RWU01016": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2fb74541-09aa-4f2c-86d1-319cf9dd2e8b.pdf",
-"t": "2026-12-16T19:20+05:30"
 },
 "INE0TG901011": {
 "c": 1,
@@ -1814,11 +1820,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8ed14c0-d9ed-4174-89e9-cd928da7e269.pdf",
 "t": "2026-12-17T16:19+05:30"
 },
-"N:GBLOGISTICSCOMMERCE": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2fb74541-09aa-4f2c-86d1-319cf9dd2e8b.pdf",
-"t": "2026-12-16T19:20+05:30"
-},
 "N:GLOBEINTERNATIONALCARRIERS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf",
 "t": "2026-12-17T15:52+05:30"
@@ -1855,6 +1856,11 @@
 "N:INFOBEANSTECHNOLOGIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/INFOBEAN_09122026195332_Clarification_09122026pdf.pdf",
 "t": "2026-12-21T17:24+05:30"
+},
+"N:INTEGRISMEDTECH": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
+"t": "2026-12-23T19:21+05:30"
 },
 "N:JANUSCORPORATION": {
 "c": 1,
@@ -2272,6 +2278,10 @@
 "BSE:500013": {
 "t": "2026-12-23T18:19+05:30",
 "v": 66.0
+},
+"BSE:545050": {
+"t": "2026-12-23T19:24+05:30",
+"v": 6672.0
 },
 "CHENNPETRO": {
 "t": "2026-12-23T14:38+05:30",
