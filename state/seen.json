@@ -815,6 +815,14 @@
 "s": "posted",
 "t": "2026-12-23T18:43+05:30"
 },
+"NSE-equities-IF-220605": {
+"s": "superseded",
+"t": "2026-12-23T22:17+05:30"
+},
+"NSE-equities-IF-220606": {
+"s": "posted",
+"t": "2026-12-23T22:17+05:30"
+},
 "NSE-sme-IF-219101": {
 "s": "old",
 "t": "2026-12-17T05:25+05:30"
@@ -917,6 +925,9 @@
 "BSE|545046|2026-09-30": {
 "t": "2026-12-23T18:42+05:30"
 },
+"BSE|545050|2026-09-30": {
+"t": "2026-12-23T22:16+05:30"
+},
 "BSE|545051|2026-09-30": {
 "t": "2026-12-22T06:23+05:30"
 },
@@ -946,6 +957,9 @@
 },
 "NSE|BAHETI|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
+},
+"NSE|INTEGRIS|2026-09-30": {
+"t": "2026-12-23T22:16+05:30"
 },
 "NSE|MIRZAINT|2026-09-30": {
 "t": "2026-12-23T17:14+05:30"
@@ -1132,6 +1146,7 @@
 "BSE:545050": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
 "t": "2026-12-23T19:21+05:30"
 },
 "BSE:545051": {
@@ -1261,6 +1276,7 @@
 },
 "INE05GT01023": {
 "pdf": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
 "t": "2026-12-23T19:24+05:30"
 },
 "INE05TO01019": {
@@ -1575,6 +1591,7 @@
 },
 "INTEGRIS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
 "t": "2026-12-23T19:24+05:30"
 },
 "KARNIKA": {
@@ -1813,6 +1830,7 @@
 "N:INTEGRISMEDTECH": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
 "t": "2026-12-23T19:21+05:30"
 },
 "N:JANUSCORPORATION": {
@@ -2408,6 +2426,22 @@
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml"
 },
+"BSE-Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.xml": {
+"company": "Integris Medtech Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545050",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-23T22:16+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.xml"
+},
 "NSE-equities-IF-220550": {
 "company": "Ansal Properties & Infrastructure Limited",
 "consolidated": false,
@@ -2951,6 +2985,13 @@
 "n": "HINDWAREHOMEINNOVATION",
 "pe": "2026-09-30",
 "t": "2026-11-13T20:31+05:30"
+},
+"INE05GT01023|2026-09-30|C": {
+"b": "C",
+"mid": 1116,
+"n": "PREV",
+"pe": "2026-09-30",
+"t": "2026-12-23T22:17+05:30"
 },
 "INE062D01024|2026-09-30|C": {
 "b": "C",
@@ -13788,6 +13829,10 @@
 "t": "2026-12-23T18:42+05:30",
 "v": "INE1CDT01026"
 },
+"545050": {
+"t": "2026-12-23T22:16+05:30",
+"v": "INE05GT01023"
+},
 "545051": {
 "t": "2026-12-22T08:02+05:30",
 "v": "INE077301021"
@@ -14337,6 +14382,10 @@
 "INE05DH01017": {
 "t": "2026-11-18T16:55+05:30",
 "v": 26158300
+},
+"INE05GT01023": {
+"t": "2026-12-23T22:16+05:30",
+"v": 1000000
 },
 "INE05UY01016": {
 "t": "2026-11-13T19:59+05:30",
