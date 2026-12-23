@@ -865,6 +865,9 @@
 }
 },
 "first_seen": {
+"BSE|500013|2026-09-30": {
+"t": "2026-12-23T18:24+05:30"
+},
 "BSE|500342|2026-09-30": {
 "t": "2026-12-21T17:45+05:30"
 },
@@ -903,6 +906,9 @@
 },
 "NSE SME|ROXHITECH|2026-09-30": {
 "t": "2026-12-22T13:29+05:30"
+},
+"NSE|ANSALAPI|2026-09-30": {
+"t": "2026-12-23T18:24+05:30"
 },
 "NSE|ATLANTAA|2026-09-30": {
 "t": "2026-12-21T19:03+05:30"
@@ -2412,7 +2418,40 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml": {
+"company": "Ansal Properties & Infrastructure Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "500013",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-23T18:24+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml"
+},
+"NSE-equities-IF-220550": {
+"company": "Ansal Properties & Infrastructure Limited",
+"consolidated": false,
+"filed_at": "2026-12-23T18:23:29+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "ANSALAPI",
+"t": "2026-12-23T18:24+05:30",
+"uid": "NSE-equities-IF-220550",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220550_23122026182328_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767817_23122026062327_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
