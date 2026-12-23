@@ -562,6 +562,10 @@
 "s": "dup",
 "t": "2026-12-21T20:39+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-23T18:43+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_500342_21122026054130_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-21T19:46+05:30"
@@ -790,6 +794,14 @@
 "s": "small",
 "t": "2026-12-23T17:14+05:30"
 },
+"NSE-equities-IF-220556": {
+"s": "superseded",
+"t": "2026-12-23T18:43+05:30"
+},
+"NSE-equities-IF-220557": {
+"s": "posted",
+"t": "2026-12-23T18:43+05:30"
+},
 "NSE-sme-IF-219101": {
 "s": "old",
 "t": "2026-12-17T05:25+05:30"
@@ -888,6 +900,9 @@
 },
 "BSE|545019|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
+},
+"BSE|545046|2026-09-30": {
+"t": "2026-12-23T18:42+05:30"
 },
 "BSE|545051|2026-09-30": {
 "t": "2026-12-22T06:23+05:30"
@@ -1112,6 +1127,7 @@
 "BSE:545046": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60355a51-72d0-45d9-a09c-8db047de1256.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T14:14+05:30"
 },
 "BSE:545051": {
@@ -1362,6 +1378,7 @@
 "INE1CDT01026": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T13:29+05:30"
 },
 "INE215B01022": {
@@ -2005,6 +2022,7 @@
 "N:SWARABABYPRODUCTS": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60355a51-72d0-45d9-a09c-8db047de1256.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T13:29+05:30"
 },
 "N:SWASTIKPIPE": {
@@ -2180,6 +2198,7 @@
 "SWARA": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf",
+"pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T13:29+05:30"
 },
 "SWASTIK": {
@@ -2418,21 +2437,21 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml": {
-"company": "Ansal Properties & Infrastructure Ltd",
+"BSE-Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml": {
+"company": "Swara Baby Products Ltd",
 "consolidated": false,
 "filed_at": null,
 "index": "bse",
 "isin": null,
 "period_end": "2026-09-30",
 "revised": false,
-"scrip": "500013",
+"scrip": "545046",
 "source": "BSE",
 "symbol": "",
-"t": "2026-12-23T18:24+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml"
+"t": "2026-12-23T18:42+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml"
 },
 "NSE-equities-IF-220550": {
 "company": "Ansal Properties & Infrastructure Limited",
@@ -2449,22 +2468,6 @@
 "uid": "NSE-equities-IF-220550",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220550_23122026182328_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767817_23122026062327_WEB.xml"
-},
-"NSE-equities-IF-220556": {
-"company": "Swara Baby Products Limited",
-"consolidated": false,
-"filed_at": "2026-12-23T18:35:29+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "SWARA",
-"t": "2026-12-23T18:36+05:30",
-"uid": "NSE-equities-IF-220556",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220556_23122026183528_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767834_23122026063528_WEB.xml"
 }
 },
 "posted": {
@@ -4135,6 +4138,13 @@
 "n": "SHREEJISHIPPINGGLOBAL",
 "pe": "2026-09-30",
 "t": "2026-11-14T20:44+05:30"
+},
+"INE1CDT01026|2026-09-30|C": {
+"b": "C",
+"mid": 1114,
+"n": "PREV",
+"pe": "2026-09-30",
+"t": "2026-12-23T18:43+05:30"
 },
 "INE1D0W01018|2026-09-30|C": {
 "b": "C",
@@ -6224,7 +6234,7 @@
 "v": "INE117A01022"
 },
 "500013": {
-"t": "2026-11-19T18:43+05:30",
+"t": "2026-12-23T18:43+05:30",
 "v": "INE436A01026"
 },
 "500016": {
@@ -13803,6 +13813,10 @@
 "t": "2026-11-26T19:56+05:30",
 "v": "INE1ZSR01011"
 },
+"545046": {
+"t": "2026-12-23T18:42+05:30",
+"v": "INE1CDT01026"
+},
 "545051": {
 "t": "2026-12-22T08:02+05:30",
 "v": "INE077301021"
@@ -17541,6 +17555,10 @@
 "t": "2026-11-14T21:49+05:30",
 "v": 12000000
 },
+"INE1CDT01026": {
+"t": "2026-12-23T18:42+05:30",
+"v": 244285000
+},
 "INE1CLW01015": {
 "t": "2026-11-14T22:13+05:30",
 "v": 11407000
@@ -19498,7 +19516,7 @@
 "v": 984328000
 },
 "INE436A01026": {
-"t": "2026-11-19T18:43+05:30",
+"t": "2026-12-23T18:43+05:30",
 "v": 157400000
 },
 "INE437D01010": {
