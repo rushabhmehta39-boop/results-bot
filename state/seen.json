@@ -479,6 +479,9 @@
 "ANN-equities-106895450-BCSSL": {
 "t": "2026-12-23T16:26+05:30"
 },
+"ANN-equities-106895557-MIRZAINT": {
+"t": "2026-12-23T17:14+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -781,6 +784,10 @@
 "s": "posted",
 "t": "2026-12-22T15:48+05:30"
 },
+"NSE-equities-IF-220323": {
+"s": "small",
+"t": "2026-12-23T17:14+05:30"
+},
 "NSE-sme-IF-219101": {
 "s": "old",
 "t": "2026-12-17T05:25+05:30"
@@ -904,6 +911,9 @@
 },
 "NSE|BAHETI|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
+},
+"NSE|MIRZAINT|2026-09-30": {
+"t": "2026-12-23T17:14+05:30"
 },
 "NSE|ORKLAINDIA|2026-09-30": {
 "t": "2026-12-22T15:47+05:30"
@@ -1501,6 +1511,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf",
 "t": "2026-12-21T17:49+05:30"
 },
+"INE771A01026": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MIRZAINT_23122026143132_NSE_Reply_23122026.pdf",
+"t": "2026-12-23T17:12+05:30"
+},
 "INE773I01017": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
 "t": "2026-12-21T17:52+05:30"
@@ -1581,6 +1595,10 @@
 "MARUSHIKA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MARUSHIKA_19112026111331_NSE_query_reply_revised_final_Signed.pdf",
 "t": "2026-12-21T17:06+05:30"
+},
+"MIRZAINT": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MIRZAINT_23122026143132_NSE_Reply_23122026.pdf",
+"t": "2026-12-23T17:12+05:30"
 },
 "MOBIKWIK": {
 "c": 1,
@@ -1867,6 +1885,10 @@
 "N:MEDIAONEGLOBALENTERTAINMENT": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9884dfbc-acbd-4266-ac77-afff66a1cedb.pdf",
 "t": "2026-12-21T18:05+05:30"
+},
+"N:MIRZAINTERNATIONAL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MIRZAINT_23122026143132_NSE_Reply_23122026.pdf",
+"t": "2026-12-23T17:12+05:30"
 },
 "N:MOPSHOPDISTRIBUTION": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/37f51af6-c284-4e11-9914-b93e9f60a81f.pdf",
@@ -2288,6 +2310,10 @@
 "KRISHIVAL": {
 "t": "2026-12-22T10:22+05:30",
 "v": 887.0
+},
+"MIRZAINT": {
+"t": "2026-12-23T17:14+05:30",
+"v": 431.3
 },
 "MOBIKWIK": {
 "t": "2026-12-22T10:58+05:30",
@@ -8875,7 +8901,7 @@
 "v": "INE244C01020"
 },
 "526642": {
-"t": "2026-11-13T21:31+05:30",
+"t": "2026-12-23T17:14+05:30",
 "v": "INE771A01026"
 },
 "526654": {
@@ -21589,7 +21615,7 @@
 "v": 33456400
 },
 "INE771A01026": {
-"t": "2026-11-13T21:31+05:30",
+"t": "2026-12-23T17:14+05:30",
 "v": 138202000
 },
 "INE771E01010": {
