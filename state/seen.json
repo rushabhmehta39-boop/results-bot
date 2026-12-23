@@ -40,6 +40,14 @@
 "pdf": 6,
 "t": "2026-12-21T16:11+05:30"
 },
+"CHENNPETRO": {
+"d": "2026-12-23",
+"mcap": 17467.3,
+"mid": 1112,
+"n": "CHENNAIPETROLEUMCORPORATION",
+"pdf": 6,
+"t": "2026-12-23T14:38+05:30"
+},
 "COALINDIA": {
 "d": "2026-12-21",
 "mcap": 238805.7,
@@ -144,6 +152,14 @@
 "pdf": 6,
 "t": "2026-12-22T10:34+05:30"
 },
+"INE178A01016": {
+"d": "2026-12-23",
+"mcap": 17467.3,
+"mid": 1112,
+"n": "CHENNAIPETROLEUMCORPORATION",
+"pdf": 6,
+"t": "2026-12-23T14:38+05:30"
+},
 "INE1CDT01026": {
 "d": "2026-12-23",
 "mcap": 2720.2,
@@ -199,6 +215,14 @@
 "n": "COALINDIA",
 "pdf": 6,
 "t": "2026-12-21T17:22+05:30"
+},
+"INE560K01014": {
+"d": "2026-12-23",
+"mcap": 1504.9,
+"mid": 1113,
+"n": "PTCINDIAFINANCIALSERVICES",
+"pdf": 6,
+"t": "2026-12-23T14:38+05:30"
 },
 "INE741K01010": {
 "d": "2026-12-21",
@@ -263,6 +287,14 @@
 "n": "OMNITECHENGINEERING",
 "pdf": 6,
 "t": "2026-12-22T10:34+05:30"
+},
+"PFS": {
+"d": "2026-12-23",
+"mcap": 1504.9,
+"mid": 1113,
+"n": "PTCINDIAFINANCIALSERVICES",
+"pdf": 6,
+"t": "2026-12-23T14:38+05:30"
 },
 "RUSTOMJEE": {
 "d": "2026-12-21",
@@ -425,6 +457,18 @@
 },
 "ANN-equities-106895153-SWARA": {
 "t": "2026-12-23T13:30+05:30"
+},
+"ANN-equities-106895197-CHENNPETRO": {
+"t": "2026-12-23T14:38+05:30"
+},
+"ANN-equities-106895199-CINEVISTA": {
+"t": "2026-12-23T14:38+05:30"
+},
+"ANN-equities-106895201-PFS": {
+"t": "2026-12-23T14:38+05:30"
+},
+"ANN-equities-106895204-GRAVITA": {
+"t": "2026-12-23T14:38+05:30"
 },
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
@@ -1060,6 +1104,15 @@
 "CHANDAN": {
 "t": "2026-12-16T20:46+05:30"
 },
+"CHENNPETRO": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CHENNPETRO_05122026102651_NSE_REPLY_-_051226.pdf",
+"t": "2026-12-23T14:30+05:30"
+},
+"CINEVISTA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CINEVISTA_18122026170135_Clarification_09122026_OCR.pdf",
+"t": "2026-12-23T14:33+05:30"
+},
 "CLEAN": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
@@ -1133,6 +1186,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/GNA_21122026141812_NSEREPLYDEC212026.pdf",
 "t": "2026-12-21T18:42+05:30"
 },
+"GRAVITA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf",
+"t": "2026-12-23T14:37+05:30"
+},
 "HALDER": {
 "pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
 "t": "2026-12-17T17:37+05:30"
@@ -1154,12 +1211,20 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
 "t": "2026-12-21T09:57+05:30"
 },
+"INE024L01019": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf",
+"t": "2026-12-23T14:37+05:30"
+},
 "INE029N01014": {
 "t": "2026-12-22T18:05+05:30"
 },
 "INE029Q01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf",
 "t": "2026-12-21T16:08+05:30"
+},
+"INE039B01026": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CINEVISTA_18122026170135_Clarification_09122026_OCR.pdf",
+"t": "2026-12-23T14:33+05:30"
 },
 "INE04OV01018": {
 "c": 1,
@@ -1258,6 +1323,11 @@
 "INE16VF01010": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad923c39-6356-4611-b659-8e752ae0f46e.pdf",
 "t": "2026-12-19T18:04+05:30"
+},
+"INE178A01016": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CHENNPETRO_05122026102651_NSE_REPLY_-_051226.pdf",
+"t": "2026-12-23T14:30+05:30"
 },
 "INE186B01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79a1e361-e205-47e9-a922-6c52d2cb8138.pdf",
@@ -1387,6 +1457,11 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf",
 "t": "2026-12-17T16:32+05:30"
+},
+"INE560K01014": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf",
+"t": "2026-12-23T14:35+05:30"
 },
 "INE663P01015": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9522137-a04a-4bdf-846d-18b5ecd5d8e9.pdf",
@@ -1604,6 +1679,15 @@
 "N:CHANDANHEALTHCARE": {
 "t": "2026-12-16T20:46+05:30"
 },
+"N:CHENNAIPETROLEUMCORPORATION": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/CHENNPETRO_05122026102651_NSE_REPLY_-_051226.pdf",
+"t": "2026-12-23T14:30+05:30"
+},
+"N:CINEVISTA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/CINEVISTA_18122026170135_Clarification_09122026_OCR.pdf",
+"t": "2026-12-23T14:33+05:30"
+},
 "N:CLEANSCIENCEANDTECHNOLOGY": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf",
@@ -1695,6 +1779,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/GNA_21122026141812_NSEREPLYDEC212026.pdf",
 "t": "2026-12-21T18:42+05:30"
+},
+"N:GRAVITAINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf",
+"t": "2026-12-23T14:37+05:30"
 },
 "N:GUJARATCOTEX": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bc65b42b-b392-4d17-8f9d-7325c1603eb6.pdf",
@@ -1812,6 +1900,11 @@
 "N:PHANTOMDIGITALEFFECTS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PHANTOM_17122026004635_Board_Meeting_Outcome.pdf",
 "t": "2026-12-17T00:46+05:30"
+},
+"N:PTCINDIAFINANCIALSERVICES": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf",
+"t": "2026-12-23T14:35+05:30"
 },
 "N:RADIOWALLANETWORK": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RADIOWALLA_09122026152651_Remark_Submission_Final_signed.pdf",
@@ -1961,6 +2054,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PAL_17122026142329_Reply_with_Clarification_Letter_PAL.pdf",
 "t": "2026-12-21T10:48+05:30"
 },
+"PFS": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf",
+"t": "2026-12-23T14:35+05:30"
+},
 "PHANTOMFX": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PHANTOM_17122026004635_Board_Meeting_Outcome.pdf",
 "t": "2026-12-17T00:46+05:30"
@@ -2099,6 +2197,14 @@
 "t": "2026-12-21T16:11+05:30",
 "v": 809.6
 },
+"CHENNPETRO": {
+"t": "2026-12-23T14:38+05:30",
+"v": 17467.3
+},
+"CINEVISTA": {
+"t": "2026-12-23T14:38+05:30",
+"v": 75.4
+},
 "COALINDIA": {
 "t": "2026-12-21T17:22+05:30",
 "v": 238805.7
@@ -2150,6 +2256,10 @@
 "ORCHASP": {
 "t": "2026-12-21T15:41+05:30",
 "v": 56.1
+},
+"PFS": {
+"t": "2026-12-23T14:38+05:30",
+"v": 1504.9
 },
 "SHAHINVEST": {
 "t": "2026-12-22T18:07+05:30",
