@@ -877,6 +877,11 @@
 "s": "superseded",
 "t": "2026-12-24T12:30+05:30"
 },
+"NSE-equities-IF-220996": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-24T17:02+05:30"
+},
 "NSE-sme-IF-219246": {
 "s": "small",
 "t": "2026-12-18T11:10+05:30"
@@ -959,6 +964,9 @@
 "BSE|511122|2026-09-30": {
 "t": "2026-12-24T13:17+05:30"
 },
+"BSE|532795|2025-12-31": {
+"t": "2026-12-24T17:02+05:30"
+},
 "BSE|539291|2026-06-30": {
 "t": "2026-12-22T18:07+05:30"
 },
@@ -1030,6 +1038,9 @@
 },
 "NSE|PRUDMOULI|2026-09-30": {
 "t": "2026-12-21T17:45+05:30"
+},
+"NSE|SITINET|2025-12-31": {
+"t": "2026-12-24T17:02+05:30"
 },
 "NSE|SWARA|2026-09-30": {
 "t": "2026-12-23T18:36+05:30"
@@ -2600,6 +2611,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml": {
+"company": "Siti Networks Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2025-12-31",
+"revised": false,
+"scrip": "532795",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-24T17:02+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml": {
 "company": "Swara Baby Products Ltd",
 "consolidated": false,
@@ -2647,6 +2674,38 @@
 "uid": "NSE-equities-IF-220550",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220550_23122026182328_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767817_23122026062327_WEB.xml"
+},
+"NSE-equities-IF-220996": {
+"company": "Siti Networks Limited",
+"consolidated": true,
+"filed_at": "2026-12-24T16:58:19+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2025-12-31",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "SITINET",
+"t": "2026-12-24T17:02+05:30",
+"uid": "NSE-equities-IF-220996",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220996_24122026165818_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768306_24122026045818_WEB.xml"
+},
+"NSE-equities-IF-220997": {
+"company": "Siti Networks Limited",
+"consolidated": false,
+"filed_at": "2026-12-24T16:58:25+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2025-12-31",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "SITINET",
+"t": "2026-12-24T17:02+05:30",
+"uid": "NSE-equities-IF-220997",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220997_24122026165825_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768307_24122026045824_WEB.xml"
 }
 },
 "posted": {
