@@ -516,6 +516,9 @@
 "ANN-equities-106897245-BLUECHIP": {
 "t": "2026-12-24T16:09+05:30"
 },
+"ANN-equities-106897350-TOLINS": {
+"t": "2026-12-24T16:44+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -1448,6 +1451,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/988c7fed-caa9-4ce1-b342-d2a2ab0ed4e4.pdf",
 "t": "2026-12-18T19:28+05:30"
 },
+"INE0RWQ01014": {
+"pdf": "https://nsearchives.nseindia.in/corporate/tolins_24122026162603_Covering_Letter.pdf",
+"t": "2026-12-24T16:43+05:30"
+},
 "INE0TG901011": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64582caf-f85d-4a88-8c29-2edfaf580e96.pdf",
@@ -2178,6 +2185,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
 "t": "2026-12-21T11:09+05:30"
 },
+"N:TOLINSTYRES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/tolins_24122026162603_Covering_Letter.pdf",
+"t": "2026-12-24T16:43+05:30"
+},
 "N:TRANSFORMERSANDRECTIFIERSINDIA": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf",
@@ -2351,6 +2362,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
 "t": "2026-12-21T11:09+05:30"
 },
+"TOLINS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/tolins_24122026162603_Covering_Letter.pdf",
+"t": "2026-12-24T16:43+05:30"
+},
 "TRANSWIND": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TRANSWIND_17122026161844_Clarification_2.pdf",
 "t": "2026-12-18T10:50+05:30"
@@ -2461,6 +2476,10 @@
 "SWARA": {
 "t": "2026-12-23T13:30+05:30",
 "v": 2720.2
+},
+"TOLINS": {
+"t": "2026-12-24T16:44+05:30",
+"v": 303.5
 },
 "UNIINFO": {
 "t": "2026-12-23T15:38+05:30",
