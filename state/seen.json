@@ -513,6 +513,15 @@
 "ANN-equities-106896676-HEROMOTORS": {
 "t": "2026-12-24T12:30+05:30"
 },
+"ANN-equities-106897120-ALPSINDUS": {
+"t": "2026-12-24T15:34+05:30"
+},
+"ANN-equities-106897124-MANORG": {
+"t": "2026-12-24T15:34+05:30"
+},
+"ANN-equities-106897129-ARENTERP": {
+"t": "2026-12-24T15:34+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -560,6 +569,12 @@
 },
 "ANN-sme-106896681-ECOLINE": {
 "t": "2026-12-24T12:30+05:30"
+},
+"ANN-sme-106897131-DRONE": {
+"t": "2026-12-24T15:34+05:30"
+},
+"ANN-sme-106897136-EMMIL": {
+"t": "2026-12-24T15:34+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -1018,9 +1033,15 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
 "t": "2026-12-21T17:52+05:30"
 },
+"ALPSINDUS": {
+"t": "2026-12-24T15:30+05:30"
+},
 "APOLLOHOSP": {
 "pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
 "t": "2026-12-18T15:14+05:30"
+},
+"ARENTERP": {
+"t": "2026-12-24T15:32+05:30"
 },
 "ATLANTAA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
@@ -1229,12 +1250,18 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/DIAMINES_23122026162807_Reply_NSE_final_23122026_signed.pdf",
 "t": "2026-12-24T12:23+05:30"
 },
+"DRONE": {
+"t": "2026-12-24T15:32+05:30"
+},
 "DSSL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
 "t": "2026-12-21T10:09+05:30"
 },
 "ECOLINE": {
 "t": "2026-12-24T12:27+05:30"
+},
+"EMMIL": {
+"t": "2026-12-24T15:33+05:30"
 },
 "ENCOMPAS": {
 "t": "2026-12-24T12:17+05:30"
@@ -1286,6 +1313,9 @@
 "IL&FSENGG": {
 "pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
 "t": "2026-12-18T15:49+05:30"
+},
+"INE000801014": {
+"t": "2026-12-24T15:32+05:30"
 },
 "INE00LM01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026162828_sonam_clarification.pdf",
@@ -1343,6 +1373,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
 "pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:19+05:30"
+},
+"INE093B01015": {
+"t": "2026-12-24T15:30+05:30"
 },
 "INE099D01026": {
 "c": 1,
@@ -1483,6 +1516,9 @@
 "INE369I01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
 "t": "2026-12-18T15:49+05:30"
+},
+"INE370D01013": {
+"t": "2026-12-24T15:31+05:30"
 },
 "INE373A01013": {
 "c": 1,
@@ -1670,6 +1706,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
 "t": "2026-12-21T16:35+05:30"
 },
+"MANORG": {
+"t": "2026-12-24T15:31+05:30"
+},
 "MARC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MARC_27102026163519_FINAL_CLARIFICATION.pdf",
 "t": "2026-12-21T14:43+05:30"
@@ -1696,6 +1735,9 @@
 "N:ALKALIMETALS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
 "t": "2026-12-21T17:52+05:30"
+},
+"N:ALPSINDUSTRIES": {
+"t": "2026-12-24T15:30+05:30"
 },
 "N:AMIRCHANDJAGDISHKUMAREXPORTS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ACJKEL12_11122026133827_Amir_Chand_Reply_to_NSE_Query_signed.pdf",
@@ -1825,6 +1867,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
 "t": "2026-12-17T19:07+05:30"
 },
+"N:DRONEDESTINATION": {
+"t": "2026-12-24T15:32+05:30"
+},
 "N:DYNACONSSYSTEMSANDSOLUTIONS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
 "t": "2026-12-21T10:09+05:30"
@@ -1838,6 +1883,9 @@
 },
 "N:ENCOMPASSDESIGNINDIA": {
 "t": "2026-12-24T12:17+05:30"
+},
+"N:ENERGYMISSIONMACHINERIESINDIA": {
+"t": "2026-12-24T15:33+05:30"
 },
 "N:ESDSSOFTWARESOLUTION": {
 "c": 1,
@@ -1951,6 +1999,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
 "t": "2026-12-21T16:35+05:30"
 },
+"N:MANGALAMORGANICS": {
+"t": "2026-12-24T15:31+05:30"
+},
 "N:MARCTECHNOCRATS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MARC_27102026163519_FINAL_CLARIFICATION.pdf",
 "t": "2026-12-21T14:43+05:30"
@@ -2018,6 +2069,9 @@
 "N:RADIOWALLANETWORK": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RADIOWALLA_09122026152651_Remark_Submission_Final_signed.pdf",
 "t": "2026-12-22T11:00+05:30"
+},
+"N:RAJDARSHANINDUSTRIES": {
+"t": "2026-12-24T15:32+05:30"
 },
 "N:RBMINFRACON": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RBMINFRACON_19122026165828_Outcome_signed.pdf",
@@ -2357,6 +2411,10 @@
 "JAINREC": {
 "t": "2026-12-24T10:19+05:30",
 "v": 9629.6
+},
+"MANORG": {
+"t": "2026-12-24T15:34+05:30",
+"v": 394.0
 },
 "MIRZAINT": {
 "t": "2026-12-23T17:14+05:30",
