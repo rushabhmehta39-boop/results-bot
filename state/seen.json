@@ -516,6 +516,9 @@
 "ANN-equities-106897129-ARENTERP": {
 "t": "2026-12-24T15:34+05:30"
 },
+"ANN-equities-106897245-BLUECHIP": {
+"t": "2026-12-24T16:09+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -581,6 +584,9 @@
 },
 "ANN-sme-106897150-ACTIVEINFR": {
 "t": "2026-12-24T15:40+05:30"
+},
+"ANN-sme-106897242-BALAJIPHOS": {
+"t": "2026-12-24T16:09+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -1059,6 +1065,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
 "t": "2026-12-21T18:52+05:30"
 },
+"BALAJIPHOS": {
+"t": "2026-12-24T16:06+05:30"
+},
 "BASF": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
@@ -1086,6 +1095,9 @@
 "BLBLIMITED": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
+},
+"BLUECHIP": {
+"t": "2026-12-24T16:07+05:30"
 },
 "BMISL": {
 "t": "2026-12-24T12:15+05:30"
@@ -1617,6 +1629,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/91dc43e9-7186-43aa-aa5f-018c107480a7.pdf",
 "t": "2026-12-24T13:09+05:30"
 },
+"INE657B01025": {
+"t": "2026-12-24T16:07+05:30"
+},
 "INE670B01028": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8ed14c0-d9ed-4174-89e9-cd928da7e269.pdf",
 "t": "2026-12-17T16:19+05:30"
@@ -1789,6 +1804,9 @@
 "pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b0b1952-38ae-46e5-a728-ed4d24ddee4d.pdf|card|6",
 "t": "2026-12-21T16:08+05:30"
 },
+"N:BALAJIPHOSPHATES": {
+"t": "2026-12-24T16:06+05:30"
+},
 "N:BASFINDIA": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
@@ -1823,6 +1841,9 @@
 "N:BLB": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
+},
+"N:BLUECHIPINDIA": {
+"t": "2026-12-24T16:07+05:30"
 },
 "N:BOMBAYCOATEDANDSPECIALSTEELS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BCSSL_23122026155122_ReplytoQueryNSE23122026.pdf",
@@ -2393,6 +2414,10 @@
 "BHANDARI": {
 "t": "2026-12-24T12:24+05:30",
 "v": 86.2
+},
+"BLUECHIP": {
+"t": "2026-12-24T16:09+05:30",
+"v": 8.1
 },
 "BSE:500013": {
 "t": "2026-12-23T18:19+05:30",
