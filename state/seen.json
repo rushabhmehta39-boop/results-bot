@@ -392,9 +392,6 @@
 }
 },
 "ann": {
-"ANN-equities-106892910-GNA": {
-"t": "2026-12-21T18:44+05:30"
-},
 "ANN-equities-106892923-ATLANTAA": {
 "t": "2026-12-21T19:04+05:30"
 },
@@ -673,6 +670,9 @@
 },
 "BANN-7d37591e-2df1-4bb7-95a1-1acc841319cc": {
 "t": "2026-12-23T14:19+05:30"
+},
+"BANN-a6b85653-c281-417a-9214-7e921e54e863": {
+"t": "2026-12-24T18:49+05:30"
 },
 "BANN-b409f216-efc7-4165-bd03-56bfc75bdfdc": {
 "t": "2026-12-24T13:12+05:30"
@@ -1251,6 +1251,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95a80130-9a00-4e31-a913-6bfe61349583.pdf",
 "t": "2026-12-21T17:15+05:30"
 },
+"BSE:531003": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/227c7b05-f0cb-458b-8c41-d8493c83ea02.pdf",
+"t": "2026-12-24T18:46+05:30"
+},
 "BSE:531867": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67907336-6b36-42c4-82af-e83eb1445495.pdf",
 "t": "2026-12-18T17:08+05:30"
@@ -1287,10 +1291,6 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/901011ae-2ba7-4654-af3a-532355abaec2.pdf",
 "t": "2026-12-18T17:19+05:30"
-},
-"BSE:543305": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3788ed5e-d70c-4d48-ad8e-d9ff436f9e89.pdf",
-"t": "2026-12-17T18:44+05:30"
 },
 "BSE:543594": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
@@ -1552,10 +1552,6 @@
 "INE0CHO01012": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ADL_22122026100840_results_revised_merged.pdf",
 "t": "2026-12-21T14:46+05:30"
-},
-"INE0DB001013": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3788ed5e-d70c-4d48-ad8e-d9ff436f9e89.pdf",
-"t": "2026-12-17T18:44+05:30"
 },
 "INE0DRI01029": {
 "c": 1,
@@ -2295,10 +2291,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
 "t": "2026-12-19T16:10+05:30"
 },
-"N:NAVODAYENTERPRISES": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3788ed5e-d70c-4d48-ad8e-d9ff436f9e89.pdf",
-"t": "2026-12-17T18:44+05:30"
-},
 "N:NESCO": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NESCO_07122026184818_Reply.pdf",
 "t": "2026-12-21T17:26+05:30"
@@ -2403,6 +2395,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60355a51-72d0-45d9-a09c-8db047de1256.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T13:29+05:30"
+},
+"N:SWARNASECURITIES": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/227c7b05-f0cb-458b-8c41-d8493c83ea02.pdf",
+"t": "2026-12-24T18:46+05:30"
 },
 "N:SWASTIKPIPE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SWASTIKPIPE_14122026111945_Reply_NSE_query_11122026.pdf",
@@ -2702,6 +2698,10 @@
 "BSE:511122": {
 "t": "2026-12-24T13:12+05:30",
 "v": 10.5
+},
+"BSE:531003": {
+"t": "2026-12-24T18:49+05:30",
+"v": 28.6
 },
 "BSE:532795": {
 "t": "2026-12-24T16:56+05:30",
