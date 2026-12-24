@@ -393,9 +393,6 @@
 "ANN-equities-106884706-NESCO": {
 "t": "2026-12-21T17:28+05:30"
 },
-"ANN-equities-106884915-SHAILY": {
-"t": "2026-12-21T17:16+05:30"
-},
 "ANN-equities-106885965-TARIL": {
 "t": "2026-12-21T17:51+05:30"
 },
@@ -516,6 +513,12 @@
 "ANN-equities-106897350-TOLINS": {
 "t": "2026-12-24T16:44+05:30"
 },
+"ANN-equities-106897432-MATANGI": {
+"t": "2026-12-24T17:19+05:30"
+},
+"ANN-equities-106897440-SITINET": {
+"t": "2026-12-24T17:19+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -608,9 +611,6 @@
 },
 "BANN-7d37591e-2df1-4bb7-95a1-1acc841319cc": {
 "t": "2026-12-23T14:19+05:30"
-},
-"BANN-a8ebde0e-012c-472f-b750-96c48bee5896": {
-"t": "2026-12-21T17:16+05:30"
 },
 "BANN-b409f216-efc7-4165-bd03-56bfc75bdfdc": {
 "t": "2026-12-24T13:12+05:30"
@@ -1511,6 +1511,10 @@
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T13:29+05:30"
 },
+"INE1DHT01017": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MATANGI_24122026170621_BM_OUTCOME.pdf",
+"t": "2026-12-24T17:13+05:30"
+},
 "INE215B01022": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ORCHASP_28092026181807_Upload.pdf",
 "t": "2026-12-21T15:38+05:30"
@@ -1755,6 +1759,10 @@
 "MARUSHIKA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MARUSHIKA_19112026111331_NSE_query_reply_revised_final_Signed.pdf",
 "t": "2026-12-21T17:06+05:30"
+},
+"MATANGI": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MATANGI_24122026170621_BM_OUTCOME.pdf",
+"t": "2026-12-24T17:13+05:30"
 },
 "MIRZAINT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MIRZAINT_23122026143132_NSE_Reply_23122026.pdf",
@@ -2066,6 +2074,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MARUSHIKA_19112026111331_NSE_query_reply_revised_final_Signed.pdf",
 "t": "2026-12-21T17:06+05:30"
 },
+"N:MATANGIRUBBER": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MATANGI_24122026170621_BM_OUTCOME.pdf",
+"t": "2026-12-24T17:13+05:30"
+},
 "N:MEDIAONEGLOBALENTERTAINMENT": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9884dfbc-acbd-4266-ac77-afff66a1cedb.pdf",
 "t": "2026-12-21T18:05+05:30"
@@ -2350,6 +2362,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SIDDHIVINAYAK_2026_23122026181140_Intimation_BM_Outcome_S.pdf",
 "t": "2026-12-23T18:14+05:30"
 },
+"SITINET": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SITINET_24122026171416_Results.pdf",
+"t": "2026-12-24T17:16+05:30"
+},
 "SONAMLTD": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026162828_sonam_clarification.pdf",
 "t": "2026-12-22T12:12+05:30"
@@ -2480,6 +2496,10 @@
 "t": "2026-12-24T15:34+05:30",
 "v": 394.0
 },
+"MATANGI": {
+"t": "2026-12-24T17:19+05:30",
+"v": 419.4
+},
 "MIRZAINT": {
 "t": "2026-12-23T17:14+05:30",
 "v": 431.3
@@ -2491,6 +2511,10 @@
 "SHAHINVEST": {
 "t": "2026-12-22T18:07+05:30",
 "v": 270.4
+},
+"SITINET": {
+"t": "2026-12-24T17:19+05:30",
+"v": 42.7
 },
 "SWARA": {
 "t": "2026-12-23T13:30+05:30",
