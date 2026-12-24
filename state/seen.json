@@ -390,9 +390,6 @@
 "ANN-equities-106884592-COALINDIA": {
 "t": "2026-12-21T17:22+05:30"
 },
-"ANN-equities-106884630-SHAREINDIA": {
-"t": "2026-12-21T17:04+05:30"
-},
 "ANN-equities-106884706-NESCO": {
 "t": "2026-12-21T17:28+05:30"
 },
@@ -741,14 +738,6 @@
 "s": "small",
 "t": "2026-12-18T11:09+05:30"
 },
-"NSE-equities-IF-219320": {
-"s": "dup",
-"t": "2026-12-17T17:08+05:30"
-},
-"NSE-equities-IF-219321": {
-"s": "superseded",
-"t": "2026-12-17T17:08+05:30"
-},
 "NSE-equities-IF-219394": {
 "s": "old",
 "t": "2026-12-19T01:06+05:30"
@@ -878,9 +867,12 @@
 "t": "2026-12-24T12:30+05:30"
 },
 "NSE-equities-IF-220996": {
-"n": 1,
-"s": "retry",
-"t": "2026-12-24T17:02+05:30"
+"s": "small",
+"t": "2026-12-24T17:08+05:30"
+},
+"NSE-equities-IF-220997": {
+"s": "superseded",
+"t": "2026-12-24T17:08+05:30"
 },
 "NSE-sme-IF-219246": {
 "s": "small",
@@ -2674,38 +2666,6 @@
 "uid": "NSE-equities-IF-220550",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220550_23122026182328_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767817_23122026062327_WEB.xml"
-},
-"NSE-equities-IF-220996": {
-"company": "Siti Networks Limited",
-"consolidated": true,
-"filed_at": "2026-12-24T16:58:19+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2025-12-31",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "SITINET",
-"t": "2026-12-24T17:02+05:30",
-"uid": "NSE-equities-IF-220996",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220996_24122026165818_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768306_24122026045818_WEB.xml"
-},
-"NSE-equities-IF-220997": {
-"company": "Siti Networks Limited",
-"consolidated": false,
-"filed_at": "2026-12-24T16:58:25+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2025-12-31",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "SITINET",
-"t": "2026-12-24T17:02+05:30",
-"uid": "NSE-equities-IF-220997",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220997_24122026165825_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768307_24122026045824_WEB.xml"
 }
 },
 "posted": {
@@ -10745,6 +10705,10 @@
 "532794": {
 "t": "2026-11-14T22:13+05:30",
 "v": "INE966H01019"
+},
+"532795": {
+"t": "2026-12-24T17:08+05:30",
+"v": "INE965H01011"
 },
 "532801": {
 "t": "2026-11-14T08:05+05:30",
@@ -23143,6 +23107,10 @@
 "INE965C01038": {
 "t": "2026-11-13T17:02+05:30",
 "v": 22465000
+},
+"INE965H01011": {
+"t": "2026-12-24T17:08+05:30",
+"v": 872050000
 },
 "INE966A01022": {
 "t": "2026-11-14T15:25+05:30",
