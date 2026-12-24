@@ -392,12 +392,6 @@
 }
 },
 "ann": {
-"ANN-equities-106882935-TALWALKARS": {
-"t": "2026-12-21T17:51+05:30"
-},
-"ANN-equities-106885965-TARIL": {
-"t": "2026-12-21T17:51+05:30"
-},
 "ANN-equities-106885980-ALKALI": {
 "t": "2026-12-21T17:57+05:30"
 },
@@ -530,6 +524,12 @@
 "ANN-equities-106897540-ASALCBR": {
 "t": "2026-12-24T17:49+05:30"
 },
+"ANN-equities-106897547-MAHAPEXLTD": {
+"t": "2026-12-24T17:56+05:30"
+},
+"ANN-equities-106897598-SHIVAUM": {
+"t": "2026-12-24T17:56+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -640,6 +640,12 @@
 },
 "ANN-sme-106897546-ABH": {
 "t": "2026-12-24T17:49+05:30"
+},
+"ANN-sme-106897591-BLUEPEBBLE": {
+"t": "2026-12-24T17:56+05:30"
+},
+"ANN-sme-106897592-FLYSBS": {
+"t": "2026-12-24T17:56+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -916,9 +922,9 @@
 "t": "2026-12-24T17:08+05:30"
 },
 "NSE-equities-IF-221036": {
-"n": 3,
+"n": 4,
 "s": "retry",
-"t": "2026-12-24T17:49+05:30"
+"t": "2026-12-24T17:56+05:30"
 },
 "NSE-sme-IF-219246": {
 "s": "small",
@@ -1175,6 +1181,9 @@
 "BLUECHIP": {
 "t": "2026-12-24T16:07+05:30"
 },
+"BLUEPEBBLE": {
+"t": "2026-12-24T17:53+05:30"
+},
 "BMISL": {
 "t": "2026-12-24T12:15+05:30"
 },
@@ -1409,6 +1418,9 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
 "t": "2026-12-21T09:57+05:30"
+},
+"FLYSBS": {
+"t": "2026-12-24T17:53+05:30"
 },
 "FORGEAUTO": {
 "t": "2026-12-24T17:31+05:30"
@@ -1728,6 +1740,10 @@
 "INE657B01025": {
 "t": "2026-12-24T16:07+05:30"
 },
+"INE719F01016": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAFCS9987G_23122026164216_Outcome.pdf",
+"t": "2026-12-24T17:55+05:30"
+},
 "INE741K01010": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
@@ -1756,6 +1772,9 @@
 "INE828I01019": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9884dfbc-acbd-4266-ac77-afff66a1cedb.pdf",
 "t": "2026-12-21T18:05+05:30"
+},
+"INE843B01013": {
+"t": "2026-12-24T17:52+05:30"
 },
 "INE847M01011": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82269a47-030f-46a0-aec9-5035a4a103aa.pdf",
@@ -1830,6 +1849,9 @@
 },
 "LOYALTEX": {
 "t": "2026-12-24T17:44+05:30"
+},
+"MAHAPEXLTD": {
+"t": "2026-12-24T17:52+05:30"
 },
 "MANBA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
@@ -1974,6 +1996,9 @@
 "N:BLUECHIPINDIA": {
 "t": "2026-12-24T16:07+05:30"
 },
+"N:BLUEPEBBLE": {
+"t": "2026-12-24T17:53+05:30"
+},
 "N:BOMBAYCOATEDANDSPECIALSTEELS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BCSSL_23122026155122_ReplytoQueryNSE23122026.pdf",
 "t": "2026-12-23T16:21+05:30"
@@ -2098,6 +2123,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
 "t": "2026-12-21T09:57+05:30"
 },
+"N:FLYSBSAVIATION": {
+"t": "2026-12-24T17:53+05:30"
+},
 "N:FORGEAUTOINTERNATIONAL": {
 "t": "2026-12-24T17:31+05:30"
 },
@@ -2179,6 +2207,9 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81042628-9cde-46ed-97d6-f6a5cc249afb.pdf",
 "t": "2026-12-17T19:57+05:30"
+},
+"N:MAHARASHTRAAPEXCORPORATION": {
+"t": "2026-12-24T17:52+05:30"
 },
 "N:MANBAFINANCE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
@@ -2293,6 +2324,10 @@
 "N:SHAREINDIASECURITIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf",
 "t": "2026-12-21T17:03+05:30"
+},
+"N:SHIVAUMSTEELS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAFCS9987G_23122026164216_Outcome.pdf",
+"t": "2026-12-24T17:55+05:30"
 },
 "N:SHKELKARANDCOMPANY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/aditya_joshi_keva_co_in_18122026160302_SHKNSEClarificationStandaloneFinancialsV1FinalSigned.pdf",
@@ -2479,6 +2514,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf",
 "t": "2026-12-21T17:03+05:30"
 },
+"SHIVAUM": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAFCS9987G_23122026164216_Outcome.pdf",
+"t": "2026-12-24T17:55+05:30"
+},
 "SHK": {
 "pdf": "https://nsearchives.nseindia.in/corporate/aditya_joshi_keva_co_in_18122026160302_SHKNSEClarificationStandaloneFinancialsV1FinalSigned.pdf",
 "t": "2026-12-18T18:49+05:30"
@@ -2633,6 +2672,10 @@
 "t": "2026-12-24T17:49+05:30",
 "v": 113.7
 },
+"MAHAPEXLTD": {
+"t": "2026-12-24T17:56+05:30",
+"v": 127.0
+},
 "MANORG": {
 "t": "2026-12-24T15:34+05:30",
 "v": 394.0
@@ -2652,6 +2695,10 @@
 "SHAHINVEST": {
 "t": "2026-12-22T18:07+05:30",
 "v": 270.4
+},
+"SHIVAUM": {
+"t": "2026-12-24T17:56+05:30",
+"v": 541.6
 },
 "SITINET": {
 "t": "2026-12-24T17:19+05:30",
