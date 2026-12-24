@@ -8,12 +8,26 @@
 "pdf": 6,
 "t": "2026-12-22T10:46+05:30"
 },
+"ARCIL": {
+"d": "2026-12-24",
+"mcap": 3986.5,
+"mid": 1124,
+"n": "ASSETRECONSTRUCTIONCOMPANYINDIA",
+"t": "2026-12-24T19:37+05:30"
+},
 "ASALCBR": {
 "d": "2026-12-24",
 "mcap": 907.7,
 "mid": 1121,
 "n": "ASSOCIATEDALCOHOLSANDBREWERIES",
 "t": "2026-12-24T17:49+05:30"
+},
+"AVL": {
+"d": "2026-12-24",
+"mcap": 5999.1,
+"mid": 1123,
+"n": "ADITYAVISION",
+"t": "2026-12-24T19:37+05:30"
 },
 "BELDING": {
 "d": "2026-12-21",
@@ -166,6 +180,13 @@
 "pdf": 6,
 "t": "2026-12-22T10:52+05:30"
 },
+"INE0FRO01022": {
+"d": "2026-12-24",
+"mcap": 4106.0,
+"mid": 1125,
+"n": "STEAMHOUSEINDIA",
+"t": "2026-12-24T19:37+05:30"
+},
 "INE0GGO01015": {
 "d": "2026-12-22",
 "mcap": 887.0,
@@ -204,6 +225,13 @@
 "n": "JAINRESOURCERECYCLING",
 "pdf": 6,
 "t": "2026-12-24T10:19+05:30"
+},
+"INE148G01016": {
+"d": "2026-12-24",
+"mcap": 3986.5,
+"mid": 1124,
+"n": "ASSETRECONSTRUCTIONCOMPANYINDIA",
+"t": "2026-12-24T19:37+05:30"
 },
 "INE178A01016": {
 "d": "2026-12-23",
@@ -276,6 +304,13 @@
 "n": "PTCINDIAFINANCIALSERVICES",
 "pdf": 6,
 "t": "2026-12-23T14:38+05:30"
+},
+"INE679V01027": {
+"d": "2026-12-24",
+"mcap": 5999.1,
+"mid": 1123,
+"n": "ADITYAVISION",
+"t": "2026-12-24T19:37+05:30"
 },
 "INE741K01010": {
 "d": "2026-12-21",
@@ -379,6 +414,13 @@
 "n": "SHANTIGOLDINTERNATIONAL",
 "pdf": 6,
 "t": "2026-12-22T10:40+05:30"
+},
+"STEAMHOUSE": {
+"d": "2026-12-24",
+"mcap": 4106.0,
+"mid": 1125,
+"n": "STEAMHOUSEINDIA",
+"t": "2026-12-24T19:37+05:30"
 },
 "SWARA": {
 "d": "2026-12-23",
@@ -556,6 +598,18 @@
 "ANN-equities-106897807-ASPINWALL": {
 "t": "2026-12-24T19:25+05:30"
 },
+"ANN-equities-106897826-AVL": {
+"t": "2026-12-24T19:37+05:30"
+},
+"ANN-equities-106897829-ATLASCYCLE": {
+"t": "2026-12-24T19:37+05:30"
+},
+"ANN-equities-106897831-ARCIL": {
+"t": "2026-12-24T19:37+05:30"
+},
+"ANN-equities-106897832-STEAMHOUSE": {
+"t": "2026-12-24T19:37+05:30"
+},
 "ANN-sme-106893457-RADIOWALLA": {
 "t": "2026-12-22T11:04+05:30"
 },
@@ -724,6 +778,12 @@
 "ANN-sme-106897824-DCG": {
 "t": "2026-12-24T19:31+05:30"
 },
+"ANN-sme-106897825-AAKAAR": {
+"t": "2026-12-24T19:37+05:30"
+},
+"ANN-sme-106897828-PRIZOR": {
+"t": "2026-12-24T19:37+05:30"
+},
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
 },
@@ -850,6 +910,10 @@
 "BSE-Integrated_Finance_Ind_As_544936_24122026112518_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-24T14:32+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-24T19:37+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml": {
 "s": "superseded",
@@ -1166,6 +1230,9 @@
 }
 },
 "fresh": {
+"AAKAAR": {
+"t": "2026-12-24T19:31+05:30"
+},
 "ABH": {
 "t": "2026-12-24T17:47+05:30"
 },
@@ -1224,6 +1291,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
 "t": "2026-12-18T15:14+05:30"
 },
+"ARCIL": {
+"t": "2026-12-24T19:34+05:30"
+},
 "ARENTERP": {
 "t": "2026-12-24T15:32+05:30"
 },
@@ -1243,11 +1313,17 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
 "t": "2026-12-21T18:52+05:30"
 },
+"ATLASCYCLE": {
+"t": "2026-12-24T19:34+05:30"
+},
 "AUTOIND": {
 "t": "2026-12-24T18:37+05:30"
 },
 "AVIENCE": {
 "t": "2026-12-24T18:34+05:30"
+},
+"AVL": {
+"t": "2026-12-24T19:32+05:30"
 },
 "BALAJIPHOS": {
 "t": "2026-12-24T16:06+05:30"
@@ -1665,6 +1741,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ESDS_10122026130719_Clarification-Q2_Results_NSE.pdf",
 "t": "2026-12-22T10:47+05:30"
 },
+"INE0FRO01022": {
+"t": "2026-12-24T19:35+05:30"
+},
 "INE0GGO01015": {
 "pdf": "https://nsearchives.nseindia.in/corporate/EMPYREAN_10122026133455_Clarification.pdf",
 "t": "2026-12-22T10:21+05:30"
@@ -1702,6 +1781,9 @@
 "INE0YD401026": {
 "pdf": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf",
 "t": "2026-12-24T10:14+05:30"
+},
+"INE148G01016": {
+"t": "2026-12-24T19:34+05:30"
 },
 "INE151G01010": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf",
@@ -1817,6 +1899,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
 "t": "2026-12-21T11:09+05:30"
 },
+"INE446A01017": {
+"t": "2026-12-24T19:34+05:30"
+},
 "INE454M01024": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
@@ -1876,6 +1961,9 @@
 },
 "INE657B01025": {
 "t": "2026-12-24T16:07+05:30"
+},
+"INE679V01027": {
+"t": "2026-12-24T19:32+05:30"
 },
 "INE718H01014": {
 "t": "2026-12-24T18:37+05:30"
@@ -2026,6 +2114,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf",
 "t": "2026-12-22T10:53+05:30"
 },
+"N:AAKAARMEDICALTECHNOLOGIES": {
+"t": "2026-12-24T19:31+05:30"
+},
 "N:ABHHEALTHCARE": {
 "t": "2026-12-24T17:47+05:30"
 },
@@ -2037,6 +2128,9 @@
 },
 "N:ADISOFTTECHNOLOGIES": {
 "t": "2026-12-24T19:22+05:30"
+},
+"N:ADITYAVISION": {
+"t": "2026-12-24T19:32+05:30"
 },
 "N:AESTHETIKENGINEERS": {
 "t": "2026-12-24T15:35+05:30"
@@ -2098,6 +2192,9 @@
 "N:ASPINWALLANDCOMPANY": {
 "t": "2026-12-24T19:22+05:30"
 },
+"N:ASSETRECONSTRUCTIONCOMPANYINDIA": {
+"t": "2026-12-24T19:34+05:30"
+},
 "N:ASSOCIATEDALCOHOLSANDBREWERIES": {
 "t": "2026-12-24T17:46+05:30"
 },
@@ -2112,6 +2209,9 @@
 "N:ATLANTAA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
 "t": "2026-12-21T18:52+05:30"
+},
+"N:ATLASCYCLESHARYANA": {
+"t": "2026-12-24T19:34+05:30"
 },
 "N:AUTOLINEINDUSTRIES": {
 "t": "2026-12-24T18:37+05:30"
@@ -2480,6 +2580,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PAL_17122026142329_Reply_with_Clarification_Letter_PAL.pdf",
 "t": "2026-12-21T10:48+05:30"
 },
+"N:PRIZORVIZTECH": {
+"t": "2026-12-24T19:33+05:30"
+},
 "N:PTCINDIAFINANCIALSERVICES": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf",
@@ -2549,6 +2652,9 @@
 "N:SONAM": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026162828_sonam_clarification.pdf",
 "t": "2026-12-22T12:12+05:30"
+},
+"N:STEAMHOUSEINDIA": {
+"t": "2026-12-24T19:35+05:30"
 },
 "N:STORAGETECHNOLOGIESANDAUTOMATION": {
 "c": 1,
@@ -2690,6 +2796,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf",
 "t": "2026-12-23T14:35+05:30"
 },
+"PRIZOR": {
+"t": "2026-12-24T19:33+05:30"
+},
 "RADIOWALLA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RADIOWALLA_09122026152651_Remark_Submission_Final_signed.pdf",
 "t": "2026-12-22T11:00+05:30"
@@ -2755,6 +2864,9 @@
 "SONAMLTD": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026162828_sonam_clarification.pdf",
 "t": "2026-12-22T12:12+05:30"
+},
+"STEAMHOUSE": {
+"t": "2026-12-24T19:35+05:30"
 },
 "SWARA": {
 "c": 1,
@@ -2846,6 +2958,10 @@
 "t": "2026-12-24T19:20+05:30",
 "v": 136.7
 },
+"ARCIL": {
+"t": "2026-12-24T19:37+05:30",
+"v": 3986.5
+},
 "ASALCBR": {
 "t": "2026-12-24T17:49+05:30",
 "v": 907.7
@@ -2853,6 +2969,10 @@
 "AUTOIND": {
 "t": "2026-12-24T18:43+05:30",
 "v": 324.2
+},
+"AVL": {
+"t": "2026-12-24T19:37+05:30",
+"v": 5999.1
 },
 "BCSSL": {
 "t": "2026-12-23T16:26+05:30",
@@ -2949,6 +3069,10 @@
 "SITINET": {
 "t": "2026-12-24T17:19+05:30",
 "v": 42.7
+},
+"STEAMHOUSE": {
+"t": "2026-12-24T19:37+05:30",
+"v": 4106.0
 },
 "SWARA": {
 "t": "2026-12-23T13:30+05:30",
@@ -3062,22 +3186,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml": {
-"company": "Matangi Rubber Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "545038",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-24T17:37+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.xml": {
 "company": "Integris Medtech Ltd",
 "consolidated": false,
@@ -14450,7 +14558,7 @@
 "v": "INE1ZSR01011"
 },
 "545038": {
-"t": "2026-12-24T18:08+05:30",
+"t": "2026-12-24T19:37+05:30",
 "v": "INE1DHT01017"
 },
 "545046": {
@@ -18224,7 +18332,7 @@
 "v": 39606200
 },
 "INE1DHT01017": {
-"t": "2026-12-24T18:08+05:30",
+"t": "2026-12-24T19:37+05:30",
 "v": 22855400
 },
 "INE1DLF01018": {
