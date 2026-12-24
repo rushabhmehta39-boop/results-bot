@@ -644,6 +644,9 @@
 "ANN-sme-106897592-FLYSBS": {
 "t": "2026-12-24T17:56+05:30"
 },
+"ANN-sme-106897593-CURIS": {
+"t": "2026-12-24T18:08+05:30"
+},
 "ANN-sme-106897605-UTKAL": {
 "t": "2026-12-24T18:02+05:30"
 },
@@ -921,10 +924,17 @@
 "s": "superseded",
 "t": "2026-12-24T17:08+05:30"
 },
+"NSE-equities-IF-221032": {
+"s": "superseded",
+"t": "2026-12-24T18:08+05:30"
+},
+"NSE-equities-IF-221033": {
+"s": "superseded",
+"t": "2026-12-24T18:08+05:30"
+},
 "NSE-equities-IF-221036": {
-"n": 5,
-"s": "retry",
-"t": "2026-12-24T18:02+05:30"
+"s": "small",
+"t": "2026-12-24T18:08+05:30"
 },
 "NSE-sme-IF-219246": {
 "s": "small",
@@ -1359,6 +1369,9 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
 "t": "2026-12-21T17:30+05:30"
+},
+"CURIS": {
+"t": "2026-12-24T18:05+05:30"
 },
 "DHRUV": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DHRUV_10122026155456_ReplytoNSE.pdf",
@@ -2047,6 +2060,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
 "t": "2026-12-21T17:30+05:30"
 },
+"N:CURISLIFESCIENCES": {
+"t": "2026-12-24T18:05+05:30"
+},
 "N:DESIFARMSINDIA": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0eb8fbd4-21be-4082-8386-fe1a297a14f9.pdf",
@@ -2700,10 +2716,6 @@
 "t": "2026-12-23T14:38+05:30",
 "v": 1504.9
 },
-"SHAHINVEST": {
-"t": "2026-12-22T18:07+05:30",
-"v": 270.4
-},
 "SHIVAUM": {
 "t": "2026-12-24T17:56+05:30",
 "v": 541.6
@@ -2903,54 +2915,6 @@
 "uid": "NSE-equities-IF-220550",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220550_23122026182328_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767817_23122026062327_WEB.xml"
-},
-"NSE-equities-IF-221032": {
-"company": "Matangi Rubber Limited",
-"consolidated": false,
-"filed_at": "2026-12-24T17:32:01+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "MATANGI",
-"t": "2026-12-24T17:37+05:30",
-"uid": "NSE-equities-IF-221032",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221032_24122026173200_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768355_24122026053200_WEB.xml"
-},
-"NSE-equities-IF-221033": {
-"company": "Matangi Rubber Limited",
-"consolidated": false,
-"filed_at": "2026-12-24T17:32:39+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "MATANGI",
-"t": "2026-12-24T17:37+05:30",
-"uid": "NSE-equities-IF-221033",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221033_24122026173238_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768358_24122026053237_WEB.xml"
-},
-"NSE-equities-IF-221036": {
-"company": "Matangi Rubber Limited",
-"consolidated": true,
-"filed_at": "2026-12-24T17:35:09+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "MATANGI",
-"t": "2026-12-24T17:37+05:30",
-"uid": "NSE-equities-IF-221036",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221036_24122026173509_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768367_24122026053509_WEB.xml"
 }
 },
 "posted": {
@@ -14307,6 +14271,10 @@
 "t": "2026-11-26T19:56+05:30",
 "v": "INE1ZSR01011"
 },
+"545038": {
+"t": "2026-12-24T18:08+05:30",
+"v": "INE1DHT01017"
+},
 "545046": {
 "t": "2026-12-23T18:42+05:30",
 "v": "INE1CDT01026"
@@ -18076,6 +18044,10 @@
 "INE1D0W01018": {
 "t": "2026-11-14T21:48+05:30",
 "v": 39606200
+},
+"INE1DHT01017": {
+"t": "2026-12-24T18:08+05:30",
+"v": 22855400
 },
 "INE1DLF01018": {
 "t": "2026-11-14T18:55+05:30",
