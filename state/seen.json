@@ -507,6 +507,9 @@
 "ANN-equities-106897440-SITINET": {
 "t": "2026-12-24T17:19+05:30"
 },
+"ANN-equities-106897528-KUNDANMM": {
+"t": "2026-12-24T17:44+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -599,6 +602,15 @@
 },
 "ANN-sme-106897501-EPWINDIA": {
 "t": "2026-12-24T17:37+05:30"
+},
+"ANN-sme-106897526-CONTI": {
+"t": "2026-12-24T17:44+05:30"
+},
+"ANN-sme-106897531-EXIMROUTES": {
+"t": "2026-12-24T17:44+05:30"
+},
+"ANN-sme-106897532-EVENTIONS": {
+"t": "2026-12-24T17:44+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -875,9 +887,9 @@
 "t": "2026-12-24T17:08+05:30"
 },
 "NSE-equities-IF-221036": {
-"n": 1,
+"n": 2,
 "s": "retry",
-"t": "2026-12-24T17:37+05:30"
+"t": "2026-12-24T17:44+05:30"
 },
 "NSE-sme-IF-219246": {
 "s": "small",
@@ -1295,6 +1307,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
 "t": "2026-12-21T17:20+05:30"
 },
+"CONTI": {
+"t": "2026-12-24T17:41+05:30"
+},
 "COREIN": {
 "t": "2026-12-24T15:34+05:30"
 },
@@ -1350,6 +1365,12 @@
 },
 "ETML": {
 "t": "2026-12-24T16:18+05:30"
+},
+"EVENTIONS": {
+"t": "2026-12-24T17:43+05:30"
+},
+"EXIMROUTES": {
+"t": "2026-12-24T17:43+05:30"
 },
 "FCSSOFT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/FCSSOFT_10122026144155_Clarification_Letter_NSE_10122026_SD_.pdf",
@@ -1712,6 +1733,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
 "t": "2026-12-18T10:57+05:30"
 },
+"INE889B01016": {
+"t": "2026-12-24T17:42+05:30"
+},
 "INE894V01022": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
@@ -1765,6 +1789,9 @@
 "KRISHIVAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/EMPYREAN_10122026133455_Clarification.pdf",
 "t": "2026-12-22T10:21+05:30"
+},
+"KUNDANMM": {
+"t": "2026-12-24T17:42+05:30"
 },
 "MANBA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
@@ -1933,6 +1960,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
 "t": "2026-12-21T17:20+05:30"
 },
+"N:CONTINENTALSEEDSANDCHEMICALS": {
+"t": "2026-12-24T17:41+05:30"
+},
 "N:COREINTEGRACONSULTINGSERVICES": {
 "t": "2026-12-24T15:34+05:30"
 },
@@ -2001,6 +2031,12 @@
 },
 "N:ETOETRANSPORTATIONINFRASTRUCTURE": {
 "t": "2026-12-24T17:21+05:30"
+},
+"N:EVENTIONS": {
+"t": "2026-12-24T17:43+05:30"
+},
+"N:EXIMROUTES": {
+"t": "2026-12-24T17:43+05:30"
 },
 "N:FCSSOFTWARESOLUTIONS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/FCSSOFT_10122026144155_Clarification_Letter_NSE_10122026_SD_.pdf",
@@ -2085,6 +2121,9 @@
 "N:KRISHIVALFOODS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/EMPYREAN_10122026133455_Clarification.pdf",
 "t": "2026-12-22T10:21+05:30"
+},
+"N:KUNDANMINERALSANDMETALS": {
+"t": "2026-12-24T17:42+05:30"
 },
 "N:MAESTROSELECTRONICSANDTELECOMMUNICATIONSSYSTEMS": {
 "c": 1,
@@ -2523,6 +2562,10 @@
 "JAINREC": {
 "t": "2026-12-24T10:19+05:30",
 "v": 9629.6
+},
+"KUNDANMM": {
+"t": "2026-12-24T17:44+05:30",
+"v": 1.8
 },
 "MANORG": {
 "t": "2026-12-24T15:34+05:30",
