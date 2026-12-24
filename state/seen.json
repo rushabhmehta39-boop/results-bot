@@ -378,9 +378,6 @@
 }
 },
 "ann": {
-"ANN-equities-106882873-CREDITACC": {
-"t": "2026-12-21T17:34+05:30"
-},
 "ANN-equities-106882935-TALWALKARS": {
 "t": "2026-12-21T17:51+05:30"
 },
@@ -593,6 +590,15 @@
 },
 "ANN-sme-106897490-FORGEAUTO": {
 "t": "2026-12-24T17:31+05:30"
+},
+"ANN-sme-106897493-ATCENERGY": {
+"t": "2026-12-24T17:37+05:30"
+},
+"ANN-sme-106897496-BMLL": {
+"t": "2026-12-24T17:37+05:30"
+},
+"ANN-sme-106897501-EPWINDIA": {
+"t": "2026-12-24T17:37+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -868,6 +874,11 @@
 "s": "superseded",
 "t": "2026-12-24T17:08+05:30"
 },
+"NSE-equities-IF-221036": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-24T17:37+05:30"
+},
 "NSE-sme-IF-219246": {
 "s": "small",
 "t": "2026-12-18T11:10+05:30"
@@ -974,6 +985,9 @@
 "BSE|545019|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
 },
+"BSE|545038|2026-09-30": {
+"t": "2026-12-24T17:37+05:30"
+},
 "BSE|545046|2026-09-30": {
 "t": "2026-12-23T18:42+05:30"
 },
@@ -1015,6 +1029,9 @@
 },
 "NSE|INTEGRIS|2026-09-30": {
 "t": "2026-12-23T22:16+05:30"
+},
+"NSE|MATANGI|2026-09-30": {
+"t": "2026-12-24T17:37+05:30"
 },
 "NSE|MIRZAINT|2026-09-30": {
 "t": "2026-12-23T17:14+05:30"
@@ -1073,6 +1090,9 @@
 "ARENTERP": {
 "t": "2026-12-24T15:32+05:30"
 },
+"ATCENERGY": {
+"t": "2026-12-24T17:31+05:30"
+},
 "ATLANTAA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
 "t": "2026-12-21T18:52+05:30"
@@ -1116,6 +1136,9 @@
 },
 "BMISL": {
 "t": "2026-12-24T12:15+05:30"
+},
+"BMLL": {
+"t": "2026-12-24T17:32+05:30"
 },
 "BSE:500013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7069a705-2d2f-4bce-b156-f2be4cb418a8.pdf",
@@ -1317,6 +1340,9 @@
 "ENVIRO": {
 "t": "2026-12-24T15:35+05:30"
 },
+"EPWINDIA": {
+"t": "2026-12-24T17:33+05:30"
+},
 "ESDS": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/ESDS_10122026130719_Clarification-Q2_Results_NSE.pdf",
@@ -1345,10 +1371,6 @@
 "GRAVITA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf",
 "t": "2026-12-23T14:37+05:30"
-},
-"HALDER": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
-"t": "2026-12-17T17:37+05:30"
 },
 "HEROMOTORS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PROJECTOMA_24122026120627_HML_Reponse_to_NSE_Query_24122026.pdf",
@@ -1481,10 +1503,6 @@
 "INE0YD401026": {
 "pdf": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf",
 "t": "2026-12-24T10:14+05:30"
-},
-"INE115S01010": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
-"t": "2026-12-17T17:37+05:30"
 },
 "INE151G01010": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf",
@@ -1823,6 +1841,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64582caf-f85d-4a88-8c29-2edfaf580e96.pdf",
 "t": "2026-12-19T16:26+05:30"
 },
+"N:ATCENERGIESSYSTEM": {
+"t": "2026-12-24T17:31+05:30"
+},
 "N:ATLANTAA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
 "t": "2026-12-21T18:52+05:30"
@@ -1864,6 +1885,9 @@
 },
 "N:BHANDARIHOSIERYEXPORTS": {
 "t": "2026-12-24T12:20+05:30"
+},
+"N:BIOMEDICALABORATORIES": {
+"t": "2026-12-24T17:32+05:30"
 },
 "N:BIRLATRANSASIACARPETS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a02b2722-eb37-451c-9c42-4a23901826e5.pdf",
@@ -1967,6 +1991,9 @@
 "N:ENVIROTECHSYSTEMS": {
 "t": "2026-12-24T15:35+05:30"
 },
+"N:EPWINDIA": {
+"t": "2026-12-24T17:33+05:30"
+},
 "N:ESDSSOFTWARESOLUTION": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/ESDS_10122026130719_Clarification-Q2_Results_NSE.pdf",
@@ -2003,10 +2030,6 @@
 "N:GUJARATCOTEX": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bc65b42b-b392-4d17-8f9d-7325c1603eb6.pdf",
 "t": "2026-12-19T18:53+05:30"
-},
-"N:HALDERVENTURE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
-"t": "2026-12-17T17:37+05:30"
 },
 "N:HARYANAFINANCIALCORPORATION": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95a80130-9a00-4e31-a913-6bfe61349583.pdf",
@@ -2653,6 +2676,22 @@
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml"
 },
+"BSE-Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml": {
+"company": "Matangi Rubber Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545038",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-24T17:37+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml": {
 "company": "Swara Baby Products Ltd",
 "consolidated": false,
@@ -2700,6 +2739,54 @@
 "uid": "NSE-equities-IF-220550",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220550_23122026182328_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767817_23122026062327_WEB.xml"
+},
+"NSE-equities-IF-221032": {
+"company": "Matangi Rubber Limited",
+"consolidated": false,
+"filed_at": "2026-12-24T17:32:01+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "MATANGI",
+"t": "2026-12-24T17:37+05:30",
+"uid": "NSE-equities-IF-221032",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221032_24122026173200_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768355_24122026053200_WEB.xml"
+},
+"NSE-equities-IF-221033": {
+"company": "Matangi Rubber Limited",
+"consolidated": false,
+"filed_at": "2026-12-24T17:32:39+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "MATANGI",
+"t": "2026-12-24T17:37+05:30",
+"uid": "NSE-equities-IF-221033",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221033_24122026173238_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768358_24122026053237_WEB.xml"
+},
+"NSE-equities-IF-221036": {
+"company": "Matangi Rubber Limited",
+"consolidated": true,
+"filed_at": "2026-12-24T17:35:09+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "MATANGI",
+"t": "2026-12-24T17:37+05:30",
+"uid": "NSE-equities-IF-221036",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221036_24122026173509_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768367_24122026053509_WEB.xml"
 }
 },
 "posted": {
