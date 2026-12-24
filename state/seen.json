@@ -392,9 +392,6 @@
 }
 },
 "ann": {
-"ANN-equities-106892923-ATLANTAA": {
-"t": "2026-12-21T19:04+05:30"
-},
 "ANN-equities-106893224-TRAVELPLUS": {
 "t": "2026-12-22T08:02+05:30"
 },
@@ -529,9 +526,6 @@
 },
 "ANN-equities-106897711-AUTOIND": {
 "t": "2026-12-24T18:43+05:30"
-},
-"ANN-sme-106892933-NIRMAN": {
-"t": "2026-12-21T19:04+05:30"
 },
 "ANN-sme-106893457-RADIOWALLA": {
 "t": "2026-12-22T11:04+05:30"
@@ -732,6 +726,10 @@
 "BSE-Integrated_Finance_Ind_As_531867_1812202617933_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-18T18:38+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-24T19:07+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_532811_171220261726_IFIndAs.xml": {
 "s": "superseded",
@@ -1077,9 +1075,6 @@
 "NSE|ANSALAPI|2026-09-30": {
 "t": "2026-12-23T18:24+05:30"
 },
-"NSE|ATLANTAA|2026-09-30": {
-"t": "2026-12-21T19:03+05:30"
-},
 "NSE|HEROMOTORS|2026-09-30": {
 "t": "2026-12-24T12:30+05:30"
 },
@@ -1291,10 +1286,6 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/901011ae-2ba7-4654-af3a-532355abaec2.pdf",
 "t": "2026-12-18T17:19+05:30"
-},
-"BSE:543594": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
-"t": "2026-12-17T19:07+05:30"
 },
 "BSE:544171": {
 "c": 1,
@@ -1566,10 +1557,6 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf",
 "t": "2026-12-22T10:53+05:30"
-},
-"INE0MC401013": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
-"t": "2026-12-17T19:07+05:30"
 },
 "INE0RGM01016": {
 "c": 1,
@@ -2104,10 +2091,6 @@
 "N:DIAMINESANDCHEMICALS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DIAMINES_23122026162807_Reply_NSE_final_23122026_signed.pdf",
 "t": "2026-12-24T12:23+05:30"
-},
-"N:DIPNAPHARMACHEM": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16dbf6f6-9f8c-46b9-9c51-642cd7af98b3.pdf",
-"t": "2026-12-17T19:07+05:30"
 },
 "N:DRONEDESTINATION": {
 "t": "2026-12-24T15:32+05:30"
@@ -2879,22 +2862,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml": {
-"company": "Siti Networks Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2025-12-31",
-"revised": false,
-"scrip": "532795",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-24T17:02+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml": {
 "company": "Matangi Rubber Ltd",
 "consolidated": false,
@@ -10967,7 +10934,7 @@
 "v": "INE966H01019"
 },
 "532795": {
-"t": "2026-12-24T17:08+05:30",
+"t": "2026-12-24T19:07+05:30",
 "v": "INE965H01011"
 },
 "532801": {
@@ -23377,7 +23344,7 @@
 "v": 22465000
 },
 "INE965H01011": {
-"t": "2026-12-24T17:08+05:30",
+"t": "2026-12-24T19:07+05:30",
 "v": 872050000
 },
 "INE966A01022": {
