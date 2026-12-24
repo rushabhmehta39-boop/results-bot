@@ -182,6 +182,13 @@
 "pdf": 6,
 "t": "2026-12-22T10:58+05:30"
 },
+"INE0ISX01025": {
+"d": "2026-12-24",
+"mcap": 5683.4,
+"mid": 1122,
+"n": "KUSUMGAR",
+"t": "2026-12-24T19:13+05:30"
+},
 "INE0UH301010": {
 "d": "2026-12-22",
 "mcap": 8074.8,
@@ -325,6 +332,13 @@
 "n": "KRISHIVALFOODS",
 "pdf": 6,
 "t": "2026-12-22T10:22+05:30"
+},
+"KUSUMGAR": {
+"d": "2026-12-24",
+"mcap": 5683.4,
+"mid": 1122,
+"n": "KUSUMGAR",
+"t": "2026-12-24T19:13+05:30"
 },
 "MOBIKWIK": {
 "d": "2026-12-22",
@@ -527,6 +541,12 @@
 "ANN-equities-106897711-AUTOIND": {
 "t": "2026-12-24T18:43+05:30"
 },
+"ANN-equities-106897779-KUSUMGAR": {
+"t": "2026-12-24T19:13+05:30"
+},
+"ANN-equities-106897780-RUDRA": {
+"t": "2026-12-24T19:13+05:30"
+},
 "ANN-sme-106893457-RADIOWALLA": {
 "t": "2026-12-22T11:04+05:30"
 },
@@ -655,6 +675,12 @@
 },
 "ANN-sme-106897714-DURLAX": {
 "t": "2026-12-24T18:43+05:30"
+},
+"ANN-sme-106897777-BULKCORP": {
+"t": "2026-12-24T19:13+05:30"
+},
+"ANN-sme-106897778-BASILIC": {
+"t": "2026-12-24T19:13+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -1171,6 +1197,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
 "t": "2026-12-18T14:15+05:30"
 },
+"BASILIC": {
+"t": "2026-12-24T19:11+05:30"
+},
 "BCSSL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BCSSL_23122026155122_ReplytoQueryNSE23122026.pdf",
 "t": "2026-12-23T16:21+05:30"
@@ -1331,6 +1360,9 @@
 "pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:27+05:30"
 },
+"BULKCORP": {
+"t": "2026-12-24T19:10+05:30"
+},
 "C2C": {
 "pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_23122026145320_Updated_financials_Sept_2026_23122024.pdf",
 "t": "2026-12-23T15:03+05:30"
@@ -1489,6 +1521,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf",
 "t": "2026-12-23T14:37+05:30"
 },
+"INE027T01023": {
+"t": "2026-12-24T19:12+05:30"
+},
 "INE029N01014": {
 "t": "2026-12-22T18:05+05:30"
 },
@@ -1557,6 +1592,9 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf",
 "t": "2026-12-22T10:53+05:30"
+},
+"INE0ISX01025": {
+"t": "2026-12-24T19:11+05:30"
 },
 "INE0RGM01016": {
 "c": 1,
@@ -1864,6 +1902,9 @@
 "KUNDANMM": {
 "t": "2026-12-24T17:42+05:30"
 },
+"KUSUMGAR": {
+"t": "2026-12-24T19:11+05:30"
+},
 "LOYALTEX": {
 "t": "2026-12-24T17:44+05:30"
 },
@@ -1983,6 +2024,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf",
 "t": "2026-12-18T14:15+05:30"
 },
+"N:BASILICFLYSTUDIO": {
+"t": "2026-12-24T19:11+05:30"
+},
 "N:BEACONTRUSTEESHIP": {
 "t": "2026-12-24T16:19+05:30"
 },
@@ -2028,6 +2072,9 @@
 "N:BOMBAYCOATEDANDSPECIALSTEELS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BCSSL_23122026155122_ReplytoQueryNSE23122026.pdf",
 "t": "2026-12-23T16:21+05:30"
+},
+"N:BULKCORPINTERNATIONAL": {
+"t": "2026-12-24T19:10+05:30"
 },
 "N:C2CADVANCEDSYSTEMS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_23122026145320_Updated_financials_Sept_2026_23122024.pdf",
@@ -2227,6 +2274,9 @@
 "N:KUNDANMINERALSANDMETALS": {
 "t": "2026-12-24T17:42+05:30"
 },
+"N:KUSUMGAR": {
+"t": "2026-12-24T19:11+05:30"
+},
 "N:LOYALTEXTILEMILLS": {
 "t": "2026-12-24T17:44+05:30"
 },
@@ -2319,6 +2369,9 @@
 "N:RBMINFRACON": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RBMINFRACON_19122026165828_Outcome_signed.pdf",
 "t": "2026-12-19T17:03+05:30"
+},
+"N:RUDRAGLOBALINFRAPRODUCTS": {
+"t": "2026-12-24T19:12+05:30"
 },
 "N:SABARFLEXINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SABAR_03122026143727_Clarifiaction_Signed.pdf",
@@ -2515,6 +2568,9 @@
 "RBMINFRA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RBMINFRACON_19122026165828_Outcome_signed.pdf",
 "t": "2026-12-19T17:03+05:30"
+},
+"RUDRA": {
+"t": "2026-12-24T19:12+05:30"
 },
 "RUSTOMJEE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
@@ -2718,6 +2774,10 @@
 "t": "2026-12-24T17:44+05:30",
 "v": 1.8
 },
+"KUSUMGAR": {
+"t": "2026-12-24T19:13+05:30",
+"v": 5683.4
+},
 "LOYALTEX": {
 "t": "2026-12-24T17:49+05:30",
 "v": 113.7
@@ -2741,6 +2801,10 @@
 "PFS": {
 "t": "2026-12-23T14:38+05:30",
 "v": 1504.9
+},
+"RUDRA": {
+"t": "2026-12-24T19:13+05:30",
+"v": 142.8
 },
 "SHIVAUM": {
 "t": "2026-12-24T17:56+05:30",
