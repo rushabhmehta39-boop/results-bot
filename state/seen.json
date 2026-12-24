@@ -890,6 +890,10 @@
 "s": "old",
 "t": "2026-12-24T02:45+05:30"
 },
+"NSE-equities-IF-220550": {
+"s": "small",
+"t": "2026-12-24T18:26+05:30"
+},
 "NSE-equities-IF-220556": {
 "s": "superseded",
 "t": "2026-12-23T18:43+05:30"
@@ -1219,10 +1223,6 @@
 "BSE:514386": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bc65b42b-b392-4d17-8f9d-7325c1603eb6.pdf",
 "t": "2026-12-19T18:53+05:30"
-},
-"BSE:519319": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82269a47-030f-46a0-aec9-5035a4a103aa.pdf",
-"t": "2026-12-17T18:25+05:30"
 },
 "BSE:530733": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
@@ -1780,10 +1780,6 @@
 "INE843B01013": {
 "t": "2026-12-24T17:52+05:30"
 },
-"INE847M01011": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82269a47-030f-46a0-aec9-5035a4a103aa.pdf",
-"t": "2026-12-17T18:25+05:30"
-},
 "INE874H01015": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf",
 "t": "2026-12-18T10:57+05:30"
@@ -2183,10 +2179,6 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/901011ae-2ba7-4654-af3a-532355abaec2.pdf",
 "t": "2026-12-18T17:19+05:30"
-},
-"N:JATALIAGLOBALVENTURES": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82269a47-030f-46a0-aec9-5035a4a103aa.pdf",
-"t": "2026-12-17T18:25+05:30"
 },
 "N:KARNIKAINDUSTRIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KARNIKA_27112026181406_NSE_clarification__and_FS.pdf",
@@ -2890,22 +2882,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.xml"
-},
-"NSE-equities-IF-220550": {
-"company": "Ansal Properties & Infrastructure Limited",
-"consolidated": false,
-"filed_at": "2026-12-23T18:23:29+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "ANSALAPI",
-"t": "2026-12-23T18:24+05:30",
-"uid": "NSE-equities-IF-220550",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_220550_23122026182328_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1767817_23122026062327_WEB.xml"
 }
 },
 "posted": {
@@ -6679,7 +6655,7 @@
 "v": "INE117A01022"
 },
 "500013": {
-"t": "2026-12-23T18:43+05:30",
+"t": "2026-12-24T18:26+05:30",
 "v": "INE436A01026"
 },
 "500016": {
@@ -19985,7 +19961,7 @@
 "v": 984328000
 },
 "INE436A01026": {
-"t": "2026-12-23T18:43+05:30",
+"t": "2026-12-24T18:26+05:30",
 "v": 157400000
 },
 "INE437D01010": {
