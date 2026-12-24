@@ -392,9 +392,6 @@
 }
 },
 "ann": {
-"ANN-equities-106885980-ALKALI": {
-"t": "2026-12-21T17:57+05:30"
-},
 "ANN-equities-106892910-GNA": {
 "t": "2026-12-21T18:44+05:30"
 },
@@ -646,6 +643,9 @@
 },
 "ANN-sme-106897592-FLYSBS": {
 "t": "2026-12-24T17:56+05:30"
+},
+"ANN-sme-106897605-UTKAL": {
+"t": "2026-12-24T18:02+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -922,9 +922,9 @@
 "t": "2026-12-24T17:08+05:30"
 },
 "NSE-equities-IF-221036": {
-"n": 4,
+"n": 5,
 "s": "retry",
-"t": "2026-12-24T17:56+05:30"
+"t": "2026-12-24T18:02+05:30"
 },
 "NSE-sme-IF-219246": {
 "s": "small",
@@ -2411,6 +2411,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
 },
+"N:UTKALSPECIALITYINDUSTRIESINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UTKALIPOSME_15122026100813_ReplyNSE15122026-Utkal.pdf",
+"t": "2026-12-24T17:58+05:30"
+},
 "N:VASUDHAGAMAENTERPRISES": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e4b75e8-2b56-4690-844f-68f93439aa4f.pdf",
@@ -2581,6 +2585,10 @@
 "UNIVAFOODS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
 "t": "2026-12-18T14:42+05:30"
+},
+"UTKAL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UTKALIPOSME_15122026100813_ReplyNSE15122026-Utkal.pdf",
+"t": "2026-12-24T17:58+05:30"
 },
 "VINEETLAB": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VINEETLAB_09102026150453_Upload_FF.pdf",
