@@ -576,6 +576,18 @@
 "ANN-sme-106897136-EMMIL": {
 "t": "2026-12-24T15:34+05:30"
 },
+"ANN-sme-106897140-COREIN": {
+"t": "2026-12-24T15:40+05:30"
+},
+"ANN-sme-106897142-AESTHETIK": {
+"t": "2026-12-24T15:40+05:30"
+},
+"ANN-sme-106897145-ENVIRO": {
+"t": "2026-12-24T15:40+05:30"
+},
+"ANN-sme-106897150-ACTIVEINFR": {
+"t": "2026-12-24T15:40+05:30"
+},
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
 },
@@ -1018,6 +1030,9 @@
 "ACETEC": {
 "t": "2026-12-24T12:13+05:30"
 },
+"ACTIVEINFR": {
+"t": "2026-12-24T15:36+05:30"
+},
 "ADL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ADL_22122026100840_results_revised_merged.pdf",
 "t": "2026-12-21T14:46+05:30"
@@ -1025,6 +1040,9 @@
 "AEROPLANE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ACJKEL12_11122026133827_Amir_Chand_Reply_to_NSE_Query_signed.pdf",
 "t": "2026-12-22T10:41+05:30"
+},
+"AESTHETIK": {
+"t": "2026-12-24T15:35+05:30"
 },
 "AGASTYAEN": {
 "t": "2026-12-24T12:16+05:30"
@@ -1233,6 +1251,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
 "t": "2026-12-21T17:20+05:30"
 },
+"COREIN": {
+"t": "2026-12-24T15:34+05:30"
+},
 "CREATIVEYE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CREATIVEYE_22122026161327_clarification_letter_cel.pdf",
 "t": "2026-12-22T16:33+05:30"
@@ -1265,6 +1286,9 @@
 },
 "ENCOMPAS": {
 "t": "2026-12-24T12:17+05:30"
+},
+"ENVIRO": {
+"t": "2026-12-24T15:35+05:30"
 },
 "ESDS": {
 "c": 1,
@@ -1729,6 +1753,12 @@
 "N:ACETECHECOMMERCE": {
 "t": "2026-12-24T12:13+05:30"
 },
+"N:ACTIVEINFRASTRUCTURES": {
+"t": "2026-12-24T15:36+05:30"
+},
+"N:AESTHETIKENGINEERS": {
+"t": "2026-12-24T15:35+05:30"
+},
 "N:AGASTYAENERGYANDINFRASTRUCTURE": {
 "t": "2026-12-24T12:16+05:30"
 },
@@ -1841,6 +1871,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
 "t": "2026-12-21T17:20+05:30"
 },
+"N:COREINTEGRACONSULTINGSERVICES": {
+"t": "2026-12-24T15:34+05:30"
+},
 "N:CREATIVEEYE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/CREATIVEYE_22122026161327_clarification_letter_cel.pdf",
 "t": "2026-12-22T16:33+05:30"
@@ -1886,6 +1919,9 @@
 },
 "N:ENERGYMISSIONMACHINERIESINDIA": {
 "t": "2026-12-24T15:33+05:30"
+},
+"N:ENVIROTECHSYSTEMS": {
+"t": "2026-12-24T15:35+05:30"
 },
 "N:ESDSSOFTWARESOLUTION": {
 "c": 1,
