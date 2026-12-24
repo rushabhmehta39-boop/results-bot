@@ -622,6 +622,10 @@
 "s": "small",
 "t": "2026-12-21T08:28+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_511122_24122026131142_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-24T15:22+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_519319_17122026182654_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-17T20:34+05:30"
@@ -2474,22 +2478,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_511122_24122026131142_IFIndAs.xml": {
-"company": "First Custodian Fund India Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "511122",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-24T13:17+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_511122_24122026131142_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_511122_24122026131142_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_511122_24122026131142_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml": {
 "company": "Swara Baby Products Ltd",
 "consolidated": false,
@@ -7278,7 +7266,7 @@
 "v": "INE527B01020"
 },
 "511122": {
-"t": "2026-11-13T21:31+05:30",
+"t": "2026-12-24T15:22+05:30",
 "v": "INE609B01018"
 },
 "511131": {
@@ -20708,7 +20696,7 @@
 "v": 12023600
 },
 "INE609B01018": {
-"t": "2026-11-13T21:31+05:30",
+"t": "2026-12-24T15:22+05:30",
 "v": 1500000
 },
 "INE609D01014": {
