@@ -488,6 +488,9 @@
 "ANN-equities-106896403-ZEELEARN": {
 "t": "2026-12-24T10:42+05:30"
 },
+"ANN-equities-106896607-AGASTYAEN": {
+"t": "2026-12-24T12:18+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -529,6 +532,18 @@
 },
 "ANN-sme-106895938-SHREESIDHI": {
 "t": "2026-12-23T20:29+05:30"
+},
+"ANN-sme-106896598-BHADORA": {
+"t": "2026-12-24T12:18+05:30"
+},
+"ANN-sme-106896599-ACETEC": {
+"t": "2026-12-24T12:18+05:30"
+},
+"ANN-sme-106896606-BMISL": {
+"t": "2026-12-24T12:18+05:30"
+},
+"ANN-sme-106896609-ENCOMPAS": {
+"t": "2026-12-24T12:18+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -815,11 +830,6 @@
 "s": "small",
 "t": "2026-12-18T11:10+05:30"
 },
-"NSE-sme-IF-219253": {
-"n": 6,
-"s": "failed",
-"t": "2026-12-17T12:16+05:30"
-},
 "NSE-sme-IF-219298": {
 "s": "old",
 "t": "2026-12-18T01:18+05:30"
@@ -966,6 +976,9 @@
 }
 },
 "fresh": {
+"ACETEC": {
+"t": "2026-12-24T12:13+05:30"
+},
 "ADL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ADL_22122026100840_results_revised_merged.pdf",
 "t": "2026-12-21T14:46+05:30"
@@ -973,6 +986,9 @@
 "AEROPLANE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ACJKEL12_11122026133827_Amir_Chand_Reply_to_NSE_Query_signed.pdf",
 "t": "2026-12-22T10:41+05:30"
+},
+"AGASTYAEN": {
+"t": "2026-12-24T12:16+05:30"
 },
 "ALKALI": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
@@ -1004,9 +1020,15 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
 },
+"BHADORA": {
+"t": "2026-12-24T12:12+05:30"
+},
 "BLBLIMITED": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf",
 "t": "2026-12-21T11:10+05:30"
+},
+"BMISL": {
+"t": "2026-12-24T12:15+05:30"
 },
 "BSE:500013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7069a705-2d2f-4bce-b156-f2be4cb418a8.pdf",
@@ -1183,6 +1205,9 @@
 "DSSL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
 "t": "2026-12-21T10:09+05:30"
+},
+"ENCOMPAS": {
+"t": "2026-12-24T12:17+05:30"
 },
 "ESDS": {
 "c": 1,
@@ -1506,6 +1531,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf",
 "t": "2026-12-21T17:30+05:30"
 },
+"INE753W01010": {
+"t": "2026-12-24T12:16+05:30"
+},
 "INE763I01026": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf",
@@ -1614,9 +1642,15 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf",
 "t": "2026-12-22T10:53+05:30"
 },
+"N:ACETECHECOMMERCE": {
+"t": "2026-12-24T12:13+05:30"
+},
 "N:AFENTERPRISES": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9522137-a04a-4bdf-846d-18b5ecd5d8e9.pdf",
 "t": "2026-12-17T13:21+05:30"
+},
+"N:AGASTYAENERGYANDINFRASTRUCTURE": {
+"t": "2026-12-24T12:16+05:30"
 },
 "N:ALKALIMETALS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
@@ -1677,6 +1711,12 @@
 "N:BELRISEINDUSTRIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
+},
+"N:BENCHMARKINFOTECHSERVICES": {
+"t": "2026-12-24T12:15+05:30"
+},
+"N:BHADORAINDUSTRIES": {
+"t": "2026-12-24T12:12+05:30"
 },
 "N:BIRLATRANSASIACARPETS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a02b2722-eb37-451c-9c42-4a23901826e5.pdf",
@@ -1748,6 +1788,9 @@
 "N:ENCODEPACKAGINGINDIA": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
 "t": "2026-12-18T12:28+05:30"
+},
+"N:ENCOMPASSDESIGNINDIA": {
+"t": "2026-12-24T12:17+05:30"
 },
 "N:ESDSSOFTWARESOLUTION": {
 "c": 1,
@@ -2212,6 +2255,10 @@
 }
 },
 "mcap": {
+"AGASTYAEN": {
+"t": "2026-12-24T12:18+05:30",
+"v": 198.6
+},
 "BCSSL": {
 "t": "2026-12-23T16:26+05:30",
 "v": 510.1
