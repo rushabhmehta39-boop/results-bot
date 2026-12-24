@@ -576,9 +576,6 @@
 "BANN-4c5514f4-4e1d-4cad-baba-8bd7ca2737ca": {
 "t": "2026-12-21T18:09+05:30"
 },
-"BANN-7c8bb1e5-bb70-44e2-8f72-51bd3e6ca167": {
-"t": "2026-12-21T15:05+05:30"
-},
 "BANN-7d37591e-2df1-4bb7-95a1-1acc841319cc": {
 "t": "2026-12-23T14:19+05:30"
 },
@@ -600,6 +597,10 @@
 "BSE-IFOtherthan_544883_17122026201543_IFOtherthan.xml": {
 "s": "small",
 "t": "2026-12-18T08:05+05:30"
+},
+"BSE-IFOtherthan_544928_2412202613255_IFOtherthan.xml": {
+"s": "small",
+"t": "2026-12-24T15:10+05:30"
 },
 "BSE-IFOtherthan_545019_2112202618348_IFOtherthan.xml": {
 "s": "dup",
@@ -1123,10 +1124,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f58df40-4097-4858-84ca-4735f98c41d8.pdf",
 "t": "2026-12-21T18:27+05:30"
 },
-"BSE:539099": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4343d2e9-74b0-48f4-a778-487106eb9c7c.pdf",
-"t": "2026-12-17T15:04+05:30"
-},
 "BSE:539291": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e4b75e8-2b56-4690-844f-68f93439aa4f.pdf",
@@ -1329,7 +1326,7 @@
 },
 "INE05GT01023": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
 "t": "2026-12-23T19:24+05:30"
 },
@@ -1432,7 +1429,7 @@
 },
 "INE1CDT01026": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60355a51-72d0-45d9-a09c-8db047de1256.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T13:29+05:30"
 },
@@ -1729,10 +1726,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64582caf-f85d-4a88-8c29-2edfaf580e96.pdf",
 "t": "2026-12-19T16:26+05:30"
 },
-"N:ATHENACONSTRUCTIONS": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4343d2e9-74b0-48f4-a778-487106eb9c7c.pdf",
-"t": "2026-12-17T15:04+05:30"
-},
 "N:ATLANTAA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
 "t": "2026-12-21T18:52+05:30"
@@ -1920,7 +1913,7 @@
 },
 "N:INTEGRISMEDTECH": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
 "t": "2026-12-23T19:21+05:30"
 },
@@ -2085,7 +2078,7 @@
 },
 "N:SWARABABYPRODUCTS": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60355a51-72d0-45d9-a09c-8db047de1256.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T13:29+05:30"
 },
@@ -2489,22 +2482,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-IFOtherthan_544928_2412202613255_IFOtherthan.xml": {
-"company": "Century Business Media Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "544928",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-24T13:06+05:30",
-"uid": "BSE-IFOtherthan_544928_2412202613255_IFOtherthan.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544928_2412202613255_IFOtherthan.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_544928_2412202613255_IFOtherthan.xml"
-},
 "BSE-Integrated_Finance_Ind_As_511122_24122026131142_IFIndAs.xml": {
 "company": "First Custodian Fund India Ltd",
 "consolidated": false,
@@ -13729,7 +13706,7 @@
 "v": "INE0SVD01012"
 },
 "544928": {
-"t": "2026-11-10T23:49+05:30",
+"t": "2026-12-24T15:09+05:30",
 "v": "INE16VF01010"
 },
 "544931": {
@@ -17335,7 +17312,7 @@
 "v": 136990000
 },
 "INE16VF01010": {
-"t": "2026-11-10T23:49+05:30",
+"t": "2026-12-24T15:09+05:30",
 "v": 8761300
 },
 "INE16VK01010": {
