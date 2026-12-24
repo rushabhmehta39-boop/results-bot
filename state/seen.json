@@ -160,6 +160,14 @@
 "pdf": 6,
 "t": "2026-12-22T10:34+05:30"
 },
+"INE0YD401026": {
+"d": "2026-12-24",
+"mcap": 9629.6,
+"mid": 1117,
+"n": "JAINRESOURCERECYCLING",
+"pdf": 6,
+"t": "2026-12-24T10:19+05:30"
+},
 "INE178A01016": {
 "d": "2026-12-23",
 "mcap": 17467.3,
@@ -271,6 +279,14 @@
 "n": "INFOBEANSTECHNOLOGIES",
 "pdf": 6,
 "t": "2026-12-21T17:28+05:30"
+},
+"JAINREC": {
+"d": "2026-12-24",
+"mcap": 9629.6,
+"mid": 1117,
+"n": "JAINRESOURCERECYCLING",
+"pdf": 6,
+"t": "2026-12-24T10:19+05:30"
 },
 "KRISHIVAL": {
 "d": "2026-12-22",
@@ -391,9 +407,6 @@
 "ANN-equities-106885980-ALKALI": {
 "t": "2026-12-21T17:57+05:30"
 },
-"ANN-equities-106892239-DSSL": {
-"t": "2026-12-21T10:14+05:30"
-},
 "ANN-equities-106892272-VINEETLAB": {
 "t": "2026-12-21T10:44+05:30"
 },
@@ -489,6 +502,9 @@
 },
 "ANN-equities-106895883-INTEGRIS": {
 "t": "2026-12-23T19:31+05:30"
+},
+"ANN-equities-106896368-JAINREC": {
+"t": "2026-12-24T10:19+05:30"
 },
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
@@ -1339,6 +1355,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BCSSL_23122026155122_ReplytoQueryNSE23122026.pdf",
 "t": "2026-12-23T16:21+05:30"
 },
+"INE0YD401026": {
+"pdf": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf",
+"t": "2026-12-24T10:14+05:30"
+},
 "INE108E01023": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUNDARAM_17122026111553_ClarificationLetterFinancials.pdf",
 "t": "2026-12-17T11:24+05:30"
@@ -1582,6 +1602,10 @@
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
 "t": "2026-12-23T19:24+05:30"
 },
+"JAINREC": {
+"pdf": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf",
+"t": "2026-12-24T10:14+05:30"
+},
 "KARNIKA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KARNIKA_27112026181406_NSE_clarification__and_FS.pdf",
 "t": "2026-12-21T18:12+05:30"
@@ -1815,6 +1839,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
 "t": "2026-12-23T19:21+05:30"
+},
+"N:JAINRESOURCERECYCLING": {
+"pdf": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf",
+"t": "2026-12-24T10:14+05:30"
 },
 "N:JANUSCORPORATION": {
 "c": 1,
@@ -2241,10 +2269,6 @@
 "t": "2026-12-22T16:34+05:30",
 "v": 10.2
 },
-"DHRUV": {
-"t": "2026-12-22T10:16+05:30",
-"v": 42.7
-},
 "ESDS": {
 "t": "2026-12-22T10:52+05:30",
 "v": 12158.3
@@ -2252,6 +2276,10 @@
 "FCSSOFT": {
 "t": "2026-12-22T10:28+05:30",
 "v": 215.4
+},
+"JAINREC": {
+"t": "2026-12-24T10:19+05:30",
+"v": 9629.6
 },
 "KRISHIVAL": {
 "t": "2026-12-22T10:22+05:30",
