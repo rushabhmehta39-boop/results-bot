@@ -104,6 +104,14 @@
 "pdf": 6,
 "t": "2026-12-21T18:44+05:30"
 },
+"HEROMOTORS": {
+"d": "2026-12-24",
+"mcap": 4671.4,
+"mid": 1118,
+"n": "HEROMOTORS",
+"pdf": 6,
+"t": "2026-12-24T12:30+05:30"
+},
 "INE00Y201027": {
 "d": "2026-12-21",
 "mcap": 2376.1,
@@ -111,6 +119,14 @@
 "n": "FLAIRWRITINGINDUSTRIES",
 "pdf": 6,
 "t": "2026-12-21T09:57+05:30"
+},
+"INE012G01022": {
+"d": "2026-12-24",
+"mcap": 4671.4,
+"mid": 1118,
+"n": "HEROMOTORS",
+"pdf": 6,
+"t": "2026-12-24T12:30+05:30"
 },
 "INE05TO01019": {
 "d": "2026-12-22",
@@ -497,6 +513,9 @@
 "ANN-equities-106896670-DIAMINESQ": {
 "t": "2026-12-24T12:24+05:30"
 },
+"ANN-equities-106896676-HEROMOTORS": {
+"t": "2026-12-24T12:30+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -550,6 +569,9 @@
 },
 "ANN-sme-106896609-ENCOMPAS": {
 "t": "2026-12-24T12:18+05:30"
+},
+"ANN-sme-106896681-ECOLINE": {
+"t": "2026-12-24T12:30+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -832,6 +854,10 @@
 "s": "posted",
 "t": "2026-12-23T22:17+05:30"
 },
+"NSE-equities-IF-220660": {
+"s": "superseded",
+"t": "2026-12-24T12:30+05:30"
+},
 "NSE-sme-IF-219246": {
 "s": "small",
 "t": "2026-12-18T11:10+05:30"
@@ -923,6 +949,9 @@
 "BSE|544595|2026-09-30": {
 "t": "2026-12-22T15:47+05:30"
 },
+"BSE|544936|2026-09-30": {
+"t": "2026-12-24T12:30+05:30"
+},
 "BSE|545019|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
 },
@@ -961,6 +990,9 @@
 },
 "NSE|BAHETI|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
+},
+"NSE|HEROMOTORS|2026-09-30": {
+"t": "2026-12-24T12:30+05:30"
 },
 "NSE|INTEGRIS|2026-09-30": {
 "t": "2026-12-23T22:16+05:30"
@@ -1219,6 +1251,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
 "t": "2026-12-21T10:09+05:30"
 },
+"ECOLINE": {
+"t": "2026-12-24T12:27+05:30"
+},
 "ENCOMPAS": {
 "t": "2026-12-24T12:17+05:30"
 },
@@ -1258,6 +1293,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/HALDER_17122026171639_NSE_Clarification-_IFS_XBRL.pdf",
 "t": "2026-12-17T17:37+05:30"
 },
+"HEROMOTORS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PROJECTOMA_24122026120627_HML_Reponse_to_NSE_Query_24122026.pdf",
+"t": "2026-12-24T12:25+05:30"
+},
 "IDENTICAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/IDENTICAL_17122026182718_NSE_Reply.pdf",
 "t": "2026-12-18T12:44+05:30"
@@ -1274,6 +1313,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
 "t": "2026-12-21T09:57+05:30"
+},
+"INE012G01022": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PROJECTOMA_24122026120627_HML_Reponse_to_NSE_Query_24122026.pdf",
+"t": "2026-12-24T12:25+05:30"
 },
 "INE024L01019": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf",
@@ -1812,6 +1855,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
 "t": "2026-12-21T10:09+05:30"
 },
+"N:ECOLINEEXIM": {
+"t": "2026-12-24T12:27+05:30"
+},
 "N:ENCODEPACKAGINGINDIA": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af3ea8d-1057-49a4-ac8b-805030d54468.pdf",
 "t": "2026-12-18T12:28+05:30"
@@ -1866,6 +1912,10 @@
 "N:HARYANAFINANCIALCORPORATION": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95a80130-9a00-4e31-a913-6bfe61349583.pdf",
 "t": "2026-12-21T17:15+05:30"
+},
+"N:HEROMOTORS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PROJECTOMA_24122026120627_HML_Reponse_to_NSE_Query_24122026.pdf",
+"t": "2026-12-24T12:25+05:30"
 },
 "N:IDENTICALBRAINSSTUDIOS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/IDENTICAL_17122026182718_NSE_Reply.pdf",
@@ -2318,6 +2368,10 @@
 "t": "2026-12-24T12:24+05:30",
 "v": 251.3
 },
+"HEROMOTORS": {
+"t": "2026-12-24T12:30+05:30",
+"v": 4671.4
+},
 "JAINREC": {
 "t": "2026-12-24T10:19+05:30",
 "v": 9629.6
@@ -2442,6 +2496,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_544936_24122026112518_IFIndAs.xml": {
+"company": "Hero Motors Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "544936",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-24T12:30+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_544936_24122026112518_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544936_24122026112518_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_544936_24122026112518_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml": {
 "company": "Swara Baby Products Ltd",
 "consolidated": false,
