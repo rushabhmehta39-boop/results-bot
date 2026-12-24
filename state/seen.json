@@ -8,6 +8,13 @@
 "pdf": 6,
 "t": "2026-12-22T10:46+05:30"
 },
+"ASALCBR": {
+"d": "2026-12-24",
+"mcap": 907.7,
+"mid": 1121,
+"n": "ASSOCIATEDALCOHOLSANDBREWERIES",
+"t": "2026-12-24T17:49+05:30"
+},
 "BELDING": {
 "d": "2026-12-21",
 "mcap": 1087.7,
@@ -143,6 +150,13 @@
 "n": "SHANTIGOLDINTERNATIONAL",
 "pdf": 6,
 "t": "2026-12-22T10:40+05:30"
+},
+"INE073G01016": {
+"d": "2026-12-24",
+"mcap": 907.7,
+"mid": 1121,
+"n": "ASSOCIATEDALCOHOLSANDBREWERIES",
+"t": "2026-12-24T17:49+05:30"
 },
 "INE0DRI01029": {
 "d": "2026-12-22",
@@ -510,6 +524,12 @@
 "ANN-equities-106897528-KUNDANMM": {
 "t": "2026-12-24T17:44+05:30"
 },
+"ANN-equities-106897536-LOYALTEX": {
+"t": "2026-12-24T17:49+05:30"
+},
+"ANN-equities-106897540-ASALCBR": {
+"t": "2026-12-24T17:49+05:30"
+},
 "ANN-sme-106884626-KARNIKA": {
 "t": "2026-12-21T18:15+05:30"
 },
@@ -611,6 +631,15 @@
 },
 "ANN-sme-106897532-EVENTIONS": {
 "t": "2026-12-24T17:44+05:30"
+},
+"ANN-sme-106897533-AGNI": {
+"t": "2026-12-24T17:49+05:30"
+},
+"ANN-sme-106897535-TEJASCARGO": {
+"t": "2026-12-24T17:49+05:30"
+},
+"ANN-sme-106897546-ABH": {
+"t": "2026-12-24T17:49+05:30"
 },
 "BANN-0d1655ae-3e13-4763-9601-7ec82b1c5664": {
 "t": "2026-12-23T18:19+05:30"
@@ -887,9 +916,9 @@
 "t": "2026-12-24T17:08+05:30"
 },
 "NSE-equities-IF-221036": {
-"n": 2,
+"n": 3,
 "s": "retry",
-"t": "2026-12-24T17:44+05:30"
+"t": "2026-12-24T17:49+05:30"
 },
 "NSE-sme-IF-219246": {
 "s": "small",
@@ -964,9 +993,6 @@
 "BSE|500013|2026-09-30": {
 "t": "2026-12-23T18:24+05:30"
 },
-"BSE|500342|2026-09-30": {
-"t": "2026-12-21T17:45+05:30"
-},
 "BSE|503685|2026-09-30": {
 "t": "2026-12-21T18:14+05:30"
 },
@@ -1009,9 +1035,6 @@
 "BSE|545051|2026-09-30": {
 "t": "2026-12-22T06:23+05:30"
 },
-"NSE SME|ANONDITA|2026-09-30": {
-"t": "2026-12-21T17:45+05:30"
-},
 "NSE SME|BAHETI|2026-09-30": {
 "t": "2026-12-21T18:38+05:30"
 },
@@ -1051,9 +1074,6 @@
 "NSE|ORKLAINDIA|2026-09-30": {
 "t": "2026-12-22T15:47+05:30"
 },
-"NSE|PRUDMOULI|2026-09-30": {
-"t": "2026-12-21T17:45+05:30"
-},
 "NSE|SITINET|2025-12-31": {
 "t": "2026-12-24T17:02+05:30"
 },
@@ -1065,6 +1085,9 @@
 }
 },
 "fresh": {
+"ABH": {
+"t": "2026-12-24T17:47+05:30"
+},
 "ACETEC": {
 "t": "2026-12-24T12:13+05:30"
 },
@@ -1085,6 +1108,9 @@
 "AGASTYAEN": {
 "t": "2026-12-24T12:16+05:30"
 },
+"AGNI": {
+"t": "2026-12-24T17:44+05:30"
+},
 "ALKALI": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
 "t": "2026-12-21T17:52+05:30"
@@ -1101,6 +1127,9 @@
 },
 "ARENTERP": {
 "t": "2026-12-24T15:32+05:30"
+},
+"ASALCBR": {
+"t": "2026-12-24T17:46+05:30"
 },
 "ATCENERGY": {
 "t": "2026-12-24T17:31+05:30"
@@ -1456,6 +1485,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SHANTIGOLD_09122026111707_FS_Clarification_Letter_SGIL.pdf",
 "t": "2026-12-22T10:36+05:30"
 },
+"INE073G01016": {
+"t": "2026-12-24T17:46+05:30"
+},
 "INE075K01013": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cdfdd6a-0f9e-4e0f-898f-1a1e2389a430.pdf",
 "t": "2026-12-18T22:24+05:30"
@@ -1765,6 +1797,9 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/24115f37-9c52-4e84-a53b-512756f445b2.pdf",
 "t": "2026-12-24T16:53+05:30"
 },
+"INE970D01010": {
+"t": "2026-12-24T17:44+05:30"
+},
 "INFOBEAN": {
 "pdf": "https://nsearchives.nseindia.in/corporate/INFOBEAN_09122026195332_Clarification_09122026pdf.pdf",
 "t": "2026-12-21T17:24+05:30"
@@ -1792,6 +1827,9 @@
 },
 "KUNDANMM": {
 "t": "2026-12-24T17:42+05:30"
+},
+"LOYALTEX": {
+"t": "2026-12-24T17:44+05:30"
 },
 "MANBA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf",
@@ -1821,6 +1859,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf",
 "t": "2026-12-22T10:53+05:30"
 },
+"N:ABHHEALTHCARE": {
+"t": "2026-12-24T17:47+05:30"
+},
 "N:ACETECHECOMMERCE": {
 "t": "2026-12-24T12:13+05:30"
 },
@@ -1832,6 +1873,9 @@
 },
 "N:AGASTYAENERGYANDINFRASTRUCTURE": {
 "t": "2026-12-24T12:16+05:30"
+},
+"N:AGNIGREENPOWER": {
+"t": "2026-12-24T17:44+05:30"
 },
 "N:ALKALIMETALS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf",
@@ -1862,6 +1906,9 @@
 "N:ARCHIDPLYDECOR": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ADL_22122026100840_results_revised_merged.pdf",
 "t": "2026-12-21T14:46+05:30"
+},
+"N:ASSOCIATEDALCOHOLSANDBREWERIES": {
+"t": "2026-12-24T17:46+05:30"
 },
 "N:ASTONEALABS": {
 "c": 1,
@@ -2125,6 +2172,9 @@
 "N:KUNDANMINERALSANDMETALS": {
 "t": "2026-12-24T17:42+05:30"
 },
+"N:LOYALTEXTILEMILLS": {
+"t": "2026-12-24T17:44+05:30"
+},
 "N:MAESTROSELECTRONICSANDTELECOMMUNICATIONSSYSTEMS": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81042628-9cde-46ed-97d6-f6a5cc249afb.pdf",
@@ -2278,6 +2328,10 @@
 "N:TALWALKARSBETTERVALUEFITNESS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TALWALKARS1_02122026122412_Clarification_Letter_FIn_Result_30092026_Signed.pdf",
 "t": "2026-12-21T17:46+05:30"
+},
+"N:TEJASCARGOINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TEJASCARGOINDIA_17122026161147_Clarification_letter_MAR_and_FS_with_report.pdf",
+"t": "2026-12-24T17:44+05:30"
 },
 "N:TIJARIAPOLYPIPES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
@@ -2460,6 +2514,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf",
 "t": "2026-12-21T17:49+05:30"
 },
+"TEJASCARGO": {
+"pdf": "https://nsearchives.nseindia.in/corporate/TEJASCARGOINDIA_17122026161147_Clarification_letter_MAR_and_FS_with_report.pdf",
+"t": "2026-12-24T17:44+05:30"
+},
 "TIJARIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf",
 "t": "2026-12-21T11:09+05:30"
@@ -2515,6 +2573,10 @@
 "t": "2026-12-24T12:18+05:30",
 "v": 198.6
 },
+"ASALCBR": {
+"t": "2026-12-24T17:49+05:30",
+"v": 907.7
+},
 "BCSSL": {
 "t": "2026-12-23T16:26+05:30",
 "v": 510.1
@@ -2566,6 +2628,10 @@
 "KUNDANMM": {
 "t": "2026-12-24T17:44+05:30",
 "v": 1.8
+},
+"LOYALTEX": {
+"t": "2026-12-24T17:49+05:30",
+"v": 113.7
 },
 "MANORG": {
 "t": "2026-12-24T15:34+05:30",
