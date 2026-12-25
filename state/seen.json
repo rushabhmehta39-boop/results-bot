@@ -989,6 +989,14 @@
 "s": "dup",
 "t": "2026-12-25T15:06+05:30"
 },
+"NSE-equities-IF-221284": {
+"s": "small",
+"t": "2026-12-25T16:22+05:30"
+},
+"NSE-equities-IF-221286": {
+"s": "superseded",
+"t": "2026-12-25T16:22+05:30"
+},
 "NSE-sme-IF-219394": {
 "s": "old",
 "t": "2026-12-19T01:06+05:30"
@@ -1080,6 +1088,9 @@
 "BSE|545050|2026-09-30": {
 "t": "2026-12-23T22:16+05:30"
 },
+"BSE|545055|2026-09-30": {
+"t": "2026-12-25T16:21+05:30"
+},
 "NSE SME|SHREESIDHI|2026-09-30": {
 "t": "2026-12-23T20:29+05:30"
 },
@@ -1100,6 +1111,9 @@
 },
 "NSE|MATANGI|2026-09-30": {
 "t": "2026-12-24T17:37+05:30"
+},
+"NSE|MEHTAHITEC|2026-09-30": {
+"t": "2026-12-25T16:21+05:30"
 },
 "NSE|MIRZAINT|2026-09-30": {
 "t": "2026-12-23T17:14+05:30"
@@ -2996,6 +3010,22 @@
 "uid": "BSE-Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.xml": {
+"company": "Mehta Hitech Industries Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545055",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-25T16:21+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.xml"
 }
 },
 "posted": {
@@ -14379,6 +14409,10 @@
 "t": "2026-12-22T08:02+05:30",
 "v": "INE077301021"
 },
+"545055": {
+"t": "2026-12-25T16:21+05:30",
+"v": "INE1FZX01016"
+},
 "570005": {
 "t": "2026-11-14T08:06+05:30",
 "v": "INE224E01036"
@@ -18188,6 +18222,10 @@
 "INE1FY301017": {
 "t": "2026-11-23T22:17+05:30",
 "v": 9566800
+},
+"INE1FZX01016": {
+"t": "2026-12-25T16:21+05:30",
+"v": 17656000
 },
 "INE1G2W01011": {
 "t": "2026-11-12T22:03+05:30",
