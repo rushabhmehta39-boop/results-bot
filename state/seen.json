@@ -1001,6 +1001,11 @@
 "s": "small",
 "t": "2026-12-24T18:08+05:30"
 },
+"NSE-equities-IF-221235": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-25T14:30+05:30"
+},
 "NSE-sme-IF-219394": {
 "s": "old",
 "t": "2026-12-19T01:06+05:30"
@@ -1065,14 +1070,14 @@
 "BSE|511122|2026-09-30": {
 "t": "2026-12-24T13:17+05:30"
 },
+"BSE|532430|2026-09-30": {
+"t": "2026-12-25T14:29+05:30"
+},
 "BSE|532795|2025-12-31": {
 "t": "2026-12-24T17:02+05:30"
 },
 "BSE|539291|2026-06-30": {
 "t": "2026-12-22T18:07+05:30"
-},
-"BSE|542924|2026-09-30": {
-"t": "2026-12-22T14:30+05:30"
 },
 "BSE|543305|2026-09-30": {
 "t": "2026-12-22T19:05+05:30"
@@ -1100,6 +1105,9 @@
 },
 "NSE|ANSALAPI|2026-09-30": {
 "t": "2026-12-23T18:24+05:30"
+},
+"NSE|BFUTILITIE|2026-06-30": {
+"t": "2026-12-25T14:29+05:30"
 },
 "NSE|HEROMOTORS|2026-09-30": {
 "t": "2026-12-24T12:30+05:30"
@@ -3030,7 +3038,40 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml": {
+"company": "BF Utilities Ltd-$",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "532430",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-25T14:29+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml"
+},
+"NSE-equities-IF-221235": {
+"company": "BF Utilities Limited",
+"consolidated": true,
+"filed_at": "2026-12-25T14:27:35+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-06-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "BFUTILITIE",
+"t": "2026-12-25T14:29+05:30",
+"uid": "NSE-equities-IF-221235",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221235_25122026142734_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768609_25122026022734_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
