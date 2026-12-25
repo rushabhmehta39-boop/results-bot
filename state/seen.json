@@ -1002,9 +1002,9 @@
 "t": "2026-12-24T18:08+05:30"
 },
 "NSE-equities-IF-221235": {
-"n": 2,
+"n": 3,
 "s": "retry",
-"t": "2026-12-25T14:36+05:30"
+"t": "2026-12-25T14:42+05:30"
 },
 "NSE-sme-IF-219394": {
 "s": "old",
@@ -1721,10 +1721,6 @@
 "INE263M01029": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
 "t": "2026-12-21T11:15+05:30"
-},
-"INE275F01019": {
-"pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
-"t": "2026-12-18T14:42+05:30"
 },
 "INE285H01022": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf",
@@ -2557,10 +2553,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67907336-6b36-42c4-82af-e83eb1445495.pdf",
 "t": "2026-12-18T17:08+05:30"
 },
-"N:UNIVAFOODS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
-"t": "2026-12-18T14:42+05:30"
-},
 "N:UTKALSPECIALITYINDUSTRIESINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/UTKALIPOSME_15122026100813_ReplyNSE15122026-Utkal.pdf",
 "t": "2026-12-24T17:58+05:30"
@@ -2739,10 +2731,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/UNIINFO_14122026173137_Clarification_Letter_NSE.pdf",
 "t": "2026-12-23T15:35+05:30"
 },
-"UNIVAFOODS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/univa_18122026133928_Univa_Clarification_sd.pdf",
-"t": "2026-12-18T14:42+05:30"
-},
 "UTKAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/UTKALIPOSME_15122026100813_ReplyNSE15122026-Utkal.pdf",
 "t": "2026-12-24T17:58+05:30"
@@ -2837,14 +2825,6 @@
 "t": "2026-12-23T19:24+05:30",
 "v": 6672.0
 },
-"CHENNPETRO": {
-"t": "2026-12-23T14:38+05:30",
-"v": 17467.3
-},
-"CINEVISTA": {
-"t": "2026-12-23T14:38+05:30",
-"v": 75.4
-},
 "DIAMINESQ": {
 "t": "2026-12-24T12:24+05:30",
 "v": 251.3
@@ -2884,10 +2864,6 @@
 "MIRZAINT": {
 "t": "2026-12-23T17:14+05:30",
 "v": 431.3
-},
-"PFS": {
-"t": "2026-12-23T14:38+05:30",
-"v": 1504.9
 },
 "RUDRA": {
 "t": "2026-12-24T19:13+05:30",
