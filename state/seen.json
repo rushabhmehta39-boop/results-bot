@@ -29,6 +29,14 @@
 "n": "ADITYAVISION",
 "t": "2026-12-24T19:37+05:30"
 },
+"BFUTILITIE": {
+"d": "2026-12-25",
+"mcap": 1624.4,
+"mid": 1128,
+"n": "BFUTILITIES",
+"pdf": 6,
+"t": "2026-12-25T14:00+05:30"
+},
 "BSE:530927": {
 "d": "2026-12-21",
 "mcap": 1057.3,
@@ -208,6 +216,14 @@
 "n": "SWARABABYPRODUCTS",
 "pdf": 6,
 "t": "2026-12-23T13:30+05:30"
+},
+"INE243D01012": {
+"d": "2026-12-25",
+"mcap": 1624.4,
+"mid": 1128,
+"n": "BFUTILITIES",
+"pdf": 6,
+"t": "2026-12-25T14:00+05:30"
 },
 "INE344S01016": {
 "d": "2026-12-21",
@@ -493,6 +509,12 @@
 },
 "ANN-equities-106897832-STEAMHOUSE": {
 "t": "2026-12-24T19:37+05:30"
+},
+"ANN-equities-106898297-BFUTILITIE": {
+"t": "2026-12-25T14:00+05:30"
+},
+"ANN-equities-106898299-BFUTILITIE": {
+"t": "2026-12-25T14:00+05:30"
 },
 "ANN-sme-106895209-SAJHOTELS": {
 "t": "2026-12-23T14:45+05:30"
@@ -1224,6 +1246,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BELRISE_23112026190534_BELRISE_Reply_to_NSE_on_standalone_audit_report_23112026_.pdf",
 "t": "2026-12-19T16:59+05:30"
 },
+"BFUTILITIE": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
+"t": "2026-12-25T13:57+05:30"
+},
 "BHADORA": {
 "t": "2026-12-24T12:12+05:30"
 },
@@ -1672,6 +1699,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/CREATIVEYE_22122026161327_clarification_letter_cel.pdf",
 "t": "2026-12-22T16:33+05:30"
 },
+"INE243D01012": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
+"t": "2026-12-25T13:57+05:30"
+},
 "INE263M01029": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
 "t": "2026-12-21T11:15+05:30"
@@ -2079,6 +2111,11 @@
 },
 "N:BENCHMARKINFOTECHSERVICES": {
 "t": "2026-12-24T12:15+05:30"
+},
+"N:BFUTILITIES": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
+"t": "2026-12-25T13:57+05:30"
 },
 "N:BHADORAINDUSTRIES": {
 "t": "2026-12-24T12:12+05:30"
@@ -2764,6 +2801,10 @@
 "t": "2026-12-23T16:26+05:30",
 "v": 510.1
 },
+"BFUTILITIE": {
+"t": "2026-12-25T14:00+05:30",
+"v": 1624.4
+},
 "BHANDARI": {
 "t": "2026-12-24T12:24+05:30",
 "v": 86.2
@@ -2906,6 +2947,35 @@
 }
 },
 "t": "2026-12-22T08:02+05:30"
+},
+"INE243D01012|2026-09-30|C": {
+"p": {
+"2025-07-01_2025-09-30": {
+"depreciation": 17.5952,
+"finance": 19.5839,
+"other_income": 6.9075,
+"pat": 98.423,
+"pbe": 146.3732,
+"pbt": 146.3732,
+"revenue": 231.6278,
+"tax": 47.9502,
+"total_expenses": 92.1621,
+"total_income": 238.5353
+},
+"2026-04-01_2026-06-30": {
+"depreciation": 18.8966,
+"finance": 17.3196,
+"other_income": 11.5899,
+"pat": 117.1456,
+"pbe": 158.7491,
+"pbt": 158.7491,
+"revenue": 239.6791,
+"tax": 41.6035,
+"total_expenses": 92.5199,
+"total_income": 251.269
+}
+},
+"t": "2026-12-25T14:00+05:30"
 },
 "INE524A01029|2026-09-30|C": {
 "p": {
@@ -4874,6 +4944,16 @@
 "rev": 116.16,
 "src": "pdf",
 "t": "2026-11-14T17:50+05:30"
+},
+"INE243D01012|2026-09-30|C": {
+"b": "C",
+"mid": 1129,
+"n": "BFUTILITIES",
+"pat": 132.0718,
+"pe": "2026-09-30",
+"rev": 269.7307,
+"src": "pdf",
+"t": "2026-12-25T14:00+05:30"
 },
 "INE243D01012|2026-09-30|S": {
 "b": "S",
