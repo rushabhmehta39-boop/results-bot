@@ -45,14 +45,6 @@
 "pdf": 6,
 "t": "2026-12-21T17:16+05:30"
 },
-"BSE:545019": {
-"d": "2026-12-21",
-"mcap": 809.6,
-"mid": 1090,
-"n": "BAHETIRECYCLINGINDUSTRIES",
-"pdf": 6,
-"t": "2026-12-21T16:11+05:30"
-},
 "BSE:545050": {
 "d": "2026-12-23",
 "mcap": 6672.0,
@@ -673,6 +665,9 @@
 },
 "BANN-11f57a4c-219d-43fd-b500-082ed1f1d5ac": {
 "t": "2026-12-25T14:06+05:30"
+},
+"BANN-33a00720-26b3-42ec-8c61-6fd8686de1aa": {
+"t": "2026-12-25T16:16+05:30"
 },
 "BANN-35901943-3a67-48f1-9a09-0436e5d05c94": {
 "t": "2026-12-23T19:24+05:30"
@@ -1375,6 +1370,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
 "pdf_card": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf|card|6",
 "t": "2026-12-22T00:27+05:30"
+},
+"BSE:545055": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a8351f15-4944-44e5-80af-58726c3e080c.pdf",
+"t": "2026-12-25T16:14+05:30"
 },
 "BULKCORP": {
 "t": "2026-12-24T19:10+05:30"
@@ -2338,6 +2338,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9884dfbc-acbd-4266-ac77-afff66a1cedb.pdf",
 "t": "2026-12-21T18:05+05:30"
 },
+"N:MEHTAHITECHINDUSTRIES": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a8351f15-4944-44e5-80af-58726c3e080c.pdf",
+"t": "2026-12-25T16:14+05:30"
+},
 "N:MIRZAINTERNATIONAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MIRZAINT_23122026143132_NSE_Reply_23122026.pdf",
 "t": "2026-12-23T17:12+05:30"
@@ -2786,6 +2791,10 @@
 "BSE:545050": {
 "t": "2026-12-23T19:24+05:30",
 "v": 6672.0
+},
+"BSE:545055": {
+"t": "2026-12-25T16:16+05:30",
+"v": 594.8
 },
 "DIAMINESQ": {
 "t": "2026-12-24T12:24+05:30",
