@@ -233,14 +233,6 @@
 "pdf": 6,
 "t": "2026-12-21T17:28+05:30"
 },
-"INE366I01010": {
-"d": "2026-12-21",
-"mcap": 5340.8,
-"mid": 1089,
-"n": "VRLLOGISTICS",
-"pdf": 6,
-"t": "2026-12-21T15:52+05:30"
-},
 "INE522F01014": {
 "d": "2026-12-21",
 "mcap": 238805.7,
@@ -373,20 +365,9 @@
 "n": "TRANSFORMERSANDRECTIFIERSINDIA",
 "pdf": 6,
 "t": "2026-12-21T17:51+05:30"
-},
-"VRLLOG": {
-"d": "2026-12-21",
-"mcap": 5340.8,
-"mid": 1089,
-"n": "VRLLOGISTICS",
-"pdf": 6,
-"t": "2026-12-21T15:52+05:30"
 }
 },
 "ann": {
-"ANN-equities-106893930-ORKLAINDIA": {
-"t": "2026-12-22T15:48+05:30"
-},
 "ANN-equities-106894035-CREATIVEYE": {
 "t": "2026-12-22T16:34+05:30"
 },
@@ -1089,9 +1070,6 @@
 "BSE|543305|2026-09-30": {
 "t": "2026-12-22T19:05+05:30"
 },
-"BSE|544595|2026-09-30": {
-"t": "2026-12-22T15:47+05:30"
-},
 "BSE|544928|2026-09-30": {
 "t": "2026-12-24T13:06+05:30"
 },
@@ -1130,9 +1108,6 @@
 },
 "NSE|MIRZAINT|2026-09-30": {
 "t": "2026-12-23T17:14+05:30"
-},
-"NSE|ORKLAINDIA|2026-09-30": {
-"t": "2026-12-22T15:47+05:30"
 },
 "NSE|SITINET|2025-12-31": {
 "t": "2026-12-24T17:02+05:30"
@@ -1539,10 +1514,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PROJECTOMA_24122026120627_HML_Reponse_to_NSE_Query_24122026.pdf",
 "t": "2026-12-24T12:25+05:30"
 },
-"IL&FSENGG": {
-"pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
-"t": "2026-12-18T15:49+05:30"
-},
 "INE000801014": {
 "t": "2026-12-24T15:32+05:30"
 },
@@ -1750,10 +1721,6 @@
 "INE366I01010": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VRLLOGI_11122026123452_Clarification_with_Outcome11122026.pdf",
 "t": "2026-12-21T15:52+05:30"
-},
-"INE369I01014": {
-"pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
-"t": "2026-12-18T15:49+05:30"
 },
 "INE370D01013": {
 "t": "2026-12-24T15:31+05:30"
@@ -2300,10 +2267,6 @@
 "N:HEROMOTORS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PROJECTOMA_24122026120627_HML_Reponse_to_NSE_Query_24122026.pdf",
 "t": "2026-12-24T12:25+05:30"
-},
-"N:ILANDFSENGINEERINGANDCONSTRUCTIONCOMPANY": {
-"pdf": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
-"t": "2026-12-18T15:49+05:30"
 },
 "N:INFOBEANSTECHNOLOGIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/INFOBEAN_09122026195332_Clarification_09122026pdf.pdf",
