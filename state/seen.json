@@ -1002,9 +1002,9 @@
 "t": "2026-12-24T18:08+05:30"
 },
 "NSE-equities-IF-221235": {
-"n": 1,
+"n": 2,
 "s": "retry",
-"t": "2026-12-25T14:30+05:30"
+"t": "2026-12-25T14:36+05:30"
 },
 "NSE-sme-IF-219394": {
 "s": "old",
@@ -1108,6 +1108,9 @@
 },
 "NSE|BFUTILITIE|2026-06-30": {
 "t": "2026-12-25T14:29+05:30"
+},
+"NSE|BFUTILITIE|2026-09-30": {
+"t": "2026-12-25T14:35+05:30"
 },
 "NSE|HEROMOTORS|2026-09-30": {
 "t": "2026-12-24T12:30+05:30"
@@ -3070,6 +3073,22 @@
 "uid": "NSE-equities-IF-221235",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221235_25122026142734_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768609_25122026022734_WEB.xml"
+},
+"NSE-equities-IF-221238": {
+"company": "BF Utilities Limited",
+"consolidated": false,
+"filed_at": "2026-12-25T14:29:51+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE",
+"symbol": "BFUTILITIE",
+"t": "2026-12-25T14:35+05:30",
+"uid": "NSE-equities-IF-221238",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_221238_25122026142950_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1768611_25122026022950_WEB.xml"
 }
 },
 "posted": {
