@@ -491,6 +491,9 @@
 "BANN-a6b85653-c281-417a-9214-7e921e54e863": {
 "t": "2026-12-24T18:49+05:30"
 },
+"BANN-a91cda2c-cecb-4f5a-a5c4-624e922f7389": {
+"t": "2026-12-26T14:32+05:30"
+},
 "BANN-b409f216-efc7-4165-bd03-56bfc75bdfdc": {
 "t": "2026-12-24T13:12+05:30"
 },
@@ -526,6 +529,10 @@
 "BSE-Integrated_Finance_Ind_As_511122_24122026131142_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-24T15:22+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml": {
+"s": "superseded",
+"t": "2026-12-26T14:32+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml": {
 "s": "small",
@@ -1051,6 +1058,10 @@
 "BSE:511122": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/91dc43e9-7186-43aa-aa5f-018c107480a7.pdf",
 "t": "2026-12-24T13:09+05:30"
+},
+"BSE:511585": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/016483b8-af84-4bc3-aa70-78f8aa6cbdac.pdf",
+"t": "2026-12-26T14:30+05:30"
 },
 "BSE:514386": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/410ad67b-ff36-4f48-955e-0abaa258dfd5.pdf",
@@ -1792,6 +1803,10 @@
 "N:BEACONTRUSTEESHIP": {
 "t": "2026-12-24T16:19+05:30"
 },
+"N:BEFOUNDMOVEMENT": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/016483b8-af84-4bc3-aa70-78f8aa6cbdac.pdf",
+"t": "2026-12-26T14:30+05:30"
+},
 "N:BELDINGINDIA": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BELDING_09122026154819_Reply_Final.pdf",
@@ -2459,6 +2474,10 @@
 "t": "2026-12-24T16:09+05:30",
 "v": 8.1
 },
+"BSE:511585": {
+"t": "2026-12-26T14:32+05:30",
+"v": 3.8
+},
 "BSE:514386": {
 "t": "2026-12-25T15:23+05:30",
 "v": 24.2
@@ -2644,22 +2663,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml": {
-"company": "BF Utilities Ltd-$",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "532430",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-25T14:29+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.xml": {
 "company": "Mehta Hitech Industries Ltd",
 "consolidated": false,
