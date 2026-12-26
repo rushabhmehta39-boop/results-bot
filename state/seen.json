@@ -556,6 +556,10 @@
 "s": "dup",
 "t": "2026-12-22T08:25+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-26T16:24+05:30"
+},
 "NSE-equities-IF-219535": {
 "s": "dup",
 "t": "2026-12-19T17:56+05:30"
@@ -2602,24 +2606,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.xml": {
-"company": "Mehta Hitech Industries Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "545055",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-25T16:21+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545055_25122026161633_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -14002,7 +13989,7 @@
 "v": "INE077301021"
 },
 "545055": {
-"t": "2026-12-25T16:21+05:30",
+"t": "2026-12-26T16:24+05:30",
 "v": "INE1FZX01016"
 },
 "570005": {
@@ -17816,7 +17803,7 @@
 "v": 9566800
 },
 "INE1FZX01016": {
-"t": "2026-12-25T16:21+05:30",
+"t": "2026-12-26T16:24+05:30",
 "v": 17656000
 },
 "INE1G2W01011": {
