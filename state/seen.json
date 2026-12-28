@@ -160,6 +160,10 @@
 "s": "small",
 "t": "2026-12-24T15:22+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-28T21:00+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-26T14:32+05:30"
@@ -1906,24 +1910,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.xml": {
-"company": "Bhandari Hosiery Exports Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "512608",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-28T18:58+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -7042,7 +7029,7 @@
 "v": "INE307N01014"
 },
 "512608": {
-"t": "2026-12-28T19:15+05:30",
+"t": "2026-12-28T21:00+05:30",
 "v": "INE474E01029"
 },
 "512618": {
@@ -19244,7 +19231,7 @@
 "v": 34879000
 },
 "INE474E01029": {
-"t": "2026-12-28T19:15+05:30",
+"t": "2026-12-28T21:00+05:30",
 "v": 332956000
 },
 "INE474L01016": {
