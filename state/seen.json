@@ -467,6 +467,9 @@
 "first_seen": {
 "NSE SME|AJPACK|2026-09-30": {
 "t": "2026-12-28T16:27+05:30"
+},
+"NSE SME|BMISL|2026-09-30": {
+"t": "2026-12-28T17:42+05:30"
 }
 },
 "fresh": {
@@ -1981,6 +1984,22 @@
 "uid": "NSE-sme-IF-221948",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_221948_28122026162224_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1769269_28122026042224_WEB.xml"
+},
+"NSE-sme-IF-222121": {
+"company": "Bench Mark Infotech Services Limited",
+"consolidated": false,
+"filed_at": "2026-12-28T17:40:21+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "BMISL",
+"t": "2026-12-28T17:42+05:30",
+"uid": "NSE-sme-IF-222121",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_222121_28122026174020_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1769431_28122026054020_WEB.xml"
 }
 },
 "posted": {
