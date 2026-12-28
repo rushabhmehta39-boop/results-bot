@@ -441,6 +441,10 @@
 "NSE-sme-IF-221458": {
 "s": "old",
 "t": "2026-12-27T01:03+05:30"
+},
+"NSE-sme-IF-221948": {
+"s": "small",
+"t": "2026-12-28T18:23+05:30"
 }
 },
 "first_seen": {
@@ -1889,22 +1893,6 @@
 },
 "pdfq": {},
 "pending": {
-"NSE-sme-IF-221948": {
-"company": "A J Packaging Limited",
-"consolidated": false,
-"filed_at": "2026-12-28T16:22:25+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "AJPACK",
-"t": "2026-12-28T16:27+05:30",
-"uid": "NSE-sme-IF-221948",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_221948_28122026162224_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1769269_28122026042224_WEB.xml"
-},
 "NSE-sme-IF-222121": {
 "company": "Bench Mark Infotech Services Limited",
 "consolidated": false,
@@ -5692,8 +5680,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-23T22:29+05:30",
-"v": "INE1NVJ01026"
+"t": "2026-12-28T18:23+05:30",
+"v": "INE0HTK01014"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -14556,6 +14544,10 @@
 "INE0HS001028": {
 "t": "2026-11-14T18:14+05:30",
 "v": 117624500
+},
+"INE0HTK01014": {
+"t": "2026-12-28T18:23+05:30",
+"v": 7755200
 },
 "INE0I3401014": {
 "t": "2026-11-14T22:11+05:30",
