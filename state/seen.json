@@ -29,13 +29,6 @@
 "n": "STEAMHOUSEINDIA",
 "t": "2026-12-24T19:37+05:30"
 },
-"INE0ISX01025": {
-"d": "2026-12-24",
-"mcap": 5683.4,
-"mid": 1122,
-"n": "KUSUMGAR",
-"t": "2026-12-24T19:13+05:30"
-},
 "INE148G01016": {
 "d": "2026-12-24",
 "mcap": 3986.5,
@@ -65,13 +58,6 @@
 "mid": 1123,
 "n": "ADITYAVISION",
 "t": "2026-12-24T19:37+05:30"
-},
-"KUSUMGAR": {
-"d": "2026-12-24",
-"mcap": 5683.4,
-"mid": 1122,
-"n": "KUSUMGAR",
-"t": "2026-12-24T19:13+05:30"
 },
 "STEAMHOUSE": {
 "d": "2026-12-24",
@@ -120,6 +106,9 @@
 "ANN-equities-106901054-BILVYAPAR": {
 "t": "2026-12-28T19:10+05:30"
 },
+"ANN-equities-106901066-MWL": {
+"t": "2026-12-28T19:15+05:30"
+},
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
 },
@@ -155,6 +144,9 @@
 },
 "ANN-sme-106900307-AJPACK": {
 "t": "2026-12-28T16:22+05:30"
+},
+"ANN-sme-106901065-GANGABATH": {
+"t": "2026-12-28T19:15+05:30"
 },
 "ANN-sme-28-Dec-2026 09:58:48-BDR": {
 "t": "2026-12-28T10:01+05:30"
@@ -396,6 +388,10 @@
 "NSE-equities-IF-221458": {
 "s": "old",
 "t": "2026-12-27T01:03+05:30"
+},
+"NSE-equities-IF-222246": {
+"s": "small",
+"t": "2026-12-28T19:15+05:30"
 },
 "NSE-sme-IF-219897": {
 "s": "small",
@@ -755,6 +751,10 @@
 "FORGEAUTO": {
 "t": "2026-12-24T17:31+05:30"
 },
+"GANGABATH": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GBFLMD_11122026133103_GBFL_Outcome_FV.pdf",
+"t": "2026-12-28T19:11+05:30"
+},
 "GCHOTELS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GCHOTELS_16122026124714_Clarification_on_FS_S.pdf",
 "t": "2026-12-28T13:15+05:30"
@@ -853,6 +853,10 @@
 },
 "INE0ISX01025": {
 "t": "2026-12-24T19:11+05:30"
+},
+"INE0JYY01011": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
+"t": "2026-12-28T19:12+05:30"
 },
 "INE0RWQ01014": {
 "pdf": "https://nsearchives.nseindia.in/corporate/tolins_24122026162603_Covering_Letter.pdf",
@@ -1079,6 +1083,10 @@
 "MOBILISE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MOBILISE_15122026225203_NSESigned.pdf",
 "t": "2026-12-28T12:52+05:30"
+},
+"MWL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
+"t": "2026-12-28T19:12+05:30"
 },
 "N:AAKAARMEDICALTECHNOLOGIES": {
 "t": "2026-12-24T19:31+05:30"
@@ -1337,6 +1345,10 @@
 "N:FORGEAUTOINTERNATIONAL": {
 "t": "2026-12-24T17:31+05:30"
 },
+"N:GANGABATHFITTINGS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GBFLMD_11122026133103_GBFL_Outcome_FV.pdf",
+"t": "2026-12-28T19:11+05:30"
+},
 "N:GRANDCONTINENTHOTELS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GCHOTELS_16122026124714_Clarification_on_FS_S.pdf",
 "t": "2026-12-28T13:15+05:30"
@@ -1389,6 +1401,10 @@
 },
 "N:MANGALAMORGANICS": {
 "t": "2026-12-24T15:31+05:30"
+},
+"N:MANGALAMWORLDWIDE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
+"t": "2026-12-28T19:12+05:30"
 },
 "N:MATANGIRUBBER": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MATANGI_24122026170621_BM_OUTCOME.pdf",
@@ -1871,22 +1887,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.xml"
-},
-"NSE-equities-IF-222246": {
-"company": "Bhandari Hosiery Exports Limited",
-"consolidated": false,
-"filed_at": "2026-12-28T18:55:15+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE",
-"symbol": "BHANDARI",
-"t": "2026-12-28T18:58+05:30",
-"uid": "NSE-equities-IF-222246",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_222246_28122026185514_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1769550_28122026065513_WEB.xml"
 },
 "NSE-sme-IF-222121": {
 "company": "Bench Mark Infotech Services Limited",
@@ -7023,7 +7023,7 @@
 "v": "INE307N01014"
 },
 "512608": {
-"t": "2026-11-17T11:39+05:30",
+"t": "2026-12-28T19:15+05:30",
 "v": "INE474E01029"
 },
 "512618": {
@@ -19225,7 +19225,7 @@
 "v": 34879000
 },
 "INE474E01029": {
-"t": "2026-11-17T11:39+05:30",
+"t": "2026-12-28T19:15+05:30",
 "v": 332956000
 },
 "INE474L01016": {
