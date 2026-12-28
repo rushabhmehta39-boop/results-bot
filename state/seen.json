@@ -116,6 +116,9 @@
 "ANN-equities-106899242-AFIL": {
 "t": "2026-12-28T10:07+05:30"
 },
+"ANN-equities-106899423-RUDRA": {
+"t": "2026-12-28T11:46+05:30"
+},
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
 },
@@ -808,6 +811,7 @@
 "t": "2026-12-23T14:37+05:30"
 },
 "INE027T01023": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RUDRA_28122026113610_clarification.pdf",
 "t": "2026-12-24T19:12+05:30"
 },
 "INE029N01014": {
@@ -1576,6 +1580,7 @@
 "t": "2026-12-24T19:14+05:30"
 },
 "N:RUDRAGLOBALINFRAPRODUCTS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RUDRA_28122026113610_clarification.pdf",
 "t": "2026-12-24T19:12+05:30"
 },
 "N:SABARFLEXINDIA": {
@@ -1730,6 +1735,7 @@
 "t": "2026-12-24T19:14+05:30"
 },
 "RUDRA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RUDRA_28122026113610_clarification.pdf",
 "t": "2026-12-24T19:12+05:30"
 },
 "SABAR": {
@@ -1840,6 +1846,10 @@
 "BSE:511585": {
 "t": "2026-12-26T14:32+05:30",
 "v": 3.8
+},
+"RUDRA": {
+"t": "2026-12-28T11:46+05:30",
+"v": 143.0
 }
 },
 "pdfper": {
