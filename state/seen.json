@@ -104,12 +104,6 @@
 }
 },
 "ann": {
-"ANN-equities-106898297-BFUTILITIE": {
-"t": "2026-12-25T14:00+05:30"
-},
-"ANN-equities-106898299-BFUTILITIE": {
-"t": "2026-12-25T14:00+05:30"
-},
 "ANN-equities-106898503-MEHTAHITEC": {
 "t": "2026-12-25T17:43+05:30"
 },
@@ -127,6 +121,9 @@
 },
 "ANN-equities-106899717-VENKEYS": {
 "t": "2026-12-28T12:56+05:30"
+},
+"ANN-equities-106899859-SUPREMEINF": {
+"t": "2026-12-28T14:00+05:30"
 },
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
@@ -1060,6 +1057,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
 "t": "2026-12-21T17:20+05:30"
 },
+"INE550H01011": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
+"t": "2026-12-28T13:54+05:30"
+},
 "INE560K01014": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf",
@@ -1733,6 +1734,10 @@
 "N:STEAMHOUSEINDIA": {
 "t": "2026-12-24T19:35+05:30"
 },
+"N:SUPREMEINFRASTRUCTUREINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
+"t": "2026-12-28T13:54+05:30"
+},
 "N:SWARABABYPRODUCTS": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60355a51-72d0-45d9-a09c-8db047de1256.pdf",
@@ -1924,6 +1929,10 @@
 "STEAMHOUSE": {
 "t": "2026-12-24T19:35+05:30"
 },
+"SUPREMEINF": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
+"t": "2026-12-28T13:54+05:30"
+},
 "SWARA": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf",
@@ -2005,6 +2014,10 @@
 "RUDRA": {
 "t": "2026-12-28T11:46+05:30",
 "v": 143.0
+},
+"SUPREMEINF": {
+"t": "2026-12-28T14:00+05:30",
+"v": 587.8
 },
 "VENKEYS": {
 "t": "2026-12-28T12:56+05:30",
