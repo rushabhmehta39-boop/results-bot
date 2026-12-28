@@ -1,19 +1,5 @@
 {
 "alerts": {
-"ARCIL": {
-"d": "2026-12-24",
-"mcap": 3986.5,
-"mid": 1124,
-"n": "ASSETRECONSTRUCTIONCOMPANYINDIA",
-"t": "2026-12-24T19:37+05:30"
-},
-"AVL": {
-"d": "2026-12-24",
-"mcap": 5999.1,
-"mid": 1123,
-"n": "ADITYAVISION",
-"t": "2026-12-24T19:37+05:30"
-},
 "BFUTILITIE": {
 "d": "2026-12-25",
 "mcap": 1624.4,
@@ -29,20 +15,6 @@
 "n": "BUTTERFLYGANDHIMATHIAPPLIANCES",
 "pdf": 6,
 "t": "2026-12-28T19:33+05:30"
-},
-"INE0FRO01022": {
-"d": "2026-12-24",
-"mcap": 4106.0,
-"mid": 1125,
-"n": "STEAMHOUSEINDIA",
-"t": "2026-12-24T19:37+05:30"
-},
-"INE148G01016": {
-"d": "2026-12-24",
-"mcap": 3986.5,
-"mid": 1124,
-"n": "ASSETRECONSTRUCTIONCOMPANYINDIA",
-"t": "2026-12-24T19:37+05:30"
 },
 "INE243D01012": {
 "d": "2026-12-25",
@@ -67,20 +39,6 @@
 "n": "VENKYSINDIA",
 "pdf": 6,
 "t": "2026-12-28T12:56+05:30"
-},
-"INE679V01027": {
-"d": "2026-12-24",
-"mcap": 5999.1,
-"mid": 1123,
-"n": "ADITYAVISION",
-"t": "2026-12-24T19:37+05:30"
-},
-"STEAMHOUSE": {
-"d": "2026-12-24",
-"mcap": 4106.0,
-"mid": 1125,
-"n": "STEAMHOUSEINDIA",
-"t": "2026-12-24T19:37+05:30"
 },
 "VENKEYS": {
 "d": "2026-12-28",
@@ -169,6 +127,9 @@
 },
 "ANN-sme-106901065-GANGABATH": {
 "t": "2026-12-28T19:15+05:30"
+},
+"ANN-sme-106901112-RFBL": {
+"t": "2026-12-28T19:39+05:30"
 },
 "ANN-sme-28-Dec-2026 09:58:48-BDR": {
 "t": "2026-12-28T10:01+05:30"
@@ -414,10 +375,6 @@
 "NSE-equities-IF-222246": {
 "s": "small",
 "t": "2026-12-28T19:15+05:30"
-},
-"NSE-sme-IF-219897": {
-"s": "small",
-"t": "2026-12-21T19:34+05:30"
 },
 "NSE-sme-IF-219971": {
 "s": "superseded",
@@ -1520,6 +1477,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/RAVITA_12122026133058_Clarification_Letter_to_NSE.pdf",
 "t": "2026-12-28T12:48+05:30"
 },
+"N:RFBLFLEXIPACK": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RFBL_27112026175318_Clarification_to_query.pdf",
+"t": "2026-12-28T19:34+05:30"
+},
 "N:RKFASHIONACCESSORIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RKFASHIONLTD_10122026151232_NSE_REPLY_UTILSATION_OF_PROCEEDS.pdf",
 "t": "2026-12-28T13:27+05:30"
@@ -1677,6 +1638,10 @@
 "RAVITA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RAVITA_12122026133058_Clarification_Letter_to_NSE.pdf",
 "t": "2026-12-28T12:48+05:30"
+},
+"RFBL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/RFBL_27112026175318_Clarification_to_query.pdf",
+"t": "2026-12-28T19:34+05:30"
 },
 "RKFAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RKFASHIONLTD_10122026151232_NSE_REPLY_UTILSATION_OF_PROCEEDS.pdf",
