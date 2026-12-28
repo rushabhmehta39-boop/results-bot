@@ -22,6 +22,14 @@
 "pdf": 6,
 "t": "2026-12-25T14:00+05:30"
 },
+"BUTTERFLY": {
+"d": "2026-12-28",
+"mcap": 995.8,
+"mid": 1133,
+"n": "BUTTERFLYGANDHIMATHIAPPLIANCES",
+"pdf": 6,
+"t": "2026-12-28T19:33+05:30"
+},
 "INE0FRO01022": {
 "d": "2026-12-24",
 "mcap": 4106.0,
@@ -43,6 +51,14 @@
 "n": "BFUTILITIES",
 "pdf": 6,
 "t": "2026-12-25T14:00+05:30"
+},
+"INE295F01017": {
+"d": "2026-12-28",
+"mcap": 995.8,
+"mid": 1133,
+"n": "BUTTERFLYGANDHIMATHIAPPLIANCES",
+"pdf": 6,
+"t": "2026-12-28T19:33+05:30"
 },
 "INE398A01010": {
 "d": "2026-12-28",
@@ -108,6 +124,12 @@
 },
 "ANN-equities-106901066-MWL": {
 "t": "2026-12-28T19:15+05:30"
+},
+"ANN-equities-106901097-BKMINDST": {
+"t": "2026-12-28T19:33+05:30"
+},
+"ANN-equities-106901108-BUTTERFLY": {
+"t": "2026-12-28T19:33+05:30"
 },
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
@@ -574,6 +596,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BINANIIND_19122026150746_Outcome1__1_.pdf",
 "t": "2026-12-28T19:06+05:30"
 },
+"BKMINDST": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf",
+"t": "2026-12-28T19:29+05:30"
+},
 "BLUECHIP": {
 "t": "2026-12-24T16:07+05:30"
 },
@@ -642,6 +669,10 @@
 },
 "BULKCORP": {
 "t": "2026-12-24T19:10+05:30"
+},
+"BUTTERFLY": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf",
+"t": "2026-12-28T19:33+05:30"
 },
 "C2C": {
 "pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_23122026145320_Updated_financials_Sept_2026_23122024.pdf",
@@ -918,6 +949,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ae5237ab-e191-4e0a-92fb-80c41933142d.pdf",
 "t": "2026-12-25T13:57+05:30"
 },
+"INE295F01017": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf",
+"t": "2026-12-28T19:33+05:30"
+},
 "INE370D01013": {
 "t": "2026-12-24T15:31+05:30"
 },
@@ -1002,6 +1037,11 @@
 },
 "INE801L01010": {
 "t": "2026-12-24T18:34+05:30"
+},
+"INE831Q01016": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf",
+"t": "2026-12-28T19:29+05:30"
 },
 "INE843B01013": {
 "t": "2026-12-24T17:52+05:30"
@@ -1220,6 +1260,11 @@
 "N:BIOMEDICALABORATORIES": {
 "t": "2026-12-24T17:32+05:30"
 },
+"N:BKMINDUSTRIES": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf",
+"t": "2026-12-28T19:29+05:30"
+},
 "N:BLUECHIPINDIA": {
 "t": "2026-12-24T16:07+05:30"
 },
@@ -1235,6 +1280,10 @@
 },
 "N:BULKCORPINTERNATIONAL": {
 "t": "2026-12-24T19:10+05:30"
+},
+"N:BUTTERFLYGANDHIMATHIAPPLIANCES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf",
+"t": "2026-12-28T19:33+05:30"
 },
 "N:C2CADVANCEDSYSTEMS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_23122026145320_Updated_financials_Sept_2026_23122024.pdf",
@@ -1759,6 +1808,10 @@
 "BILVYAPAR": {
 "t": "2026-12-28T19:10+05:30",
 "v": 12.0
+},
+"BUTTERFLY": {
+"t": "2026-12-28T19:33+05:30",
+"v": 995.8
 },
 "ROLLT": {
 "t": "2026-12-28T15:12+05:30",
