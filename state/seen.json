@@ -134,6 +134,9 @@
 "ANN-sme-28-Dec-2026 09:58:48-BDR": {
 "t": "2026-12-28T10:01+05:30"
 },
+"BANN-462c85c6-1a52-43a5-9b7b-90dcffe2a6e7": {
+"t": "2026-12-28T20:31+05:30"
+},
 "BANN-a91cda2c-cecb-4f5a-a5c4-624e922f7389": {
 "t": "2026-12-26T14:32+05:30"
 }
@@ -573,6 +576,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7069a705-2d2f-4bce-b156-f2be4cb418a8.pdf",
 "t": "2026-12-23T18:16+05:30"
 },
+"BSE:500720": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b93fd26d-abe3-41f5-89f8-c0064a49e723.pdf",
+"t": "2026-12-28T20:29+05:30"
+},
 "BSE:511122": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/91dc43e9-7186-43aa-aa5f-018c107480a7.pdf",
 "t": "2026-12-24T13:09+05:30"
@@ -951,6 +958,10 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf",
 "t": "2026-12-23T14:35+05:30"
+},
+"INE564A01017": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b93fd26d-abe3-41f5-89f8-c0064a49e723.pdf",
+"t": "2026-12-28T20:29+05:30"
 },
 "INE565L01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/corpaffairs_23122026181615_Reply_Query_of_NSE.pdf",
@@ -1346,6 +1357,10 @@
 },
 "N:FORGEAUTOINTERNATIONAL": {
 "t": "2026-12-24T17:31+05:30"
+},
+"N:FUTURAPOLYESTERS": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b93fd26d-abe3-41f5-89f8-c0064a49e723.pdf",
+"t": "2026-12-28T20:29+05:30"
 },
 "N:GANGABATHFITTINGS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GBFLMD_11122026133103_GBFL_Outcome_FV.pdf",
@@ -1769,6 +1784,10 @@
 "BILVYAPAR": {
 "t": "2026-12-28T19:10+05:30",
 "v": 12.0
+},
+"BSE:500720": {
+"t": "2026-12-28T20:31+05:30",
+"v": 21.1
 },
 "BUTTERFLY": {
 "t": "2026-12-28T19:33+05:30",
