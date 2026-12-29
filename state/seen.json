@@ -157,6 +157,10 @@
 "s": "small",
 "t": "2026-12-24T15:10+05:30"
 },
+"BSE-IFOtherthan_545048_29122026192237_IFOtherthan.xml": {
+"s": "small",
+"t": "2026-12-29T19:57+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-23T18:43+05:30"
@@ -204,6 +208,10 @@
 "BSE-Integrated_Finance_Ind_As_545046_23122026063541_IFIndAs.xml": {
 "s": "superseded",
 "t": "2026-12-24T18:43+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.xml": {
+"s": "superseded",
+"t": "2026-12-29T19:57+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_545050_23122026221015_IFIndAs.xml": {
 "s": "superseded",
@@ -1769,40 +1777,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-IFOtherthan_545048_29122026192237_IFOtherthan.xml": {
-"company": "Vishwas Refoils & Consumer Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "545048",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-29T19:27+05:30",
-"uid": "BSE-IFOtherthan_545048_29122026192237_IFOtherthan.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545048_29122026192237_IFOtherthan.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545048_29122026192237_IFOtherthan.xml"
-},
-"BSE-Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.xml": {
-"company": "Vishwas Refoils & Consumer Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "545048",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-29T17:56+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -13176,6 +13151,10 @@
 "t": "2026-12-23T18:42+05:30",
 "v": "INE1CDT01026"
 },
+"545048": {
+"t": "2026-12-29T19:57+05:30",
+"v": "INE0Q8001010"
+},
 "545050": {
 "t": "2026-12-23T22:16+05:30",
 "v": "INE05GT01023"
@@ -15165,6 +15144,10 @@
 "INE0Q6H01012": {
 "t": "2026-11-16T12:02+05:30",
 "v": 13724000
+},
+"INE0Q8001010": {
+"t": "2026-12-29T19:57+05:30",
+"v": 6685100
 },
 "INE0Q8P01029": {
 "t": "2026-11-12T21:51+05:30",
