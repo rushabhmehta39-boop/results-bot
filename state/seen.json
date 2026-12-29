@@ -145,6 +145,9 @@
 "BANN-b0d552f1-a752-472a-91c7-57d30d46c933": {
 "t": "2026-12-28T20:43+05:30"
 },
+"BANN-b88759ba-16d5-40d5-b18a-1b69f18cdfa2": {
+"t": "2026-12-29T17:57+05:30"
+},
 "BANN-e011d979-ff72-43fa-a7c8-9601bdee8c85": {
 "t": "2026-12-28T21:30+05:30"
 }
@@ -386,6 +389,11 @@
 "NSE-sme-IF-222121": {
 "s": "small",
 "t": "2026-12-28T19:45+05:30"
+},
+"NSE-sme-IF-222758": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-29T17:57+05:30"
 }
 },
 "first_seen": {
@@ -401,8 +409,14 @@
 "BSE|512608|2026-09-30": {
 "t": "2026-12-28T18:58+05:30"
 },
+"BSE|545048|2026-09-30": {
+"t": "2026-12-29T17:56+05:30"
+},
 "NSE SME|AJPACK|2026-09-30": {
 "t": "2026-12-28T16:27+05:30"
+},
+"NSE SME|AVPINFRA|2026-09-30": {
+"t": "2026-12-29T17:56+05:30"
 },
 "NSE SME|BMISL|2026-09-30": {
 "t": "2026-12-28T17:42+05:30"
@@ -595,6 +609,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60355a51-72d0-45d9-a09c-8db047de1256.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf|C|6",
 "t": "2026-12-23T14:14+05:30"
+},
+"BSE:545048": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/425bd721-ec2b-4965-ba0d-fd280198aa60.pdf",
+"t": "2026-12-29T17:52+05:30"
 },
 "BSE:545050": {
 "c": 1,
@@ -1457,6 +1475,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/VISHWA_28122026133141_Clarification_regarding_segment_report_-_30-09-2026_-_NSE_Query.pdf",
 "t": "2026-12-28T15:12+05:30"
 },
+"N:VISHWASREFOILSANDCONSUMER": {
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/425bd721-ec2b-4965-ba0d-fd280198aa60.pdf",
+"t": "2026-12-29T17:52+05:30"
+},
 "N:VLINFRAPROJECTS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VLINFRA_12122026171626_Clarification.pdf",
 "t": "2026-12-23T16:37+05:30"
@@ -1638,6 +1660,10 @@
 "t": "2026-12-28T20:31+05:30",
 "v": 21.1
 },
+"BSE:545048": {
+"t": "2026-12-29T17:57+05:30",
+"v": 121.1
+},
 "BUTTERFLY": {
 "t": "2026-12-28T19:33+05:30",
 "v": 995.8
@@ -1753,7 +1779,56 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.xml": {
+"company": "Vishwas Refoils & Consumer Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545048",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-29T17:56+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545048_29122026175410_IFIndAs.xml"
+},
+"NSE-sme-IF-222757": {
+"company": "AVP Infracon Limited",
+"consolidated": false,
+"filed_at": "2026-12-29T17:52:37+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "AVPINFRA",
+"t": "2026-12-29T17:56+05:30",
+"uid": "NSE-sme-IF-222757",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_222757_29122026175236_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1770048_29122026055235_WEB.xml"
+},
+"NSE-sme-IF-222758": {
+"company": "AVP Infracon Limited",
+"consolidated": true,
+"filed_at": "2026-12-29T17:54:43+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "AVPINFRA",
+"t": "2026-12-29T17:56+05:30",
+"uid": "NSE-sme-IF-222758",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_222758_29122026175442_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1770051_29122026055442_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
