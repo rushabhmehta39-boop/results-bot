@@ -410,6 +410,9 @@
 }
 },
 "first_seen": {
+"BSE|500720|2025-09-30": {
+"t": "2026-12-29T13:35+05:30"
+},
 "BSE|512608|2026-09-30": {
 "t": "2026-12-28T18:58+05:30"
 },
@@ -1744,7 +1747,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml": {
+"company": "Futura Polyesters Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2025-09-30",
+"revised": false,
+"scrip": "500720",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-29T13:35+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
