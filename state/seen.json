@@ -159,6 +159,10 @@
 "s": "small",
 "t": "2026-12-23T18:43+05:30"
 },
+"BSE-Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-29T13:54+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_511122_24122026131142_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-24T15:22+05:30"
@@ -363,14 +367,6 @@
 "NSE-equities-IF-222246": {
 "s": "small",
 "t": "2026-12-28T19:15+05:30"
-},
-"NSE-sme-IF-219971": {
-"s": "superseded",
-"t": "2026-12-22T13:53+05:30"
-},
-"NSE-sme-IF-219972": {
-"s": "small",
-"t": "2026-12-22T13:53+05:30"
 },
 "NSE-sme-IF-220067": {
 "s": "small",
@@ -1747,24 +1743,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml": {
-"company": "Futura Polyesters Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2025-09-30",
-"revised": false,
-"scrip": "500720",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-29T13:35+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -5839,7 +5818,7 @@
 "v": "INE501A01019"
 },
 "500720": {
-"t": "2026-12-02T13:53+05:30",
+"t": "2026-12-29T13:53+05:30",
 "v": "INE564A01017"
 },
 "500770": {
@@ -19645,7 +19624,7 @@
 "v": 10000000
 },
 "INE564A01017": {
-"t": "2026-12-02T13:53+05:30",
+"t": "2026-12-29T13:53+05:30",
 "v": 54871700
 },
 "INE564B01015": {
