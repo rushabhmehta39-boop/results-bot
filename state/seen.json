@@ -8,6 +8,14 @@
 "pdf": 6,
 "t": "2026-12-28T19:33+05:30"
 },
+"INE1WHW01011": {
+"d": "2026-12-30",
+"mcap": 921.6,
+"mid": 1138,
+"n": "MONOMARKENGINEERINGINDIA",
+"pdf": 6,
+"t": "2026-12-30T12:50+05:30"
+},
 "INE295F01017": {
 "d": "2026-12-28",
 "mcap": 995.8,
@@ -23,6 +31,14 @@
 "n": "VENKYSINDIA",
 "pdf": 6,
 "t": "2026-12-28T12:56+05:30"
+},
+"MONOMARK": {
+"d": "2026-12-30",
+"mcap": 921.6,
+"mid": 1138,
+"n": "MONOMARKENGINEERINGINDIA",
+"pdf": 6,
+"t": "2026-12-30T12:50+05:30"
 },
 "VENKEYS": {
 "d": "2026-12-28",
@@ -72,6 +88,9 @@
 },
 "ANN-equities-106901108-BUTTERFLY": {
 "t": "2026-12-28T19:33+05:30"
+},
+"ANN-equities-106903819-MONOMARK": {
+"t": "2026-12-30T12:50+05:30"
 },
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
@@ -866,6 +885,11 @@
 "INE1JCQ01037": {
 "t": "2026-12-24T19:14+05:30"
 },
+"INE1WHW01011": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
+"t": "2026-12-30T12:44+05:30"
+},
 "INE243D01012": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ae5237ab-e191-4e0a-92fb-80c41933142d.pdf",
@@ -1032,6 +1056,11 @@
 "MOBILISE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MOBILISE_15122026225203_NSESigned.pdf",
 "t": "2026-12-28T12:52+05:30"
+},
+"MONOMARK": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
+"t": "2026-12-30T12:44+05:30"
 },
 "MWL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
@@ -1359,6 +1388,11 @@
 "N:MOBILISEAPPLAB": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MOBILISE_15122026225203_NSESigned.pdf",
 "t": "2026-12-28T12:52+05:30"
+},
+"N:MONOMARKENGINEERINGINDIA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
+"t": "2026-12-30T12:44+05:30"
 },
 "N:NEPHROCAREINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NEPHRO_14122026105604_NSE_Reply_.pdf",
@@ -1699,6 +1733,10 @@
 "BUTTERFLY": {
 "t": "2026-12-28T19:33+05:30",
 "v": 995.8
+},
+"MONOMARK": {
+"t": "2026-12-30T12:50+05:30",
+"v": 921.6
 },
 "ROLLT": {
 "t": "2026-12-28T15:12+05:30",
