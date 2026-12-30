@@ -191,6 +191,9 @@
 "ANN-sme-106903591-SAMAY": {
 "t": "2026-12-30T10:59+05:30"
 },
+"ANN-sme-106904658-SABAR": {
+"t": "2026-12-30T21:12+05:30"
+},
 "ANN-sme-28-Dec-2026 09:58:48-BDR": {
 "t": "2026-12-28T10:01+05:30"
 },
@@ -253,6 +256,10 @@
 "BSE-Integrated_Finance_Ind_As_512608_28122026065527_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-28T21:00+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_526490_3012202619527_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-30T21:12+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_532430_25122026142719_IFIndAs.xml": {
 "s": "superseded",
@@ -1437,6 +1444,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/RUDRA_28122026113610_clarification.pdf",
 "t": "2026-12-24T19:12+05:30"
 },
+"N:SABARFLEXINDIA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SABAR_30122026210636_Sabar_Financials_with_Outcome_sign__1_.pdf",
+"t": "2026-12-30T21:10+05:30"
+},
 "N:SAMAYPROJECTSERVICES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SAMAY_30122026104947_REPLY_LETTER-NSE-FINANCIAL_CLARIFICATION-300926.pdf",
 "t": "2026-12-30T10:55+05:30"
@@ -1569,6 +1580,10 @@
 "RUDRA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RUDRA_28122026113610_clarification.pdf",
 "t": "2026-12-24T19:12+05:30"
+},
+"SABAR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SABAR_30122026210636_Sabar_Financials_with_Outcome_sign__1_.pdf",
+"t": "2026-12-30T21:10+05:30"
 },
 "SAMAY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SAMAY_30122026104947_REPLY_LETTER-NSE-FINANCIAL_CLARIFICATION-300926.pdf",
@@ -1772,22 +1787,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_526490_3012202619527_IFIndAs.xml": {
-"company": "Pratik Panels Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "526490",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-30T19:08+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_526490_3012202619527_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_526490_3012202619527_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_526490_3012202619527_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml": {
 "company": "Monomark Engineering (India) Ltd",
 "consolidated": false,
@@ -8252,6 +8251,10 @@
 "526488": {
 "t": "2026-11-14T08:05+05:30",
 "v": "INE432N01010"
+},
+"526490": {
+"t": "2026-12-30T21:12+05:30",
+"v": "INE206C01029"
 },
 "526504": {
 "t": "2026-11-16T21:17+05:30",
@@ -17322,6 +17325,10 @@
 "INE205F01016": {
 "t": "2026-11-13T15:54+05:30",
 "v": 8643000
+},
+"INE206C01029": {
+"t": "2026-12-30T21:12+05:30",
+"v": 63899000
 },
 "INE207C01019": {
 "t": "2026-11-14T18:28+05:30",
