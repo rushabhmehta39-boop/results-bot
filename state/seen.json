@@ -502,6 +502,9 @@
 "BSE|545048|2026-09-30": {
 "t": "2026-12-29T17:56+05:30"
 },
+"BSE|545056|2026-09-30": {
+"t": "2026-12-30T19:26+05:30"
+},
 "NSE SME|AESTHETIK|2026-09-30": {
 "t": "2026-12-30T12:25+05:30"
 },
@@ -516,6 +519,9 @@
 },
 "NSE|BHANDARI|2026-09-30": {
 "t": "2026-12-28T18:58+05:30"
+},
+"NSE|MILEGEARS|2026-09-30": {
+"t": "2026-12-30T19:26+05:30"
 },
 "NSE|MONOMARK|2026-09-30": {
 "t": "2026-12-30T15:09+05:30"
@@ -714,12 +720,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/425bd721-ec2b-4965-ba0d-fd280198aa60.pdf",
 "t": "2026-12-29T17:52+05:30"
 },
-"BSE:545050": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
-"pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
-"t": "2026-12-23T19:21+05:30"
-},
 "BSE:545055": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a8351f15-4944-44e5-80af-58726c3e080c.pdf",
@@ -848,12 +848,6 @@
 "INE027T01023": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RUDRA_28122026113610_clarification.pdf",
 "t": "2026-12-24T19:12+05:30"
-},
-"INE05GT01023": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
-"pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
-"t": "2026-12-23T19:24+05:30"
 },
 "INE071A01013": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BINANIIND_19122026150746_Outcome1__1_.pdf",
@@ -1030,11 +1024,6 @@
 },
 "INE991I01015": {
 "t": "2026-12-24T19:22+05:30"
-},
-"INTEGRIS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf",
-"pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
-"t": "2026-12-23T19:24+05:30"
 },
 "JAINREC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf",
@@ -1348,12 +1337,6 @@
 "N:ICELECTRICALSCOMPANY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ICEL_12122026180845_Covering-12-12-2026.pdf",
 "t": "2026-12-28T13:22+05:30"
-},
-"N:INTEGRISMEDTECH": {
-"c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6156c43-7158-4dea-a9f7-e6f25a3ab8cb.pdf",
-"pdf_hist": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026192251_outcome.pdf|C|6",
-"t": "2026-12-23T19:21+05:30"
 },
 "N:JAINRESOURCERECYCLING": {
 "pdf": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf",
@@ -1828,6 +1811,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_545056_30122026192255_IFIndAs.xml": {
+"company": "Milestone Gears Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545056",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-30T19:26+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545056_30122026192255_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545056_30122026192255_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545056_30122026192255_IFIndAs.xml"
+},
+"NSE-equities-IF-223230": {
+"company": "Milestone Gears Limited",
+"consolidated": false,
+"filed_at": "2026-12-30T19:23:30+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "MILEGEARS",
+"t": "2026-12-30T19:26+05:30",
+"uid": "NSE-equities-IF-223230",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223230_30122026192328_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1770582_30122026072328_WEB.xml"
 }
 },
 "posted": {
