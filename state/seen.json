@@ -516,6 +516,9 @@
 "BSE|545056|2026-09-30": {
 "t": "2026-12-30T19:26+05:30"
 },
+"BSE|545081|2026-09-30": {
+"t": "2026-12-30T23:19+05:30"
+},
 "NSE SME|AESTHETIK|2026-09-30": {
 "t": "2026-12-30T12:25+05:30"
 },
@@ -539,6 +542,9 @@
 },
 "NSE|MONOMARK|2026-09-30": {
 "t": "2026-12-30T15:09+05:30"
+},
+"NSE|UJINPHARMA|2026-09-30": {
+"t": "2026-12-30T23:19+05:30"
 }
 },
 "fresh": {
@@ -1821,6 +1827,54 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml": {
+"company": "Ujin Pharma Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545081",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-30T23:19+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml"
+},
+"NSE-equities-IF-223273": {
+"company": "Ujin Pharma Limited",
+"consolidated": false,
+"filed_at": "2026-12-30T23:16:50+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "UJINPHARMA",
+"t": "2026-12-30T23:19+05:30",
+"uid": "NSE-equities-IF-223273",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223273_30122026231649_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1770649_30122026111646_WEB.xml"
+},
+"NSE-equities-IF-223274": {
+"company": "Ujin Pharma Limited",
+"consolidated": true,
+"filed_at": "2026-12-30T23:19:17+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "UJINPHARMA",
+"t": "2026-12-30T23:19+05:30",
+"uid": "NSE-equities-IF-223274",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223274_30122026231916_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1770650_30122026111915_WEB.xml"
 }
 },
 "posted": {
