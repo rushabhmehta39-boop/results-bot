@@ -32,6 +32,14 @@
 "pdf": 6,
 "t": "2026-12-28T19:33+05:30"
 },
+"INE2J9C01014": {
+"d": "2026-12-30",
+"mcap": 1551.8,
+"mid": 1141,
+"n": "UJINPHARMA",
+"pdf": 6,
+"t": "2026-12-30T17:27+05:30"
+},
 "INE398A01010": {
 "d": "2026-12-28",
 "mcap": 1836.6,
@@ -47,6 +55,14 @@
 "n": "MONOMARKENGINEERINGINDIA",
 "pdf": 6,
 "t": "2026-12-30T12:50+05:30"
+},
+"UJINPHARMA": {
+"d": "2026-12-30",
+"mcap": 1551.8,
+"mid": 1141,
+"n": "UJINPHARMA",
+"pdf": 6,
+"t": "2026-12-30T17:27+05:30"
 },
 "VENKEYS": {
 "d": "2026-12-28",
@@ -105,6 +121,9 @@
 },
 "ANN-equities-106903966-MILEGEARS": {
 "t": "2026-12-30T15:03+05:30"
+},
+"ANN-equities-106904292-UJINPHARMA": {
+"t": "2026-12-30T17:27+05:30"
 },
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
@@ -894,6 +913,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf",
 "t": "2026-12-28T19:33+05:30"
 },
+"INE2J9C01014": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
+"t": "2026-12-30T17:22+05:30"
+},
 "INE370D01013": {
 "t": "2026-12-24T15:31+05:30"
 },
@@ -1469,6 +1493,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/Trucap_26122026192952_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-28T15:20+05:30"
 },
+"N:UJINPHARMA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
+"t": "2026-12-30T17:22+05:30"
+},
 "N:UTKALSPECIALITYINDUSTRIESINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/UTKALIPOSME_15122026100813_ReplyNSE15122026-Utkal.pdf",
 "t": "2026-12-24T17:58+05:30"
@@ -1597,6 +1626,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/Trucap_26122026192952_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-28T15:20+05:30"
 },
+"UJINPHARMA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
+"t": "2026-12-30T17:22+05:30"
+},
 "UTKAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/UTKALIPOSME_15122026100813_ReplyNSE15122026-Utkal.pdf",
 "t": "2026-12-24T17:58+05:30"
@@ -1646,6 +1680,10 @@
 "MONOMARK": {
 "t": "2026-12-30T12:50+05:30",
 "v": 921.6
+},
+"UJINPHARMA": {
+"t": "2026-12-30T17:27+05:30",
+"v": 1551.8
 }
 },
 "pdfper": {
