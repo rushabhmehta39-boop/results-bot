@@ -412,6 +412,14 @@
 "s": "old",
 "t": "2026-12-30T04:22+05:30"
 },
+"NSE-equities-IF-223023": {
+"s": "posted",
+"t": "2026-12-30T15:10+05:30"
+},
+"NSE-equities-IF-223024": {
+"s": "superseded",
+"t": "2026-12-30T15:10+05:30"
+},
 "NSE-sme-IF-220415": {
 "s": "old",
 "t": "2026-12-24T02:45+05:30"
@@ -494,6 +502,9 @@
 },
 "NSE|BHANDARI|2026-09-30": {
 "t": "2026-12-28T18:58+05:30"
+},
+"NSE|MONOMARK|2026-09-30": {
+"t": "2026-12-30T15:09+05:30"
 }
 },
 "fresh": {
@@ -682,6 +693,7 @@
 "BSE:545045": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf",
+"pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf|C|6",
 "t": "2026-12-30T12:59+05:30"
 },
 "BSE:545048": {
@@ -886,6 +898,7 @@
 "INE1WHW01011": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
+"pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf|C|6",
 "t": "2026-12-30T12:44+05:30"
 },
 "INE243D01012": {
@@ -1061,6 +1074,7 @@
 "MONOMARK": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
+"pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf|C|6",
 "t": "2026-12-30T12:44+05:30"
 },
 "MWL": {
@@ -1384,6 +1398,7 @@
 "N:MONOMARKENGINEERINGINDIA": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf",
+"pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf|C|6",
 "t": "2026-12-30T12:44+05:30"
 },
 "N:NEPHROCAREINDIA": {
@@ -3575,6 +3590,13 @@
 "n": "SHANKESHJEWELLERS",
 "pe": "2026-09-30",
 "t": "2026-11-06T23:14+05:30"
+},
+"INE1WHW01011|2026-09-30|C": {
+"b": "C",
+"mid": 1140,
+"n": "PREV",
+"pe": "2026-09-30",
+"t": "2026-12-30T15:10+05:30"
 },
 "INE1YPB01014|2026-09-30|C": {
 "b": "C",
@@ -13194,6 +13216,10 @@
 "t": "2026-12-24T19:37+05:30",
 "v": "INE1DHT01017"
 },
+"545045": {
+"t": "2026-12-30T15:09+05:30",
+"v": "INE1WHW01011"
+},
 "545046": {
 "t": "2026-12-23T18:42+05:30",
 "v": "INE1CDT01026"
@@ -17243,6 +17269,10 @@
 "INE1WFC01025": {
 "t": "2026-11-06T23:14+05:30",
 "v": 147032000
+},
+"INE1WHW01011": {
+"t": "2026-12-30T15:09+05:30",
+"v": 69041200
 },
 "INE1XWN01017": {
 "t": "2026-11-07T22:08+05:30",
