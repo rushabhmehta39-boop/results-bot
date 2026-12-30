@@ -92,6 +92,9 @@
 "ANN-equities-106903819-MONOMARK": {
 "t": "2026-12-30T12:50+05:30"
 },
+"ANN-equities-106903859-AKSHOPTFBR": {
+"t": "2026-12-30T13:16+05:30"
+},
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
 },
@@ -515,6 +518,10 @@
 "AKIKO": {
 "t": "2026-12-24T19:15+05:30"
 },
+"AKSHOPTFBR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AKSHOPTFBR_30122026131139_IntimationSE123.pdf",
+"t": "2026-12-30T13:13+05:30"
+},
 "ALPEXSOLAR": {
 "t": "2026-12-24T16:24+05:30"
 },
@@ -932,6 +939,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/UNIINFO_14122026173137_Clarification_Letter_NSE.pdf",
 "t": "2026-12-23T15:35+05:30"
 },
+"INE523B01011": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AKSHOPTFBR_30122026131139_IntimationSE123.pdf",
+"t": "2026-12-30T13:13+05:30"
+},
 "INE550H01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
 "t": "2026-12-28T13:54+05:30"
@@ -1114,6 +1125,10 @@
 "N:AKMEFINTRADEINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf",
 "t": "2026-12-28T10:06+05:30"
+},
+"N:AKSHOPTIFIBRE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AKSHOPTFBR_30122026131139_IntimationSE123.pdf",
+"t": "2026-12-30T13:13+05:30"
 },
 "N:ALPEXSOLAR": {
 "t": "2026-12-24T16:24+05:30"
@@ -1726,6 +1741,10 @@
 }
 },
 "mcap": {
+"AKSHOPTFBR": {
+"t": "2026-12-30T13:16+05:30",
+"v": 81.2
+},
 "BILVYAPAR": {
 "t": "2026-12-28T19:10+05:30",
 "v": 12.0
