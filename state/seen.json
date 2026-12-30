@@ -103,6 +103,9 @@
 "ANN-equities-106903859-AKSHOPTFBR": {
 "t": "2026-12-30T13:16+05:30"
 },
+"ANN-equities-106903966-MILEGEARS": {
+"t": "2026-12-30T15:03+05:30"
+},
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
 },
@@ -471,6 +474,9 @@
 "BSE|512608|2026-09-30": {
 "t": "2026-12-28T18:58+05:30"
 },
+"BSE|545045|2026-09-30": {
+"t": "2026-12-30T15:03+05:30"
+},
 "BSE|545048|2026-09-30": {
 "t": "2026-12-29T17:56+05:30"
 },
@@ -704,10 +710,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf",
 "t": "2026-12-28T19:33+05:30"
 },
-"C2C": {
-"pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_23122026145320_Updated_financials_Sept_2026_23122024.pdf",
-"t": "2026-12-23T15:03+05:30"
-},
 "CLASSICEIL": {
 "t": "2026-12-24T19:14+05:30"
 },
@@ -877,6 +879,10 @@
 "INE1JCQ01037": {
 "t": "2026-12-24T19:14+05:30"
 },
+"INE1V5E01021": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf",
+"t": "2026-12-30T15:02+05:30"
+},
 "INE1WHW01011": {
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
@@ -1039,6 +1045,10 @@
 "MEHTAHITEC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MEHTA_25122026173448_Board_Meeting_Outcome_final.pdf",
 "t": "2026-12-25T17:37+05:30"
+},
+"MILEGEARS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf",
+"t": "2026-12-30T15:02+05:30"
 },
 "MIRZAINT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MIRZAINT_23122026143132_NSE_Reply_23122026.pdf",
@@ -1217,10 +1227,6 @@
 "N:BUTTERFLYGANDHIMATHIAPPLIANCES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf",
 "t": "2026-12-28T19:33+05:30"
-},
-"N:C2CADVANCEDSYSTEMS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/C2CAS_23122026145320_Updated_financials_Sept_2026_23122024.pdf",
-"t": "2026-12-23T15:03+05:30"
 },
 "N:CLASSICELECTRODESINDIA": {
 "t": "2026-12-24T19:14+05:30"
@@ -1801,7 +1807,24 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml": {
+"company": "Monomark Engineering (India) Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545045",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-30T15:03+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
