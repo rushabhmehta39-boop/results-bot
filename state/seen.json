@@ -125,6 +125,9 @@
 "ANN-equities-106904292-UJINPHARMA": {
 "t": "2026-12-30T17:27+05:30"
 },
+"ANN-equities-106904501-DJML": {
+"t": "2026-12-30T18:45+05:30"
+},
 "ANN-sme-106899406-KRMAYURVED": {
 "t": "2026-12-28T11:34+05:30"
 },
@@ -228,10 +231,6 @@
 "s": "small",
 "t": "2026-12-29T19:57+05:30"
 },
-"BSE-Integrated_Finance_Ind_As_500013_23122026182245_IFIndAs.xml": {
-"s": "small",
-"t": "2026-12-23T18:43+05:30"
-},
 "BSE-Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-29T13:54+05:30"
@@ -299,14 +298,6 @@
 "NSE-equities-IF-220550": {
 "s": "small",
 "t": "2026-12-24T18:26+05:30"
-},
-"NSE-equities-IF-220556": {
-"s": "superseded",
-"t": "2026-12-23T18:43+05:30"
-},
-"NSE-equities-IF-220557": {
-"s": "posted",
-"t": "2026-12-23T18:43+05:30"
 },
 "NSE-equities-IF-220605": {
 "s": "superseded",
@@ -768,6 +759,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/DIAMINES_23122026162807_Reply_NSE_final_23122026_signed.pdf",
 "t": "2026-12-24T12:23+05:30"
 },
+"DJML": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DJML_30122026154210_Date_22__1_.pdf",
+"t": "2026-12-30T18:43+05:30"
+},
 "DRONE": {
 "t": "2026-12-24T15:32+05:30"
 },
@@ -863,6 +858,10 @@
 },
 "INE093B01015": {
 "t": "2026-12-24T15:30+05:30"
+},
+"INE0B1K01014": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DJML_30122026154210_Date_22__1_.pdf",
+"t": "2026-12-30T18:43+05:30"
 },
 "INE0FRO01022": {
 "t": "2026-12-24T19:35+05:30"
@@ -1257,6 +1256,10 @@
 "N:DIAMINESANDCHEMICALS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DIAMINES_23122026162807_Reply_NSE_final_23122026_signed.pdf",
 "t": "2026-12-24T12:23+05:30"
+},
+"N:DJMEDIAPRINTANDLOGISTICS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DJML_30122026154210_Date_22__1_.pdf",
+"t": "2026-12-30T18:43+05:30"
 },
 "N:DRONEDESTINATION": {
 "t": "2026-12-24T15:32+05:30"
@@ -1675,6 +1678,10 @@
 "BUTTERFLY": {
 "t": "2026-12-28T19:33+05:30",
 "v": 995.8
+},
+"DJML": {
+"t": "2026-12-30T18:45+05:30",
+"v": 237.2
 },
 "MONOMARK": {
 "t": "2026-12-30T12:50+05:30",
