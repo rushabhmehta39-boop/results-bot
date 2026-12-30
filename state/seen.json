@@ -194,6 +194,9 @@
 "BANN-12fd72e7-f7ce-4a7e-be7c-fa5c60bc4373": {
 "t": "2026-12-28T20:49+05:30"
 },
+"BANN-1ae05717-4edb-4a78-a9d8-c68590fc74e0": {
+"t": "2026-12-30T18:09+05:30"
+},
 "BANN-2282246a-701f-406b-95c3-f5ad005af447": {
 "t": "2026-12-30T13:04+05:30"
 },
@@ -253,10 +256,6 @@
 "BSE-Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-24T19:07+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_539291_221220261854_IFIndAs.xml": {
-"s": "small",
-"t": "2026-12-23T18:07+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_544936_24122026112518_IFIndAs.xml": {
 "s": "superseded",
@@ -725,6 +724,11 @@
 "BSE:545056": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0ee7cb20-9134-4235-8666-7d12fe673cdb.pdf",
 "t": "2026-12-30T14:47+05:30"
+},
+"BSE:545081": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8d72d3f9-bbe7-4581-b5c4-50075483191c.pdf",
+"t": "2026-12-30T18:06+05:30"
 },
 "BULKCORP": {
 "t": "2026-12-24T19:10+05:30"
@@ -1495,7 +1499,7 @@
 },
 "N:UJINPHARMA": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8d72d3f9-bbe7-4581-b5c4-50075483191c.pdf",
 "t": "2026-12-30T17:22+05:30"
 },
 "N:UTKALSPECIALITYINDUSTRIESINDIA": {
