@@ -451,9 +451,9 @@
 "t": "2026-12-30T21:31+05:30"
 },
 "NSE-sme-IF-223510": {
-"n": 2,
+"n": 3,
 "s": "retry",
-"t": "2026-12-31T17:54+05:30"
+"t": "2026-12-31T18:00+05:30"
 }
 },
 "first_seen": {
@@ -842,10 +842,6 @@
 "INE718H01014": {
 "t": "2026-12-24T18:37+05:30"
 },
-"INE719F01016": {
-"pdf": "https://nsearchives.nseindia.in/corporate/AAFCS9987G_23122026164216_Outcome.pdf",
-"t": "2026-12-24T17:55+05:30"
-},
 "INE801L01010": {
 "t": "2026-12-24T18:34+05:30"
 },
@@ -1172,10 +1168,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SATTVAENGG_29122026162125_replynsefs-signed.pdf",
 "t": "2026-12-29T16:31+05:30"
 },
-"N:SHIVAUMSTEELS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/AAFCS9987G_23122026164216_Outcome.pdf",
-"t": "2026-12-24T17:55+05:30"
-},
 "N:SIDDHIKACOATINGS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Siddhika_11122026144350_Clarification_Letter.pdf",
 "t": "2026-12-29T17:16+05:30"
@@ -1212,10 +1204,6 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8d72d3f9-bbe7-4581-b5c4-50075483191c.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf|C|6",
 "t": "2026-12-30T17:22+05:30"
-},
-"N:UTKALSPECIALITYINDUSTRIESINDIA": {
-"pdf": "https://nsearchives.nseindia.in/corporate/UTKALIPOSME_15122026100813_ReplyNSE15122026-Utkal.pdf",
-"t": "2026-12-24T17:58+05:30"
 },
 "N:VAIBHAVVYAPAAR": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VAIBHAVVYAPAAR_16122026151030_Clarification_on_deficiency_in_financial_results__2_.pdf",
@@ -1299,10 +1287,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SATTVAENGG_29122026162125_replynsefs-signed.pdf",
 "t": "2026-12-29T16:31+05:30"
 },
-"SHIVAUM": {
-"pdf": "https://nsearchives.nseindia.in/corporate/AAFCS9987G_23122026164216_Outcome.pdf",
-"t": "2026-12-24T17:55+05:30"
-},
 "SIDDHIKA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Siddhika_11122026144350_Clarification_Letter.pdf",
 "t": "2026-12-29T17:16+05:30"
@@ -1335,10 +1319,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf|C|6",
 "t": "2026-12-30T17:22+05:30"
-},
-"UTKAL": {
-"pdf": "https://nsearchives.nseindia.in/corporate/UTKALIPOSME_15122026100813_ReplyNSE15122026-Utkal.pdf",
-"t": "2026-12-24T17:58+05:30"
 },
 "VENKEYS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VENKEYS_14122026145547_VIL_Clarification_on_XBRL_14_Dec_26__.pdf",
@@ -1377,10 +1357,6 @@
 "BSE:533400": {
 "t": "2026-12-30T18:27+05:30",
 "v": 45.9
-},
-"BSE:545048": {
-"t": "2026-12-29T17:57+05:30",
-"v": 121.1
 },
 "BSE:545056": {
 "t": "2026-12-30T14:51+05:30",
