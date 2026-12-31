@@ -24,6 +24,14 @@
 "pdf": 6,
 "t": "2026-12-28T19:33+05:30"
 },
+"INE1EKW01013": {
+"d": "2026-12-31",
+"mcap": 6249.0,
+"mid": 1147,
+"n": "TMCTRANSFORMERSINDIA",
+"pdf": 6,
+"t": "2026-12-31T19:05+05:30"
+},
 "INE1WHW01011": {
 "d": "2026-12-30",
 "mcap": 921.6,
@@ -71,6 +79,14 @@
 "n": "MONOMARKENGINEERINGINDIA",
 "pdf": 6,
 "t": "2026-12-30T12:50+05:30"
+},
+"TMCINDIA": {
+"d": "2026-12-31",
+"mcap": 6249.0,
+"mid": 1147,
+"n": "TMCTRANSFORMERSINDIA",
+"pdf": 6,
+"t": "2026-12-31T19:05+05:30"
 },
 "UJINPHARMA": {
 "d": "2026-12-30",
@@ -125,6 +141,9 @@
 },
 "ANN-equities-106905926-ANSALAPI": {
 "t": "2026-12-31T17:54+05:30"
+},
+"ANN-equities-106906100-TMCINDIA": {
+"t": "2026-12-31T19:05+05:30"
 },
 "ANN-sme-106901065-GANGABATH": {
 "t": "2026-12-28T19:15+05:30"
@@ -717,6 +736,11 @@
 "INE148G01016": {
 "t": "2026-12-24T19:34+05:30"
 },
+"INE1EKW01013": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/TMC1234_31122026190005_Outcome_of_BM_Financials_signed.pdf",
+"t": "2026-12-31T19:00+05:30"
+},
 "INE1FZX01016": {
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a8351f15-4944-44e5-80af-58726c3e080c.pdf",
@@ -1134,6 +1158,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf",
 "t": "2026-12-28T11:54+05:30"
 },
+"N:TMCTRANSFORMERSINDIA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/TMC1234_31122026190005_Outcome_of_BM_Financials_signed.pdf",
+"t": "2026-12-31T19:00+05:30"
+},
 "N:TRUCAPFINANCE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Trucap_26122026192952_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-28T15:20+05:30"
@@ -1246,6 +1275,11 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf",
 "t": "2026-12-28T11:54+05:30"
 },
+"TMCINDIA": {
+"c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/TMC1234_31122026190005_Outcome_of_BM_Financials_signed.pdf",
+"t": "2026-12-31T19:00+05:30"
+},
 "TRU": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Trucap_26122026192952_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-28T15:20+05:30"
@@ -1309,6 +1343,10 @@
 "MONOMARK": {
 "t": "2026-12-30T12:50+05:30",
 "v": 921.6
+},
+"TMCINDIA": {
+"t": "2026-12-31T19:05+05:30",
+"v": 6249.0
 },
 "UJINPHARMA": {
 "t": "2026-12-30T17:27+05:30",
