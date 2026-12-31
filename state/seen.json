@@ -106,12 +106,6 @@
 }
 },
 "ann": {
-"ANN-equities-106901097-BKMINDST": {
-"t": "2026-12-28T19:33+05:30"
-},
-"ANN-equities-106901108-BUTTERFLY": {
-"t": "2026-12-28T19:33+05:30"
-},
 "ANN-equities-106903819-MONOMARK": {
 "t": "2026-12-30T12:50+05:30"
 },
@@ -499,10 +493,6 @@
 }
 },
 "fresh": {
-"AAKAAR": {
-"pdf": "https://nsearchives.nseindia.in/corporate/AAKAAR2025_30122026172615_LETTER.pdf",
-"t": "2026-12-24T19:31+05:30"
-},
 "AFIL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf",
 "t": "2026-12-28T10:06+05:30"
@@ -518,17 +508,6 @@
 "ANSALAPI": {
 "c": 1,
 "t": "2026-12-31T17:53+05:30"
-},
-"ARCIL": {
-"t": "2026-12-24T19:34+05:30"
-},
-"ATLASCYCLE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
-"t": "2026-12-24T19:34+05:30"
-},
-"AVL": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
-"t": "2026-12-24T19:32+05:30"
 },
 "AVPINFRA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AVPIPO_29122026174643_NSE_Response_29-12-2026.pdf",
@@ -617,6 +596,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf",
 "t": "2026-12-28T19:33+05:30"
 },
+"DCG": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DCGCABLES_29122026201736_DCGNSEClarificationLetter.pdf",
+"t": "2026-12-31T16:04+05:30"
+},
 "DJML": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DJML_30122026154210_Date_22__1_.pdf",
 "t": "2026-12-30T18:43+05:30"
@@ -653,9 +636,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/DJML_30122026154210_Date_22__1_.pdf",
 "t": "2026-12-30T18:43+05:30"
 },
-"INE0FRO01022": {
-"t": "2026-12-24T19:35+05:30"
-},
 "INE0JYY01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
 "t": "2026-12-28T19:12+05:30"
@@ -663,9 +643,6 @@
 "INE0Q8001010": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/425bd721-ec2b-4965-ba0d-fd280198aa60.pdf",
 "t": "2026-12-29T17:52+05:30"
-},
-"INE148G01016": {
-"t": "2026-12-24T19:34+05:30"
 },
 "INE1EKW01013": {
 "c": 1,
@@ -724,10 +701,6 @@
 "c": 1,
 "t": "2026-12-31T17:53+05:30"
 },
-"INE446A01017": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
-"t": "2026-12-24T19:34+05:30"
-},
 "INE523B01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKSHOPTFBR_30122026131139_IntimationSE123.pdf",
 "t": "2026-12-30T13:13+05:30"
@@ -743,10 +716,6 @@
 "INE615R01029": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Trucap_26122026192952_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-28T15:20+05:30"
-},
-"INE679V01027": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
-"t": "2026-12-24T19:32+05:30"
 },
 "INE750G01019": {
 "c": 1,
@@ -806,14 +775,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
 "t": "2026-12-28T19:12+05:30"
 },
-"N:AAKAARMEDICALTECHNOLOGIES": {
-"pdf": "https://nsearchives.nseindia.in/corporate/AAKAAR2025_30122026172615_LETTER.pdf",
-"t": "2026-12-24T19:31+05:30"
-},
-"N:ADITYAVISION": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
-"t": "2026-12-24T19:32+05:30"
-},
 "N:AJPACKAGING": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AJPACKAGING_28122026161509_Outcome_financials_AJPL.pdf",
 "t": "2026-12-28T16:19+05:30"
@@ -833,13 +794,6 @@
 "N:ANSALPROPERTIESANDINFRASTRUCTURE": {
 "c": 1,
 "t": "2026-12-31T17:53+05:30"
-},
-"N:ASSETRECONSTRUCTIONCOMPANYINDIA": {
-"t": "2026-12-24T19:34+05:30"
-},
-"N:ATLASCYCLESHARYANA": {
-"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
-"t": "2026-12-24T19:34+05:30"
 },
 "N:AVPINFRACON": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AVPIPO_29122026174643_NSE_Response_29-12-2026.pdf",
@@ -870,6 +824,10 @@
 "N:BUTTERFLYGANDHIMATHIAPPLIANCES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf",
 "t": "2026-12-28T19:33+05:30"
+},
+"N:DCGCABLESANDWIRES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/DCGCABLES_29122026201736_DCGNSEClarificationLetter.pdf",
+"t": "2026-12-31T16:04+05:30"
 },
 "N:DJMEDIAPRINTANDLOGISTICS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DJML_30122026154210_Date_22__1_.pdf",
@@ -957,10 +915,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PRIME2025_14122026195633_CLARIFICATION_FINAL.pdf",
 "t": "2026-12-31T17:19+05:30"
 },
-"N:PRIZORVIZTECH": {
-"pdf": "https://nsearchives.nseindia.in/corporate/PRIZOR_28122026164022_Letter.pdf",
-"t": "2026-12-24T19:33+05:30"
-},
 "N:PSRAJSTEELS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PSRAJ_16122026180328_Reply_FS_Stt_Utilisation_of_IPO_Proceeds.pdf",
 "t": "2026-12-28T13:00+05:30"
@@ -1008,9 +962,6 @@
 "N:SKYTECHINFINITEPLATFORM": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SKYTECH_15122026144853_Skytech__Reply_to_NSE_Clarification_dated_15-12-2026.pdf",
 "t": "2026-12-28T13:21+05:30"
-},
-"N:STEAMHOUSEINDIA": {
-"t": "2026-12-24T19:35+05:30"
 },
 "N:SUPREMEINFRASTRUCTUREINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
@@ -1067,10 +1018,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PRIME2025_14122026195633_CLARIFICATION_FINAL.pdf",
 "t": "2026-12-31T17:19+05:30"
 },
-"PRIZOR": {
-"pdf": "https://nsearchives.nseindia.in/corporate/PRIZOR_28122026164022_Letter.pdf",
-"t": "2026-12-24T19:33+05:30"
-},
 "PSRAJ": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PSRAJ_16122026180328_Reply_FS_Stt_Utilisation_of_IPO_Proceeds.pdf",
 "t": "2026-12-28T13:00+05:30"
@@ -1118,9 +1065,6 @@
 "SKYTECH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SKYTECH_15122026144853_Skytech__Reply_to_NSE_Clarification_dated_15-12-2026.pdf",
 "t": "2026-12-28T13:21+05:30"
-},
-"STEAMHOUSE": {
-"t": "2026-12-24T19:35+05:30"
 },
 "SUPREMEINF": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
