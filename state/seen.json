@@ -165,6 +165,9 @@
 "ANN-sme-106905838-GREENASIA": {
 "t": "2026-12-31T17:19+05:30"
 },
+"ANN-sme-106905844-PRIMECAB": {
+"t": "2026-12-31T17:25+05:30"
+},
 "BANN-12fd72e7-f7ce-4a7e-be7c-fa5c60bc4373": {
 "t": "2026-12-28T20:49+05:30"
 },
@@ -711,9 +714,6 @@
 "DURLAX": {
 "t": "2026-12-24T18:39+05:30"
 },
-"E2ERAIL": {
-"t": "2026-12-24T17:21+05:30"
-},
 "EPWINDIA": {
 "t": "2026-12-24T17:33+05:30"
 },
@@ -1099,9 +1099,6 @@
 "N:EPWINDIA": {
 "t": "2026-12-24T17:33+05:30"
 },
-"N:ETOETRANSPORTATIONINFRASTRUCTURE": {
-"t": "2026-12-24T17:21+05:30"
-},
 "N:EVENTIONS": {
 "t": "2026-12-24T17:43+05:30"
 },
@@ -1190,6 +1187,10 @@
 "N:PRATIKPANELS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7a5a4c51-2bb4-4f99-acd0-86ea566b4588.pdf",
 "t": "2026-12-30T18:47+05:30"
+},
+"N:PRIMECABLEINDUSTRIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PRIME2025_14122026195633_CLARIFICATION_FINAL.pdf",
+"t": "2026-12-31T17:19+05:30"
 },
 "N:PRIZORVIZTECH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PRIZOR_28122026164022_Letter.pdf",
@@ -1317,6 +1318,10 @@
 "NEPHROCARE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NEPHRO_14122026105604_NSE_Reply_.pdf",
 "t": "2026-12-28T13:12+05:30"
+},
+"PRIMECAB": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PRIME2025_14122026195633_CLARIFICATION_FINAL.pdf",
+"t": "2026-12-31T17:19+05:30"
 },
 "PRIZOR": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PRIZOR_28122026164022_Letter.pdf",
