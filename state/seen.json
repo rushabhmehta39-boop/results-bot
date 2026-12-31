@@ -133,6 +133,9 @@
 "ANN-equities-106906100-TMCINDIA": {
 "t": "2026-12-31T19:05+05:30"
 },
+"ANN-equities-106906220-SRGHFL": {
+"t": "2026-12-31T21:41+05:30"
+},
 "ANN-sme-106902462-SATTVAENGG": {
 "t": "2026-12-29T16:34+05:30"
 },
@@ -660,14 +663,14 @@
 "t": "2026-12-25T16:14+05:30"
 },
 "INE1V5E01021": {
-"pdf": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0ee7cb20-9134-4235-8666-7d12fe673cdb.pdf",
 "pdf_card": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf|card|6",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf|S|6",
 "t": "2026-12-30T15:02+05:30"
 },
 "INE1WHW01011": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf",
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf|C|6",
 "t": "2026-12-30T12:44+05:30"
 },
@@ -690,7 +693,7 @@
 },
 "INE2J9C01014": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8d72d3f9-bbe7-4581-b5c4-50075483191c.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf|C|6",
 "t": "2026-12-30T17:22+05:30"
 },
@@ -717,6 +720,10 @@
 "INE550H01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
 "t": "2026-12-28T13:54+05:30"
+},
+"INE559N01010": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
+"t": "2026-12-31T21:39+05:30"
 },
 "INE564A01017": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b93fd26d-abe3-41f5-89f8-c0064a49e723.pdf",
@@ -909,7 +916,7 @@
 "t": "2026-12-25T16:14+05:30"
 },
 "N:MILESTONEGEARS": {
-"pdf": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0ee7cb20-9134-4235-8666-7d12fe673cdb.pdf",
 "pdf_card": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf|card|6",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf|S|6",
 "t": "2026-12-30T14:47+05:30"
@@ -920,7 +927,7 @@
 },
 "N:MONOMARKENGINEERINGINDIA": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf",
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf|C|6",
 "t": "2026-12-30T12:44+05:30"
 },
@@ -992,6 +999,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SKYTECH_15122026144853_Skytech__Reply_to_NSE_Clarification_dated_15-12-2026.pdf",
 "t": "2026-12-28T13:21+05:30"
 },
+"N:SRGHOUSINGFINANCE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
+"t": "2026-12-31T21:39+05:30"
+},
 "N:SUPREMEINFRASTRUCTUREINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
 "t": "2026-12-28T13:54+05:30"
@@ -1016,7 +1027,7 @@
 },
 "N:UJINPHARMA": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8d72d3f9-bbe7-4581-b5c4-50075483191c.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf|C|6",
 "t": "2026-12-30T17:22+05:30"
 },
@@ -1100,6 +1111,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SKYTECH_15122026144853_Skytech__Reply_to_NSE_Clarification_dated_15-12-2026.pdf",
 "t": "2026-12-28T13:21+05:30"
 },
+"SRGHFL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
+"t": "2026-12-31T21:39+05:30"
+},
 "SUPREMEINF": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf",
 "t": "2026-12-28T13:54+05:30"
@@ -1181,6 +1196,10 @@
 "MONOMARK": {
 "t": "2026-12-30T12:50+05:30",
 "v": 921.6
+},
+"SRGHFL": {
+"t": "2026-12-31T21:41+05:30",
+"v": 121.7
 },
 "TMCINDIA": {
 "t": "2026-12-31T19:05+05:30",
