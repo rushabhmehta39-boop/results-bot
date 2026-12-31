@@ -133,9 +133,6 @@
 "ANN-equities-106906100-TMCINDIA": {
 "t": "2026-12-31T19:05+05:30"
 },
-"ANN-sme-106901112-RFBL": {
-"t": "2026-12-28T19:39+05:30"
-},
 "ANN-sme-106902462-SATTVAENGG": {
 "t": "2026-12-29T16:34+05:30"
 },
@@ -247,10 +244,6 @@
 "BSE-Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-31T14:00+05:30"
-},
-"BSE-Integrated_Finance_Ind_As_545038_24122026053215_IFIndAs.xml": {
-"s": "small",
-"t": "2026-12-24T19:37+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml": {
 "s": "superseded",
@@ -493,6 +486,10 @@
 }
 },
 "fresh": {
+"AAKAAR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAKAAR2025_30122026172615_LETTER.pdf",
+"t": "2026-12-31T16:01+05:30"
+},
 "AFIL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf",
 "t": "2026-12-28T10:06+05:30"
@@ -508,6 +505,14 @@
 "ANSALAPI": {
 "c": 1,
 "t": "2026-12-31T17:53+05:30"
+},
+"ATLASCYCLE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
+"t": "2026-12-31T15:56+05:30"
+},
+"AVL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
+"t": "2026-12-31T16:00+05:30"
 },
 "AVPINFRA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AVPIPO_29122026174643_NSE_Response_29-12-2026.pdf",
@@ -701,6 +706,10 @@
 "c": 1,
 "t": "2026-12-31T17:53+05:30"
 },
+"INE446A01017": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
+"t": "2026-12-31T15:56+05:30"
+},
 "INE523B01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKSHOPTFBR_30122026131139_IntimationSE123.pdf",
 "t": "2026-12-30T13:13+05:30"
@@ -716,6 +725,10 @@
 "INE615R01029": {
 "pdf": "https://nsearchives.nseindia.in/corporate/Trucap_26122026192952_Clarification_letter_to_NSE.pdf",
 "t": "2026-12-28T15:20+05:30"
+},
+"INE679V01027": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
+"t": "2026-12-31T16:00+05:30"
 },
 "INE750G01019": {
 "c": 1,
@@ -775,6 +788,14 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
 "t": "2026-12-28T19:12+05:30"
 },
+"N:AAKAARMEDICALTECHNOLOGIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAKAAR2025_30122026172615_LETTER.pdf",
+"t": "2026-12-31T16:01+05:30"
+},
+"N:ADITYAVISION": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
+"t": "2026-12-31T16:00+05:30"
+},
 "N:AJPACKAGING": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AJPACKAGING_28122026161509_Outcome_financials_AJPL.pdf",
 "t": "2026-12-28T16:19+05:30"
@@ -794,6 +815,10 @@
 "N:ANSALPROPERTIESANDINFRASTRUCTURE": {
 "c": 1,
 "t": "2026-12-31T17:53+05:30"
+},
+"N:ATLASCYCLESHARYANA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
+"t": "2026-12-31T15:56+05:30"
 },
 "N:AVPINFRACON": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AVPIPO_29122026174643_NSE_Response_29-12-2026.pdf",
@@ -915,6 +940,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/PRIME2025_14122026195633_CLARIFICATION_FINAL.pdf",
 "t": "2026-12-31T17:19+05:30"
 },
+"N:PRIZORVIZTECH": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PRIZOR_28122026164022_Letter.pdf",
+"t": "2026-12-31T15:57+05:30"
+},
 "N:PSRAJSTEELS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PSRAJ_16122026180328_Reply_FS_Stt_Utilisation_of_IPO_Proceeds.pdf",
 "t": "2026-12-28T13:00+05:30"
@@ -1017,6 +1046,10 @@
 "PRIMECAB": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PRIME2025_14122026195633_CLARIFICATION_FINAL.pdf",
 "t": "2026-12-31T17:19+05:30"
+},
+"PRIZOR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PRIZOR_28122026164022_Letter.pdf",
+"t": "2026-12-31T15:57+05:30"
 },
 "PSRAJ": {
 "pdf": "https://nsearchives.nseindia.in/corporate/PSRAJ_16122026180328_Reply_FS_Stt_Utilisation_of_IPO_Proceeds.pdf",
