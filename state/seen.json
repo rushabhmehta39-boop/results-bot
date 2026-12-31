@@ -74,9 +74,6 @@
 }
 },
 "ann": {
-"ANN-equities-106899859-SUPREMEINF": {
-"t": "2026-12-28T14:00+05:30"
-},
 "ANN-equities-106900022-ROLLT": {
 "t": "2026-12-28T15:12+05:30"
 },
@@ -220,6 +217,10 @@
 "BSE-Integrated_Finance_Ind_As_532795_2412202616583_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-24T19:07+05:30"
+},
+"BSE-Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.xml": {
+"s": "small",
+"t": "2026-12-31T14:00+05:30"
 },
 "BSE-Integrated_Finance_Ind_As_544936_24122026112518_IFIndAs.xml": {
 "s": "superseded",
@@ -1674,22 +1675,6 @@
 },
 "pdfq": {},
 "pending": {
-"BSE-Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.xml": {
-"company": "Future Consumer Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-03-31",
-"revised": false,
-"scrip": "533400",
-"source": "BSE",
-"symbol": "",
-"t": "2026-12-31T11:58+05:30",
-"uid": "BSE-Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.xml"
-},
 "BSE-Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml": {
 "company": "Monomark Engineering (India) Ltd",
 "consolidated": false,
@@ -10182,7 +10167,7 @@
 "v": "INE414G01012"
 },
 "533400": {
-"t": "2026-12-31T12:04+05:30",
+"t": "2026-12-31T14:00+05:30",
 "v": "INE220J01025"
 },
 "533451": {
@@ -17352,7 +17337,7 @@
 "v": 7800600
 },
 "INE220J01025": {
-"t": "2026-12-31T12:04+05:30",
+"t": "2026-12-31T14:00+05:30",
 "v": 1997034667
 },
 "INE220Z01013": {
