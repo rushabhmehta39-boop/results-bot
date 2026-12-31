@@ -1,5 +1,13 @@
 {
 "alerts": {
+"AVL": {
+"d": "2026-12-31",
+"mcap": 5972.0,
+"mid": 1146,
+"n": "ADITYAVISION",
+"pdf": 6,
+"t": "2026-12-31T16:02+05:30"
+},
 "BSE:545056": {
 "d": "2026-12-30",
 "mcap": 3013.5,
@@ -47,6 +55,14 @@
 "n": "VENKYSINDIA",
 "pdf": 6,
 "t": "2026-12-28T12:56+05:30"
+},
+"INE679V01027": {
+"d": "2026-12-31",
+"mcap": 5972.0,
+"mid": 1146,
+"n": "ADITYAVISION",
+"pdf": 6,
+"t": "2026-12-31T16:02+05:30"
 },
 "MONOMARK": {
 "d": "2026-12-30",
@@ -101,6 +117,12 @@
 "ANN-equities-106904501-DJML": {
 "t": "2026-12-30T18:45+05:30"
 },
+"ANN-equities-106905630-ATLASCYCLE": {
+"t": "2026-12-31T16:02+05:30"
+},
+"ANN-equities-106905642-AVL": {
+"t": "2026-12-31T16:02+05:30"
+},
 "ANN-sme-106900307-AJPACK": {
 "t": "2026-12-28T16:22+05:30"
 },
@@ -133,6 +155,12 @@
 },
 "ANN-sme-106904658-SABAR": {
 "t": "2026-12-30T21:12+05:30"
+},
+"ANN-sme-106905633-PRIZOR": {
+"t": "2026-12-31T16:02+05:30"
+},
+"ANN-sme-106905645-AAKAAR": {
+"t": "2026-12-31T16:02+05:30"
 },
 "BANN-12fd72e7-f7ce-4a7e-be7c-fa5c60bc4373": {
 "t": "2026-12-28T20:49+05:30"
@@ -483,6 +511,7 @@
 },
 "fresh": {
 "AAKAAR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAKAAR2025_30122026172615_LETTER.pdf",
 "t": "2026-12-24T19:31+05:30"
 },
 "ABH": {
@@ -540,6 +569,7 @@
 "t": "2026-12-24T17:31+05:30"
 },
 "ATLASCYCLE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
 "t": "2026-12-24T19:34+05:30"
 },
 "AUTOIND": {
@@ -549,6 +579,7 @@
 "t": "2026-12-24T18:34+05:30"
 },
 "AVL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
 "t": "2026-12-24T19:32+05:30"
 },
 "AVPINFRA": {
@@ -838,6 +869,7 @@
 "t": "2026-12-28T15:12+05:30"
 },
 "INE446A01017": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
 "t": "2026-12-24T19:34+05:30"
 },
 "INE523B01011": {
@@ -860,6 +892,7 @@
 "t": "2026-12-24T16:07+05:30"
 },
 "INE679V01027": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
 "t": "2026-12-24T19:32+05:30"
 },
 "INE718H01014": {
@@ -954,6 +987,7 @@
 "t": "2026-12-28T19:12+05:30"
 },
 "N:AAKAARMEDICALTECHNOLOGIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/AAKAAR2025_30122026172615_LETTER.pdf",
 "t": "2026-12-24T19:31+05:30"
 },
 "N:ABHHEALTHCARE": {
@@ -963,6 +997,7 @@
 "t": "2026-12-24T19:22+05:30"
 },
 "N:ADITYAVISION": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
 "t": "2026-12-24T19:32+05:30"
 },
 "N:AGNIGREENPOWER": {
@@ -1018,6 +1053,7 @@
 "t": "2026-12-24T17:31+05:30"
 },
 "N:ATLASCYCLESHARYANA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
 "t": "2026-12-24T19:34+05:30"
 },
 "N:AUTOLINEINDUSTRIES": {
@@ -1217,6 +1253,7 @@
 "t": "2026-12-30T18:47+05:30"
 },
 "N:PRIZORVIZTECH": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PRIZOR_28122026164022_Letter.pdf",
 "t": "2026-12-24T19:33+05:30"
 },
 "N:PSRAJSTEELS": {
@@ -1351,6 +1388,7 @@
 "t": "2026-12-28T13:12+05:30"
 },
 "PRIZOR": {
+"pdf": "https://nsearchives.nseindia.in/corporate/PRIZOR_28122026164022_Letter.pdf",
 "t": "2026-12-24T19:33+05:30"
 },
 "PSRAJ": {
@@ -1470,6 +1508,10 @@
 "AKSHOPTFBR": {
 "t": "2026-12-30T13:16+05:30",
 "v": 81.2
+},
+"AVL": {
+"t": "2026-12-31T16:02+05:30",
+"v": 5972.0
 },
 "BSE:526490": {
 "t": "2026-12-30T18:51+05:30",
