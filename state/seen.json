@@ -168,6 +168,9 @@
 "ANN-sme-106905844-PRIMECAB": {
 "t": "2026-12-31T17:25+05:30"
 },
+"ANN-sme-106905898-MONOPHARMA": {
+"t": "2026-12-31T17:43+05:30"
+},
 "BANN-12fd72e7-f7ce-4a7e-be7c-fa5c60bc4373": {
 "t": "2026-12-28T20:49+05:30"
 },
@@ -482,9 +485,6 @@
 "NSE SME|AVPINFRA|2026-09-30": {
 "t": "2026-12-29T17:56+05:30"
 },
-"NSE SME|BMISL|2026-09-30": {
-"t": "2026-12-28T17:42+05:30"
-},
 "NSE SME|SABAR|2026-09-30": {
 "t": "2026-12-30T21:24+05:30"
 },
@@ -678,9 +678,6 @@
 "CLASSICEIL": {
 "t": "2026-12-24T19:14+05:30"
 },
-"CONTI": {
-"t": "2026-12-24T17:41+05:30"
-},
 "CURIS": {
 "t": "2026-12-24T18:05+05:30"
 },
@@ -707,12 +704,6 @@
 },
 "DURLAX": {
 "t": "2026-12-24T18:39+05:30"
-},
-"EVENTIONS": {
-"t": "2026-12-24T17:43+05:30"
-},
-"EXIMROUTES": {
-"t": "2026-12-24T17:43+05:30"
 },
 "FLYSBS": {
 "t": "2026-12-24T17:53+05:30"
@@ -869,9 +860,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf",
 "t": "2026-12-28T11:54+05:30"
 },
-"INE889B01016": {
-"t": "2026-12-24T17:42+05:30"
-},
 "INE916Y01019": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf",
 "t": "2026-12-28T10:06+05:30"
@@ -889,9 +877,6 @@
 "KRMAYURVED": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KRMIPO_19122026185452_Clarification_Letter_19122026.pdf",
 "t": "2026-12-28T11:32+05:30"
-},
-"KUNDANMM": {
-"t": "2026-12-24T17:42+05:30"
 },
 "KUSUMGAR": {
 "t": "2026-12-24T19:11+05:30"
@@ -925,6 +910,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf",
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf|C|6",
 "t": "2026-12-30T12:44+05:30"
+},
+"MONOPHARMA": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MONO_31122026173924_outcome.pdf",
+"t": "2026-12-31T17:41+05:30"
 },
 "MWL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
@@ -1051,9 +1040,6 @@
 "N:CLASSICELECTRODESINDIA": {
 "t": "2026-12-24T19:14+05:30"
 },
-"N:CONTINENTALSEEDSANDCHEMICALS": {
-"t": "2026-12-24T17:41+05:30"
-},
 "N:CURISLIFESCIENCES": {
 "t": "2026-12-24T18:05+05:30"
 },
@@ -1077,12 +1063,6 @@
 },
 "N:DURLAXTOPSURFACE": {
 "t": "2026-12-24T18:39+05:30"
-},
-"N:EVENTIONS": {
-"t": "2026-12-24T17:43+05:30"
-},
-"N:EXIMROUTES": {
-"t": "2026-12-24T17:43+05:30"
 },
 "N:FLYSBSAVIATION": {
 "t": "2026-12-24T17:53+05:30"
@@ -1119,9 +1099,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/KRMIPO_19122026185452_Clarification_Letter_19122026.pdf",
 "t": "2026-12-28T11:32+05:30"
 },
-"N:KUNDANMINERALSANDMETALS": {
-"t": "2026-12-24T17:42+05:30"
-},
 "N:KUSUMGAR": {
 "t": "2026-12-24T19:11+05:30"
 },
@@ -1155,6 +1132,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf",
 "pdf_hist": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/22fb6160-1f9b-4698-957d-c65f751b1061.pdf|C|6",
 "t": "2026-12-30T12:44+05:30"
+},
+"N:MONOPHARMACARE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/MONO_31122026173924_outcome.pdf",
+"t": "2026-12-31T17:41+05:30"
 },
 "N:NEPHROCAREINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NEPHRO_14122026105604_NSE_Reply_.pdf",
