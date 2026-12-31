@@ -189,6 +189,9 @@
 "BANN-65c93158-934b-42fd-b07c-7e9bc4387f4b": {
 "t": "2026-12-30T18:51+05:30"
 },
+"BANN-7233e6b5-cbf2-4bf0-9b31-4893a75a123b": {
+"t": "2026-12-31T18:18+05:30"
+},
 "BANN-93434282-d1d7-4d6f-9c97-8c1bef2a34e7": {
 "t": "2026-12-30T18:27+05:30"
 },
@@ -439,9 +442,9 @@
 "t": "2026-12-30T21:31+05:30"
 },
 "NSE-sme-IF-223510": {
-"n": 5,
-"s": "retry_mcap",
-"t": "2026-12-31T18:12+05:30"
+"n": 6,
+"s": "failed",
+"t": "2026-12-31T18:18+05:30"
 }
 },
 "first_seen": {
@@ -606,6 +609,11 @@
 "BSE:511585": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/016483b8-af84-4bc3-aa70-78f8aa6cbdac.pdf",
 "t": "2026-12-26T14:30+05:30"
+},
+"BSE:512099": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/80a1b76a-5faa-443d-823f-ef302cceb009.pdf",
+"t": "2026-12-31T18:14+05:30"
 },
 "BSE:514386": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/410ad67b-ff36-4f48-955e-0abaa258dfd5.pdf",
@@ -827,6 +835,11 @@
 "INE718H01014": {
 "t": "2026-12-24T18:37+05:30"
 },
+"INE750G01019": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/80a1b76a-5faa-443d-823f-ef302cceb009.pdf",
+"t": "2026-12-31T18:14+05:30"
+},
 "INE801L01010": {
 "t": "2026-12-24T18:34+05:30"
 },
@@ -1022,6 +1035,11 @@
 },
 "N:DURLAXTOPSURFACE": {
 "t": "2026-12-24T18:39+05:30"
+},
+"N:EYANTRAVENTURES": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/80a1b76a-5faa-443d-823f-ef302cceb009.pdf",
+"t": "2026-12-31T18:14+05:30"
 },
 "N:FUTURAPOLYESTERS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b93fd26d-abe3-41f5-89f8-c0064a49e723.pdf",
@@ -1328,6 +1346,10 @@
 "t": "2026-12-31T16:02+05:30",
 "v": 5972.0
 },
+"BSE:512099": {
+"t": "2026-12-31T18:18+05:30",
+"v": 90.5
+},
 "BSE:526490": {
 "t": "2026-12-30T18:51+05:30",
 "v": 17.8
@@ -1450,22 +1472,6 @@
 "uid": "NSE-sme-IF-223509",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223509_31122026174513_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1770934_31122026054513_WEB.xml"
-},
-"NSE-sme-IF-223510": {
-"company": "Mono Pharmacare Limited",
-"consolidated": true,
-"filed_at": "2026-12-31T17:46:55+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "MONOPHARMA",
-"t": "2026-12-31T17:48+05:30",
-"uid": "NSE-sme-IF-223510",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223510_31122026174654_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1770936_31122026054654_WEB.xml"
 }
 },
 "posted": {
@@ -5259,7 +5265,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-31T18:12+05:30",
+"t": "2026-12-31T18:18+05:30",
 "v": "INE0OIP01012"
 },
 "123456": {
