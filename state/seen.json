@@ -446,6 +446,11 @@
 "NSE-sme-IF-223257": {
 "s": "small",
 "t": "2026-12-30T21:31+05:30"
+},
+"NSE-sme-IF-223510": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-31T17:49+05:30"
 }
 },
 "first_seen": {
@@ -485,6 +490,9 @@
 "NSE SME|AVPINFRA|2026-09-30": {
 "t": "2026-12-29T17:56+05:30"
 },
+"NSE SME|MONOPHARMA|2026-09-30": {
+"t": "2026-12-31T17:48+05:30"
+},
 "NSE SME|SABAR|2026-09-30": {
 "t": "2026-12-30T21:24+05:30"
 },
@@ -509,18 +517,12 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/AAKAAR2025_30122026172615_LETTER.pdf",
 "t": "2026-12-24T19:31+05:30"
 },
-"ABH": {
-"t": "2026-12-24T17:47+05:30"
-},
 "ADISOFT": {
 "t": "2026-12-24T19:22+05:30"
 },
 "AFIL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf",
 "t": "2026-12-28T10:06+05:30"
-},
-"AGNI": {
-"t": "2026-12-24T17:44+05:30"
 },
 "AIROLAM": {
 "t": "2026-12-24T18:34+05:30"
@@ -547,9 +549,6 @@
 },
 "ARCIL": {
 "t": "2026-12-24T19:34+05:30"
-},
-"ASALCBR": {
-"t": "2026-12-24T17:46+05:30"
 },
 "ASHUTOSH": {
 "t": "2026-12-24T19:19+05:30"
@@ -735,9 +734,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BINANIIND_19122026150746_Outcome1__1_.pdf",
 "t": "2026-12-28T19:06+05:30"
 },
-"INE073G01016": {
-"t": "2026-12-24T17:46+05:30"
-},
 "INE089A01023": {
 "pdf": "https://nsearchives.nseindia.in/corporate/DRREDDY_28122026121542_Clarification_NSE_Final.pdf",
 "t": "2026-12-28T12:25+05:30"
@@ -868,9 +864,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ROLLT_19102026145113_nsequery.pdf",
 "t": "2026-12-28T15:08+05:30"
 },
-"INE970D01010": {
-"t": "2026-12-24T17:44+05:30"
-},
 "INE991I01015": {
 "t": "2026-12-24T19:22+05:30"
 },
@@ -884,9 +877,6 @@
 "LOANFRONT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VAIBHAVVYAPAAR_16122026151030_Clarification_on_deficiency_in_financial_results__2_.pdf",
 "t": "2026-12-29T17:06+05:30"
-},
-"LOYALTEX": {
-"t": "2026-12-24T17:44+05:30"
 },
 "MAHAPEXLTD": {
 "t": "2026-12-24T17:52+05:30"
@@ -923,18 +913,12 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/AAKAAR2025_30122026172615_LETTER.pdf",
 "t": "2026-12-24T19:31+05:30"
 },
-"N:ABHHEALTHCARE": {
-"t": "2026-12-24T17:47+05:30"
-},
 "N:ADISOFTTECHNOLOGIES": {
 "t": "2026-12-24T19:22+05:30"
 },
 "N:ADITYAVISION": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf",
 "t": "2026-12-24T19:32+05:30"
-},
-"N:AGNIGREENPOWER": {
-"t": "2026-12-24T17:44+05:30"
 },
 "N:AIROLAM": {
 "t": "2026-12-24T18:34+05:30"
@@ -975,9 +959,6 @@
 },
 "N:ASSETRECONSTRUCTIONCOMPANYINDIA": {
 "t": "2026-12-24T19:34+05:30"
-},
-"N:ASSOCIATEDALCOHOLSANDBREWERIES": {
-"t": "2026-12-24T17:46+05:30"
 },
 "N:ATLASCYCLESHARYANA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
@@ -1102,9 +1083,6 @@
 "N:KUSUMGAR": {
 "t": "2026-12-24T19:11+05:30"
 },
-"N:LOYALTEXTILEMILLS": {
-"t": "2026-12-24T17:44+05:30"
-},
 "N:MAHARASHTRAAPEXCORPORATION": {
 "t": "2026-12-24T17:52+05:30"
 },
@@ -1226,10 +1204,6 @@
 "N:TBICORN": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TBICORN_15122026154639_TBI_QUERY_FINAL.pdf",
 "t": "2026-12-29T17:17+05:30"
-},
-"N:TEJASCARGOINDIA": {
-"pdf": "https://nsearchives.nseindia.in/corporate/TEJASCARGOINDIA_17122026161147_Clarification_letter_MAR_and_FS_with_report.pdf",
-"t": "2026-12-24T17:44+05:30"
 },
 "N:TEMBOGLOBALINDUSTRIES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf",
@@ -1353,10 +1327,6 @@
 "TBI": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TBICORN_15122026154639_TBI_QUERY_FINAL.pdf",
 "t": "2026-12-29T17:17+05:30"
-},
-"TEJASCARGO": {
-"pdf": "https://nsearchives.nseindia.in/corporate/TEJASCARGOINDIA_17122026161147_Clarification_letter_MAR_and_FS_with_report.pdf",
-"t": "2026-12-24T17:44+05:30"
 },
 "TEMBO": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf",
@@ -1537,6 +1507,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml"
+},
+"NSE-sme-IF-223509": {
+"company": "Mono Pharmacare Limited",
+"consolidated": false,
+"filed_at": "2026-12-31T17:45:14+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "MONOPHARMA",
+"t": "2026-12-31T17:48+05:30",
+"uid": "NSE-sme-IF-223509",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223509_31122026174513_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1770934_31122026054513_WEB.xml"
+},
+"NSE-sme-IF-223510": {
+"company": "Mono Pharmacare Limited",
+"consolidated": true,
+"filed_at": "2026-12-31T17:46:55+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "MONOPHARMA",
+"t": "2026-12-31T17:48+05:30",
+"uid": "NSE-sme-IF-223510",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223510_31122026174654_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1770936_31122026054654_WEB.xml"
 }
 },
 "posted": {
