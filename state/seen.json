@@ -422,10 +422,13 @@
 "s": "posted",
 "t": "2026-12-31T08:01+05:30"
 },
+"NSE-equities-IF-223305": {
+"s": "superseded",
+"t": "2026-12-31T12:05+05:30"
+},
 "NSE-equities-IF-223306": {
-"n": 1,
-"s": "retry",
-"t": "2026-12-31T11:59+05:30"
+"s": "small",
+"t": "2026-12-31T12:05+05:30"
 },
 "NSE-sme-IF-221281": {
 "s": "old",
@@ -1838,38 +1841,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml"
-},
-"NSE-equities-IF-223305": {
-"company": "Future Consumer Limited",
-"consolidated": false,
-"filed_at": "2026-12-31T11:55:06+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-03-31",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "FCONSUMER",
-"t": "2026-12-31T11:58+05:30",
-"uid": "NSE-equities-IF-223305",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223305_31122026115505_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1770693_31122026115505_WEB.xml"
-},
-"NSE-equities-IF-223306": {
-"company": "Future Consumer Limited",
-"consolidated": true,
-"filed_at": "2026-12-31T11:56:33+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-03-31",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "FCONSUMER",
-"t": "2026-12-31T11:58+05:30",
-"uid": "NSE-equities-IF-223306",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223306_31122026115633_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1770694_31122026115632_WEB.xml"
 }
 },
 "posted": {
@@ -10330,6 +10301,10 @@
 "t": "2026-12-18T20:25+05:30",
 "v": "INE414G01012"
 },
+"533400": {
+"t": "2026-12-31T12:04+05:30",
+"v": "INE220J01025"
+},
 "533451": {
 "t": "2026-11-12T19:06+05:30",
 "v": "INE725L01011"
@@ -17495,6 +17470,10 @@
 "INE220C01012": {
 "t": "2026-11-14T08:05+05:30",
 "v": 7800600
+},
+"INE220J01025": {
+"t": "2026-12-31T12:04+05:30",
+"v": 1997034667
 },
 "INE220Z01013": {
 "t": "2026-11-13T17:15+05:30",
