@@ -74,9 +74,6 @@
 }
 },
 "ann": {
-"ANN-equities-106899476-TEMBO": {
-"t": "2026-12-28T11:57+05:30"
-},
 "ANN-equities-106899623-DRREDDY": {
 "t": "2026-12-28T12:26+05:30"
 },
@@ -425,6 +422,11 @@
 "s": "posted",
 "t": "2026-12-31T08:01+05:30"
 },
+"NSE-equities-IF-223306": {
+"n": 1,
+"s": "retry",
+"t": "2026-12-31T11:59+05:30"
+},
 "NSE-sme-IF-221281": {
 "s": "old",
 "t": "2026-12-26T03:11+05:30"
@@ -486,6 +488,9 @@
 "BSE|526490|2026-09-30": {
 "t": "2026-12-30T19:08+05:30"
 },
+"BSE|533400|2026-03-31": {
+"t": "2026-12-31T11:58+05:30"
+},
 "BSE|545045|2026-09-30": {
 "t": "2026-12-30T15:03+05:30"
 },
@@ -515,6 +520,9 @@
 },
 "NSE|BHANDARI|2026-09-30": {
 "t": "2026-12-28T18:58+05:30"
+},
+"NSE|FCONSUMER|2026-03-31": {
+"t": "2026-12-31T11:58+05:30"
 },
 "NSE|MILEGEARS|2026-09-30": {
 "t": "2026-12-30T19:26+05:30"
@@ -1783,6 +1791,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.xml": {
+"company": "Future Consumer Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "533400",
+"source": "BSE",
+"symbol": "",
+"t": "2026-12-31T11:58+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_533400_31122026115330_IFIndAs.xml"
+},
 "BSE-Integrated_Finance_Ind_As_545045_3012202615042_IFIndAs.xml": {
 "company": "Monomark Engineering (India) Ltd",
 "consolidated": false,
@@ -1814,6 +1838,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545081_30122026111702_IFIndAs.xml"
+},
+"NSE-equities-IF-223305": {
+"company": "Future Consumer Limited",
+"consolidated": false,
+"filed_at": "2026-12-31T11:55:06+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "FCONSUMER",
+"t": "2026-12-31T11:58+05:30",
+"uid": "NSE-equities-IF-223305",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223305_31122026115505_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1770693_31122026115505_WEB.xml"
+},
+"NSE-equities-IF-223306": {
+"company": "Future Consumer Limited",
+"consolidated": true,
+"filed_at": "2026-12-31T11:56:33+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-03-31",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "FCONSUMER",
+"t": "2026-12-31T11:58+05:30",
+"uid": "NSE-equities-IF-223306",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223306_31122026115633_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1770694_31122026115632_WEB.xml"
 }
 },
 "posted": {
