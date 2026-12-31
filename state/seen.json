@@ -123,6 +123,9 @@
 "ANN-equities-106905642-AVL": {
 "t": "2026-12-31T16:02+05:30"
 },
+"ANN-equities-106905926-ANSALAPI": {
+"t": "2026-12-31T17:54+05:30"
+},
 "ANN-sme-106901065-GANGABATH": {
 "t": "2026-12-28T19:15+05:30"
 },
@@ -448,9 +451,9 @@
 "t": "2026-12-30T21:31+05:30"
 },
 "NSE-sme-IF-223510": {
-"n": 1,
+"n": 2,
 "s": "retry",
-"t": "2026-12-31T17:49+05:30"
+"t": "2026-12-31T17:54+05:30"
 }
 },
 "first_seen": {
@@ -547,6 +550,10 @@
 "AMEYA": {
 "t": "2026-12-24T19:17+05:30"
 },
+"ANSALAPI": {
+"c": 1,
+"t": "2026-12-31T17:53+05:30"
+},
 "ARCIL": {
 "t": "2026-12-24T19:34+05:30"
 },
@@ -600,9 +607,6 @@
 "c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf",
 "t": "2026-12-28T19:29+05:30"
-},
-"BLUEPEBBLE": {
-"t": "2026-12-24T17:53+05:30"
 },
 "BRANDMAN": {
 "t": "2026-12-24T19:23+05:30"
@@ -703,9 +707,6 @@
 },
 "DURLAX": {
 "t": "2026-12-24T18:39+05:30"
-},
-"FLYSBS": {
-"t": "2026-12-24T17:53+05:30"
 },
 "GANGABATH": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GBFLMD_11122026133103_GBFL_Outcome_FV.pdf",
@@ -810,6 +811,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/VISHWA_28122026133141_Clarification_regarding_segment_report_-_30-09-2026_-_NSE_Query.pdf",
 "t": "2026-12-28T15:12+05:30"
 },
+"INE436A01026": {
+"c": 1,
+"t": "2026-12-31T17:53+05:30"
+},
 "INE446A01017": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
 "t": "2026-12-24T19:34+05:30"
@@ -849,9 +854,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf",
 "t": "2026-12-28T19:29+05:30"
 },
-"INE843B01013": {
-"t": "2026-12-24T17:52+05:30"
-},
 "INE869Y01010": {
 "pdf": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf",
 "t": "2026-12-28T11:54+05:30"
@@ -877,9 +879,6 @@
 "LOANFRONT": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VAIBHAVVYAPAAR_16122026151030_Clarification_on_deficiency_in_financial_results__2_.pdf",
 "t": "2026-12-29T17:06+05:30"
-},
-"MAHAPEXLTD": {
-"t": "2026-12-24T17:52+05:30"
 },
 "MEHTAHITEC": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MEHTA_25122026173448_Board_Meeting_Outcome_final.pdf",
@@ -951,6 +950,10 @@
 "N:AMEYAPRECISIONENGINEERS": {
 "t": "2026-12-24T19:17+05:30"
 },
+"N:ANSALPROPERTIESANDINFRASTRUCTURE": {
+"c": 1,
+"t": "2026-12-31T17:53+05:30"
+},
 "N:ASHUTOSHFIBRE": {
 "t": "2026-12-24T19:19+05:30"
 },
@@ -1005,9 +1008,6 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf",
 "t": "2026-12-28T19:29+05:30"
 },
-"N:BLUEPEBBLE": {
-"t": "2026-12-24T17:53+05:30"
-},
 "N:BRANDMANRETAIL": {
 "t": "2026-12-24T19:23+05:30"
 },
@@ -1045,9 +1045,6 @@
 "N:DURLAXTOPSURFACE": {
 "t": "2026-12-24T18:39+05:30"
 },
-"N:FLYSBSAVIATION": {
-"t": "2026-12-24T17:53+05:30"
-},
 "N:FUTURAPOLYESTERS": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b93fd26d-abe3-41f5-89f8-c0064a49e723.pdf",
 "t": "2026-12-28T20:29+05:30"
@@ -1082,9 +1079,6 @@
 },
 "N:KUSUMGAR": {
 "t": "2026-12-24T19:11+05:30"
-},
-"N:MAHARASHTRAAPEXCORPORATION": {
-"t": "2026-12-24T17:52+05:30"
 },
 "N:MANGALAMWORLDWIDE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
@@ -1364,6 +1358,10 @@
 "t": "2026-12-30T13:16+05:30",
 "v": 81.2
 },
+"ANSALAPI": {
+"t": "2026-12-31T17:54+05:30",
+"v": 72.4
+},
 "AVL": {
 "t": "2026-12-31T16:02+05:30",
 "v": 5972.0
@@ -1459,35 +1457,6 @@
 }
 },
 "t": "2026-12-25T14:00+05:30"
-},
-"INE763I01026|2026-09-30|C": {
-"p": {
-"2025-07-01_2025-09-30": {
-"depreciation": 7.27,
-"finance": 12.87,
-"other_income": 13.92,
-"pat": 37.35,
-"pbe": 45.3,
-"pbt": 45.3,
-"revenue": 460.03,
-"tax": 7.95,
-"total_expenses": 428.65,
-"total_income": 473.95
-},
-"2026-04-01_2026-06-30": {
-"depreciation": 6.82,
-"finance": 14.8,
-"other_income": 16.31,
-"pat": 64.29,
-"pbe": 88.03,
-"pbt": 88.03,
-"revenue": 572.34,
-"tax": 23.74,
-"total_expenses": 500.62,
-"total_income": 588.65
-}
-},
-"t": "2026-12-21T17:51+05:30"
 }
 },
 "pdfq": {},
