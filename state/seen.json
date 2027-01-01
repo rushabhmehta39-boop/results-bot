@@ -167,6 +167,9 @@
 "ANN-equities-106906727-SECMARK": {
 "t": "2027-01-01T11:43+05:30"
 },
+"ANN-equities-106906847-INVENTURE": {
+"t": "2027-01-01T12:52+05:30"
+},
 "ANN-sme-106902462-SATTVAENGG": {
 "t": "2026-12-29T16:34+05:30"
 },
@@ -795,6 +798,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf",
 "t": "2026-12-28T11:54+05:30"
 },
+"INE878H01016": {
+"pdf": "https://nsearchives.nseindia.in/corporate/INVENTURE_01012027115846_Clarification.pdf",
+"t": "2027-01-01T12:48+05:30"
+},
 "INE916Y01019": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf",
 "t": "2026-12-28T10:06+05:30"
@@ -805,6 +812,10 @@
 },
 "INTEGRIS": {
 "t": "2027-01-01T10:13+05:30"
+},
+"INVENTURE": {
+"pdf": "https://nsearchives.nseindia.in/corporate/INVENTURE_01012027115846_Clarification.pdf",
+"t": "2027-01-01T12:48+05:30"
 },
 "KRMAYURVED": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KRMIPO_19122026185452_Clarification_Letter_19122026.pdf",
@@ -957,6 +968,10 @@
 "N:INTEGRISMEDTECH": {
 "t": "2027-01-01T10:13+05:30"
 },
+"N:INVENTUREGROWTHANDSECURITIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/INVENTURE_01012027115846_Clarification.pdf",
+"t": "2027-01-01T12:48+05:30"
+},
 "N:KRMAYURVEDA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KRMIPO_19122026185452_Clarification_Letter_19122026.pdf",
 "t": "2026-12-28T11:32+05:30"
@@ -1072,7 +1087,7 @@
 "t": "2026-12-28T13:21+05:30"
 },
 "N:SRGHOUSINGFINANCE": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b2ccd39-5d28-40b1-bd5f-21036ecc6466.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
 "t": "2026-12-31T21:39+05:30"
 },
 "N:SUPREMEINFRASTRUCTUREINDIA": {
@@ -1293,10 +1308,6 @@
 "INTEGRIS": {
 "t": "2027-01-01T10:18+05:30",
 "v": 7161.5
-},
-"MONOMARK": {
-"t": "2026-12-30T12:50+05:30",
-"v": 921.6
 },
 "NAGAFERT": {
 "t": "2027-01-01T10:18+05:30",
