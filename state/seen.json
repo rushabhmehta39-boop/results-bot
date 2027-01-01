@@ -8,6 +8,14 @@
 "pdf": 6,
 "t": "2026-12-31T16:02+05:30"
 },
+"BSE:509631": {
+"d": "2027-01-01",
+"mcap": 10767.9,
+"mid": 1152,
+"n": "HEGADVANCEDMATERIALS",
+"pdf": 6,
+"t": "2027-01-01T12:45+05:30"
+},
 "BSE:545056": {
 "d": "2026-12-30",
 "mcap": 3013.5,
@@ -212,6 +220,9 @@
 },
 "BANN-2282246a-701f-406b-95c3-f5ad005af447": {
 "t": "2026-12-30T13:04+05:30"
+},
+"BANN-648c1e9b-737b-4991-9a54-56d9ed837747": {
+"t": "2027-01-01T12:45+05:30"
 },
 "BANN-65c93158-934b-42fd-b07c-7e9bc4387f4b": {
 "t": "2026-12-30T18:51+05:30"
@@ -551,6 +562,11 @@
 "BSE:500720": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b93fd26d-abe3-41f5-89f8-c0064a49e723.pdf",
 "t": "2026-12-28T20:29+05:30"
+},
+"BSE:509631": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cb2e499-5b40-4085-9404-b269383d92ee.pdf",
+"t": "2027-01-01T12:36+05:30"
 },
 "BSE:511585": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/016483b8-af84-4bc3-aa70-78f8aa6cbdac.pdf",
@@ -929,6 +945,11 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/410ad67b-ff36-4f48-955e-0abaa258dfd5.pdf",
 "t": "2026-12-25T15:19+05:30"
 },
+"N:HEGADVANCEDMATERIALS": {
+"c": 1,
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cb2e499-5b40-4085-9404-b269383d92ee.pdf",
+"t": "2027-01-01T12:36+05:30"
+},
 "N:ICELECTRICALSCOMPANY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ICEL_12122026180845_Covering-12-12-2026.pdf",
 "t": "2026-12-28T13:22+05:30"
@@ -1051,7 +1072,7 @@
 "t": "2026-12-28T13:21+05:30"
 },
 "N:SRGHOUSINGFINANCE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b2ccd39-5d28-40b1-bd5f-21036ecc6466.pdf",
 "t": "2026-12-31T21:39+05:30"
 },
 "N:SUPREMEINFRASTRUCTUREINDIA": {
@@ -1232,6 +1253,10 @@
 "AVL": {
 "t": "2026-12-31T16:02+05:30",
 "v": 5972.0
+},
+"BSE:509631": {
+"t": "2027-01-01T12:45+05:30",
+"v": 10767.9
 },
 "BSE:512099": {
 "t": "2026-12-31T18:18+05:30",
