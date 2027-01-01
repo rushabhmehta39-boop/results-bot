@@ -156,6 +156,9 @@
 "ANN-equities-106906619-NAGAFERT": {
 "t": "2027-01-01T10:18+05:30"
 },
+"ANN-equities-106906727-SECMARK": {
+"t": "2027-01-01T11:43+05:30"
+},
 "ANN-sme-106902462-SATTVAENGG": {
 "t": "2026-12-29T16:34+05:30"
 },
@@ -654,6 +657,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/DJML_30122026154210_Date_22__1_.pdf",
 "t": "2026-12-30T18:43+05:30"
 },
+"INE0BTM01013": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SECMARK_31122026181110_20261231_SCL_NSE_Query.pdf",
+"t": "2027-01-01T11:40+05:30"
+},
 "INE0JYY01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf",
 "t": "2026-12-28T19:12+05:30"
@@ -1017,6 +1024,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SATTVAENGG_29122026162125_replynsefs-signed.pdf",
 "t": "2026-12-29T16:31+05:30"
 },
+"N:SECMARKCONSULTANCY": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SECMARK_31122026181110_20261231_SCL_NSE_Query.pdf",
+"t": "2027-01-01T11:40+05:30"
+},
 "N:SHREESIDDHIVINAYAKGREENTECHINDUSTRIES": {
 "t": "2027-01-01T09:49+05:30"
 },
@@ -1138,6 +1149,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SATTVAENGG_29122026162125_replynsefs-signed.pdf",
 "t": "2026-12-29T16:31+05:30"
 },
+"SECMARK": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SECMARK_31122026181110_20261231_SCL_NSE_Query.pdf",
+"t": "2027-01-01T11:40+05:30"
+},
 "SHREESIDHI": {
 "t": "2027-01-01T09:49+05:30"
 },
@@ -1246,6 +1261,10 @@
 "NAGAFERT": {
 "t": "2027-01-01T10:18+05:30",
 "v": 81.9
+},
+"SECMARK": {
+"t": "2027-01-01T11:43+05:30",
+"v": 161.3
 },
 "SRGHFL": {
 "t": "2026-12-31T21:41+05:30",
