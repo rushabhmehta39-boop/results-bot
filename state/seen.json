@@ -160,9 +160,6 @@
 "ANN-equities-106906959-ANSALAPI": {
 "t": "2027-01-01T15:23+05:30"
 },
-"ANN-sme-106902462-SATTVAENGG": {
-"t": "2026-12-29T16:34+05:30"
-},
 "ANN-sme-106902602-LOANFRONT": {
 "t": "2026-12-29T17:10+05:30"
 },
@@ -207,6 +204,9 @@
 },
 "ANN-sme-106906618-RBMINFRA": {
 "t": "2027-01-01T10:18+05:30"
+},
+"ANN-sme-106907012-SHETHJI": {
+"t": "2027-01-01T16:35+05:30"
 },
 "BANN-1ae05717-4edb-4a78-a9d8-c68590fc74e0": {
 "t": "2026-12-30T18:09+05:30"
@@ -1005,6 +1005,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/SECMARK_31122026181110_20261231_SCL_NSE_Query.pdf",
 "t": "2027-01-01T11:40+05:30"
 },
+"N:SHREEJIGLOBALFMCG": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SHREEJIGLOBAL_31122026175348_Clarification_for_Financial_Results.pdf",
+"t": "2027-01-01T16:33+05:30"
+},
 "N:SHREESIDDHIVINAYAKGREENTECHINDUSTRIES": {
 "t": "2027-01-01T09:49+05:30"
 },
@@ -1129,6 +1133,10 @@
 "SECMARK": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SECMARK_31122026181110_20261231_SCL_NSE_Query.pdf",
 "t": "2027-01-01T11:40+05:30"
+},
+"SHETHJI": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SHREEJIGLOBAL_31122026175348_Clarification_for_Financial_Results.pdf",
+"t": "2027-01-01T16:33+05:30"
 },
 "SHREESIDHI": {
 "t": "2027-01-01T09:49+05:30"
