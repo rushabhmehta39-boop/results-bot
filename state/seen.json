@@ -360,6 +360,10 @@
 "s": "posted",
 "t": "2026-12-31T21:35+05:30"
 },
+"NSE-equities-IF-223639": {
+"s": "small",
+"t": "2027-01-01T18:15+05:30"
+},
 "NSE-sme-IF-221281": {
 "s": "old",
 "t": "2026-12-26T03:11+05:30"
@@ -1332,22 +1336,6 @@
 "uid": "BSE-Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml"
-},
-"NSE-equities-IF-223639": {
-"company": "SRG Housing Finance Limited",
-"consolidated": false,
-"filed_at": "2027-01-01T17:59:23+05:30",
-"index": "equities",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE",
-"symbol": "SRGHFL",
-"t": "2027-01-01T18:02+05:30",
-"uid": "NSE-equities-IF-223639",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_223639_01012027175921_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1771255_01012027055921_WEB.xml"
 },
 "NSE-sme-IF-223626": {
 "company": "Shree Siddhivinayak Greentech Industries Limited",
@@ -9910,6 +9898,10 @@
 "534659": {
 "t": "2026-11-17T21:07+05:30",
 "v": "INE131N01018"
+},
+"534680": {
+"t": "2027-01-01T18:15+05:30",
+"v": "INE559N01010"
 },
 "534691": {
 "t": "2026-11-13T18:32+05:30",
@@ -19316,6 +19308,10 @@
 "INE558A01019": {
 "t": "2026-11-14T20:06+05:30",
 "v": 12675900
+},
+"INE559N01010": {
+"t": "2027-01-01T18:15+05:30",
+"v": 15707600
 },
 "INE559R01029": {
 "t": "2026-11-12T22:40+05:30",
