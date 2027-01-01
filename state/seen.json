@@ -455,6 +455,9 @@
 "NSE SME|SABAR|2026-09-30": {
 "t": "2026-12-30T21:24+05:30"
 },
+"NSE SME|SHREESIDHI|2026-09-30": {
+"t": "2027-01-01T16:41+05:30"
+},
 "NSE|FCONSUMER|2026-03-31": {
 "t": "2026-12-31T11:58+05:30"
 },
@@ -1324,6 +1327,22 @@
 "uid": "NSE-sme-IF-223509",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223509_31122026174513_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1770934_31122026054513_WEB.xml"
+},
+"NSE-sme-IF-223626": {
+"company": "Shree Siddhivinayak Greentech Industries Limited",
+"consolidated": false,
+"filed_at": "2027-01-01T16:36:34+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": true,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "SHREESIDHI",
+"t": "2027-01-01T16:41+05:30",
+"uid": "NSE-sme-IF-223626",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223626_01012027163632_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1771216_01012027043632_WEB.xml"
 }
 },
 "posted": {
