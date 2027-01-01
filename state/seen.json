@@ -452,6 +452,9 @@
 "BSE|545056|2026-09-30": {
 "t": "2026-12-30T19:26+05:30"
 },
+"BSE|545071|2026-09-30": {
+"t": "2027-01-01T22:29+05:30"
+},
 "BSE|545081|2026-09-30": {
 "t": "2026-12-30T23:19+05:30"
 },
@@ -1355,6 +1358,22 @@
 },
 "pdfq": {},
 "pending": {
+"BSE-IFOtherthan_545071_112027222746_IFOtherthan.xml": {
+"company": "Meta Tech Ventures Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545071",
+"source": "BSE",
+"symbol": "",
+"t": "2027-01-01T22:29+05:30",
+"uid": "BSE-IFOtherthan_545071_112027222746_IFOtherthan.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545071_112027222746_IFOtherthan.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545071_112027222746_IFOtherthan.xml"
+},
 "BSE-Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.xml": {
 "company": "Tmc Transformers (India) Ltd",
 "consolidated": false,
