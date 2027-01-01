@@ -37,6 +37,7 @@
 "mcap": 7161.5,
 "mid": 1151,
 "n": "INTEGRISMEDTECH",
+"pdf": 6,
 "t": "2027-01-01T10:18+05:30"
 },
 "INE1EKW01013": {
@@ -84,6 +85,7 @@
 "mcap": 7161.5,
 "mid": 1151,
 "n": "INTEGRISMEDTECH",
+"pdf": 6,
 "t": "2027-01-01T10:18+05:30"
 },
 "MONOMARK": {
@@ -613,6 +615,7 @@
 "t": "2026-12-28T13:22+05:30"
 },
 "INE05GT01023": {
+"c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/INTEGRIS_01012027142536_Clarification_Letter_NSE.pdf",
 "t": "2027-01-01T10:13+05:30"
 },
@@ -752,6 +755,7 @@
 "t": "2026-12-28T15:08+05:30"
 },
 "INTEGRIS": {
+"c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/INTEGRIS_01012027142536_Clarification_Letter_NSE.pdf",
 "t": "2027-01-01T10:13+05:30"
 },
@@ -900,6 +904,7 @@
 "t": "2026-12-28T13:22+05:30"
 },
 "N:INTEGRISMEDTECH": {
+"c": 1,
 "pdf": "https://nsearchives.nseindia.in/corporate/INTEGRIS_01012027142536_Clarification_Letter_NSE.pdf",
 "t": "2027-01-01T10:13+05:30"
 },
@@ -1256,10 +1261,6 @@
 "TMCINDIA": {
 "t": "2026-12-31T19:05+05:30",
 "v": 6249.0
-},
-"UJINPHARMA": {
-"t": "2026-12-30T17:27+05:30",
-"v": 1551.8
 }
 },
 "pdfper": {
