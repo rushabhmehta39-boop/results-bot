@@ -410,6 +410,10 @@
 "s": "small",
 "t": "2026-12-30T21:31+05:30"
 },
+"NSE-sme-IF-223509": {
+"s": "small",
+"t": "2027-01-01T17:45+05:30"
+},
 "NSE-sme-IF-223510": {
 "n": 6,
 "s": "failed",
@@ -1318,22 +1322,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.xml"
-},
-"NSE-sme-IF-223509": {
-"company": "Mono Pharmacare Limited",
-"consolidated": false,
-"filed_at": "2026-12-31T17:45:14+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "MONOPHARMA",
-"t": "2026-12-31T17:48+05:30",
-"uid": "NSE-sme-IF-223509",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223509_31122026174513_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1770934_31122026054513_WEB.xml"
 },
 "NSE-sme-IF-223626": {
 "company": "Shree Siddhivinayak Greentech Industries Limited",
@@ -5150,7 +5138,7 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2026-12-31T18:18+05:30",
+"t": "2027-01-01T17:45+05:30",
 "v": "INE0OIP01012"
 },
 "123456": {
@@ -14534,6 +14522,10 @@
 "INE0OFM01015": {
 "t": "2026-11-16T08:27+05:30",
 "v": 86992000
+},
+"INE0OIP01012": {
+"t": "2027-01-01T17:45+05:30",
+"v": 17668600
 },
 "INE0OK701014": {
 "t": "2026-12-21T19:34+05:30",
