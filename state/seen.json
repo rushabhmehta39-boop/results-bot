@@ -425,6 +425,9 @@
 "BSE|533400|2026-03-31": {
 "t": "2026-12-31T11:58+05:30"
 },
+"BSE|534680|2026-09-30": {
+"t": "2027-01-01T18:02+05:30"
+},
 "BSE|545045|2026-09-30": {
 "t": "2026-12-30T15:03+05:30"
 },
@@ -457,6 +460,9 @@
 },
 "NSE|MONOMARK|2026-09-30": {
 "t": "2026-12-30T15:09+05:30"
+},
+"NSE|SRGHFL|2026-09-30": {
+"t": "2027-01-01T18:02+05:30"
 },
 "NSE|TMCINDIA|2026-09-30": {
 "t": "2026-12-31T21:33+05:30"
@@ -887,7 +893,7 @@
 },
 "N:HEGADVANCEDMATERIALS": {
 "c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cb2e499-5b40-4085-9404-b269383d92ee.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/HEGAM_01012027144113_BM_outcome01012027.pdf",
 "t": "2027-01-01T12:36+05:30"
 },
 "N:ICELECTRICALSCOMPANY": {
@@ -1022,7 +1028,7 @@
 "t": "2026-12-28T13:21+05:30"
 },
 "N:SRGHOUSINGFINANCE": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b2ccd39-5d28-40b1-bd5f-21036ecc6466.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
 "t": "2026-12-31T21:39+05:30"
 },
 "N:SUPREMEINFRASTRUCTUREINDIA": {
@@ -1310,6 +1316,38 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.xml"
+},
+"BSE-Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml": {
+"company": "SRG Housing Finance Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "534680",
+"source": "BSE",
+"symbol": "",
+"t": "2027-01-01T18:02+05:30",
+"uid": "BSE-Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml"
+},
+"NSE-equities-IF-223639": {
+"company": "SRG Housing Finance Limited",
+"consolidated": false,
+"filed_at": "2027-01-01T17:59:23+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "SRGHFL",
+"t": "2027-01-01T18:02+05:30",
+"uid": "NSE-equities-IF-223639",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_223639_01012027175921_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1771255_01012027055921_WEB.xml"
 },
 "NSE-sme-IF-223626": {
 "company": "Shree Siddhivinayak Greentech Industries Limited",
