@@ -204,6 +204,12 @@
 "ANN-sme-106907078-PROPEQUITY": {
 "t": "2027-01-01T17:40+05:30"
 },
+"ANN-sme-106907154-VIESL": {
+"t": "2027-01-01T18:38+05:30"
+},
+"ANN-sme-106907155-GSTL": {
+"t": "2027-01-01T18:38+05:30"
+},
 "BANN-1ae05717-4edb-4a78-a9d8-c68590fc74e0": {
 "t": "2026-12-30T18:09+05:30"
 },
@@ -420,6 +426,10 @@
 "NSE-sme-IF-223539": {
 "s": "old",
 "t": "2027-01-01T04:24+05:30"
+},
+"NSE-sme-IF-223626": {
+"s": "small",
+"t": "2027-01-01T18:38+05:30"
 }
 },
 "first_seen": {
@@ -609,6 +619,10 @@
 "GREENASIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GREENASIA_30122026122549_Clarification_letter_and_Financial_Statements_Sep_26____.pdf",
 "t": "2026-12-31T17:15+05:30"
+},
+"GSTL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GLOBESECURE2021_14122026160326_GLOBESECURE2021_23092026175327_Revised_Results_230926.pdf",
+"t": "2027-01-01T18:36+05:30"
 },
 "HEGAM": {
 "c": 1,
@@ -887,6 +901,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/GBFLMD_11122026133103_GBFL_Outcome_FV.pdf",
 "t": "2026-12-28T19:11+05:30"
 },
+"N:GLOBESECURETECHNOLOGIES": {
+"pdf": "https://nsearchives.nseindia.in/corporate/GLOBESECURE2021_14122026160326_GLOBESECURE2021_23092026175327_Revised_Results_230926.pdf",
+"t": "2027-01-01T18:36+05:30"
+},
 "N:GRANDCONTINENTHOTELS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/GCHOTELS_16122026124714_Clarification_on_FS_S.pdf",
 "t": "2026-12-28T13:15+05:30"
@@ -1079,6 +1097,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/425bd721-ec2b-4965-ba0d-fd280198aa60.pdf",
 "t": "2026-12-29T17:52+05:30"
 },
+"N:VISIONINFRAEQUIPMENTSOLUTIONS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/VISION_11122026130123_Clarification_financial_results_Sept_2026.pdf",
+"t": "2027-01-01T18:34+05:30"
+},
 "N:YAAPDIGITAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/YAAPDIGITAL_15122026152322_Reply_Letter_Financial_Results.pdf",
 "t": "2026-12-28T12:54+05:30"
@@ -1200,6 +1222,10 @@
 "VENKEYS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VENKEYS_14122026145547_VIL_Clarification_on_XBRL_14_Dec_26__.pdf",
 "t": "2026-12-28T12:55+05:30"
+},
+"VIESL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/VISION_11122026130123_Clarification_financial_results_Sept_2026.pdf",
+"t": "2027-01-01T18:34+05:30"
 },
 "VISHWARAJ": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VISHWA_28122026133141_Clarification_regarding_segment_report_-_30-09-2026_-_NSE_Query.pdf",
@@ -1332,22 +1358,6 @@
 "uid": "BSE-Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml"
-},
-"NSE-sme-IF-223626": {
-"company": "Shree Siddhivinayak Greentech Industries Limited",
-"consolidated": false,
-"filed_at": "2027-01-01T16:36:34+05:30",
-"index": "sme",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": true,
-"scrip": "",
-"source": "NSE SME",
-"symbol": "SHREESIDHI",
-"t": "2027-01-01T16:41+05:30",
-"uid": "NSE-sme-IF-223626",
-"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223626_01012027163632_iXBRL_WEB.html",
-"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1771216_01012027043632_WEB.xml"
 }
 },
 "posted": {
@@ -5148,8 +5158,8 @@
 },
 "scrip_isin": {
 "000000": {
-"t": "2027-01-01T17:45+05:30",
-"v": "INE0OIP01012"
+"t": "2027-01-01T18:38+05:30",
+"v": "INE1NVJ01026"
 },
 "123456": {
 "t": "2026-11-16T13:55+05:30",
@@ -16730,7 +16740,7 @@
 "v": 356000000
 },
 "INE1NVJ01026": {
-"t": "2026-12-23T22:29+05:30",
+"t": "2027-01-01T18:38+05:30",
 "v": 12250000
 },
 "INE1O5L01025": {
