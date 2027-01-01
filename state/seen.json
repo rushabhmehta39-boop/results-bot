@@ -24,6 +24,13 @@
 "pdf": 6,
 "t": "2026-12-28T19:33+05:30"
 },
+"INE05GT01023": {
+"d": "2027-01-01",
+"mcap": 7161.5,
+"mid": 1151,
+"n": "INTEGRISMEDTECH",
+"t": "2027-01-01T10:18+05:30"
+},
 "INE1EKW01013": {
 "d": "2026-12-31",
 "mcap": 6249.0,
@@ -71,6 +78,13 @@
 "n": "ADITYAVISION",
 "pdf": 6,
 "t": "2026-12-31T16:02+05:30"
+},
+"INTEGRIS": {
+"d": "2027-01-01",
+"mcap": 7161.5,
+"mid": 1151,
+"n": "INTEGRISMEDTECH",
+"t": "2027-01-01T10:18+05:30"
 },
 "MONOMARK": {
 "d": "2026-12-30",
@@ -136,6 +150,12 @@
 "ANN-equities-106906220-SRGHFL": {
 "t": "2026-12-31T21:41+05:30"
 },
+"ANN-equities-106906617-INTEGRIS": {
+"t": "2027-01-01T10:18+05:30"
+},
+"ANN-equities-106906619-NAGAFERT": {
+"t": "2027-01-01T10:18+05:30"
+},
 "ANN-sme-106902462-SATTVAENGG": {
 "t": "2026-12-29T16:34+05:30"
 },
@@ -180,6 +200,9 @@
 },
 "ANN-sme-106906595-SHREESIDHI": {
 "t": "2027-01-01T09:54+05:30"
+},
+"ANN-sme-106906618-RBMINFRA": {
+"t": "2027-01-01T10:18+05:30"
 },
 "BANN-1ae05717-4edb-4a78-a9d8-c68590fc74e0": {
 "t": "2026-12-30T18:09+05:30"
@@ -616,6 +639,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ICEL_12122026180845_Covering-12-12-2026.pdf",
 "t": "2026-12-28T13:22+05:30"
 },
+"INE05GT01023": {
+"t": "2027-01-01T10:13+05:30"
+},
 "INE071A01013": {
 "pdf": "https://nsearchives.nseindia.in/corporate/BINANIIND_19122026150746_Outcome1__1_.pdf",
 "t": "2026-12-28T19:06+05:30"
@@ -698,6 +724,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf",
 "t": "2026-12-31T15:56+05:30"
 },
+"INE454M01024": {
+"t": "2027-01-01T10:14+05:30"
+},
 "INE523B01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKSHOPTFBR_30122026131139_IntimationSE123.pdf",
 "t": "2026-12-30T13:13+05:30"
@@ -743,6 +772,9 @@
 "INE927A01040": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ROLLT_19102026145113_nsequery.pdf",
 "t": "2026-12-28T15:08+05:30"
+},
+"INTEGRIS": {
+"t": "2027-01-01T10:13+05:30"
 },
 "KRMAYURVED": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KRMIPO_19122026185452_Clarification_Letter_19122026.pdf",
@@ -887,6 +919,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/ICEL_12122026180845_Covering-12-12-2026.pdf",
 "t": "2026-12-28T13:22+05:30"
 },
+"N:INTEGRISMEDTECH": {
+"t": "2027-01-01T10:13+05:30"
+},
 "N:KRMAYURVEDA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/KRMIPO_19122026185452_Clarification_Letter_19122026.pdf",
 "t": "2026-12-28T11:32+05:30"
@@ -920,6 +955,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/MONO_31122026173924_outcome.pdf",
 "t": "2026-12-31T17:41+05:30"
 },
+"N:NAGARJUNAFERTILIZERSANDCHEMICALS": {
+"t": "2027-01-01T10:14+05:30"
+},
 "N:NEPHROCAREINDIA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NEPHRO_14122026105604_NSE_Reply_.pdf",
 "t": "2026-12-28T13:12+05:30"
@@ -951,6 +989,9 @@
 "N:RAVITAENGINEERINGSERVICES": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RAVITA_12122026133058_Clarification_Letter_to_NSE.pdf",
 "t": "2026-12-28T12:48+05:30"
+},
+"N:RBMINFRACON": {
+"t": "2027-01-01T10:13+05:30"
 },
 "N:RFBLFLEXIPACK": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RFBL_27112026175318_Clarification_to_query.pdf",
@@ -988,7 +1029,7 @@
 "t": "2026-12-28T13:21+05:30"
 },
 "N:SRGHOUSINGFINANCE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b2ccd39-5d28-40b1-bd5f-21036ecc6466.pdf",
 "t": "2026-12-31T21:39+05:30"
 },
 "N:SUPREMEINFRASTRUCTUREINDIA": {
@@ -1039,6 +1080,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/YAAPDIGITAL_15122026152322_Reply_Letter_Financial_Results.pdf",
 "t": "2026-12-28T12:54+05:30"
 },
+"NAGAFERT": {
+"t": "2027-01-01T10:14+05:30"
+},
 "NEPHROCARE": {
 "pdf": "https://nsearchives.nseindia.in/corporate/NEPHRO_14122026105604_NSE_Reply_.pdf",
 "t": "2026-12-28T13:12+05:30"
@@ -1058,6 +1102,9 @@
 "RAVITA": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RAVITA_12122026133058_Clarification_Letter_to_NSE.pdf",
 "t": "2026-12-28T12:48+05:30"
+},
+"RBMINFRA": {
+"t": "2027-01-01T10:13+05:30"
 },
 "RCDL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RAJGOR_15122026172626_RCDL_Clarification_Sd.pdf",
@@ -1188,9 +1235,17 @@
 "t": "2026-12-30T18:45+05:30",
 "v": 237.2
 },
+"INTEGRIS": {
+"t": "2027-01-01T10:18+05:30",
+"v": 7161.5
+},
 "MONOMARK": {
 "t": "2026-12-30T12:50+05:30",
 "v": 921.6
+},
+"NAGAFERT": {
+"t": "2027-01-01T10:18+05:30",
+"v": 81.9
 },
 "SRGHFL": {
 "t": "2026-12-31T21:41+05:30",
