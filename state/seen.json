@@ -165,6 +165,9 @@
 "ANN-equities-106907061-INTEGRIS": {
 "t": "2027-01-01T17:22+05:30"
 },
+"ANN-equities-106907161-RHL": {
+"t": "2027-01-01T18:45+05:30"
+},
 "ANN-sme-106903591-SAMAY": {
 "t": "2026-12-30T10:59+05:30"
 },
@@ -209,6 +212,12 @@
 },
 "ANN-sme-106907155-GSTL": {
 "t": "2027-01-01T18:38+05:30"
+},
+"ANN-sme-106907158-UTSSAV": {
+"t": "2027-01-01T18:45+05:30"
+},
+"ANN-sme-106907164-SDREAMS": {
+"t": "2027-01-01T18:45+05:30"
 },
 "BANN-1ae05717-4edb-4a78-a9d8-c68590fc74e0": {
 "t": "2026-12-30T18:09+05:30"
@@ -718,6 +727,10 @@
 "INE454M01024": {
 "t": "2027-01-01T10:14+05:30"
 },
+"INE508K01013": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ROBUSTHOTELS_15122026124443_NSEqueryclarification14022026signed.pdf",
+"t": "2027-01-01T18:39+05:30"
+},
 "INE523B01011": {
 "pdf": "https://nsearchives.nseindia.in/corporate/AKSHOPTFBR_30122026131139_IntimationSE123.pdf",
 "t": "2026-12-30T13:13+05:30"
@@ -732,7 +745,7 @@
 "t": "2026-12-28T13:54+05:30"
 },
 "INE559N01010": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b2ccd39-5d28-40b1-bd5f-21036ecc6466.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
 "t": "2026-12-31T21:39+05:30"
 },
 "INE564A01017": {
@@ -915,7 +928,7 @@
 },
 "N:HEGADVANCEDMATERIALS": {
 "c": 1,
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cb2e499-5b40-4085-9404-b269383d92ee.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/HEGAM_01012027144113_BM_outcome01012027.pdf",
 "t": "2027-01-01T12:36+05:30"
 },
 "N:ICELECTRICALSCOMPANY": {
@@ -1013,6 +1026,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/RKFASHIONLTD_10122026151232_NSE_REPLY_UTILSATION_OF_PROCEEDS.pdf",
 "t": "2026-12-28T13:27+05:30"
 },
+"N:ROBUSTHOTELS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ROBUSTHOTELS_15122026124443_NSEqueryclarification14022026signed.pdf",
+"t": "2027-01-01T18:39+05:30"
+},
 "N:ROLLATAINERS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/ROLLT_19102026145113_nsequery.pdf",
 "t": "2026-12-28T15:08+05:30"
@@ -1028,6 +1045,10 @@
 "N:SATTVAENGINEERINGCONSTRUCTION": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SATTVAENGG_29122026162125_replynsefs-signed.pdf",
 "t": "2026-12-29T16:31+05:30"
+},
+"N:SDRETAIL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SDRETAIL_11122026134001_Clarification.pdf",
+"t": "2027-01-01T18:43+05:30"
 },
 "N:SECMARKCONSULTANCY": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SECMARK_31122026181110_20261231_SCL_NSE_Query.pdf",
@@ -1050,7 +1071,7 @@
 "t": "2026-12-28T13:21+05:30"
 },
 "N:SRGHOUSINGFINANCE": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b2ccd39-5d28-40b1-bd5f-21036ecc6466.pdf",
+"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
 "t": "2026-12-31T21:39+05:30"
 },
 "N:SUPREMEINFRASTRUCTUREINDIA": {
@@ -1080,6 +1101,10 @@
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8d72d3f9-bbe7-4581-b5c4-50075483191c.pdf",
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf|C|6",
 "t": "2026-12-30T17:22+05:30"
+},
+"N:UTSSAVCZGOLDJEWELS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UTSSAV_11122026143942_Utssav_NSE_Clarification_Financials_sd.pdf",
+"t": "2027-01-01T18:38+05:30"
 },
 "N:VAIBHAVVYAPAAR": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VAIBHAVVYAPAAR_16122026151030_Clarification_on_deficiency_in_financial_results__2_.pdf",
@@ -1143,6 +1168,10 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/RFBL_27112026175318_Clarification_to_query.pdf",
 "t": "2026-12-28T19:34+05:30"
 },
+"RHL": {
+"pdf": "https://nsearchives.nseindia.in/corporate/ROBUSTHOTELS_15122026124443_NSEqueryclarification14022026signed.pdf",
+"t": "2027-01-01T18:39+05:30"
+},
 "RKFAL": {
 "pdf": "https://nsearchives.nseindia.in/corporate/RKFASHIONLTD_10122026151232_NSE_REPLY_UTILSATION_OF_PROCEEDS.pdf",
 "t": "2026-12-28T13:27+05:30"
@@ -1166,6 +1195,10 @@
 "SATTVAENGG": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SATTVAENGG_29122026162125_replynsefs-signed.pdf",
 "t": "2026-12-29T16:31+05:30"
+},
+"SDREAMS": {
+"pdf": "https://nsearchives.nseindia.in/corporate/SDRETAIL_11122026134001_Clarification.pdf",
+"t": "2027-01-01T18:43+05:30"
 },
 "SECMARK": {
 "pdf": "https://nsearchives.nseindia.in/corporate/SECMARK_31122026181110_20261231_SCL_NSE_Query.pdf",
@@ -1219,6 +1252,10 @@
 "pdf_hist": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf|C|6",
 "t": "2026-12-30T17:22+05:30"
 },
+"UTSSAV": {
+"pdf": "https://nsearchives.nseindia.in/corporate/UTSSAV_11122026143942_Utssav_NSE_Clarification_Financials_sd.pdf",
+"t": "2027-01-01T18:38+05:30"
+},
 "VENKEYS": {
 "pdf": "https://nsearchives.nseindia.in/corporate/VENKEYS_14122026145547_VIL_Clarification_on_XBRL_14_Dec_26__.pdf",
 "t": "2026-12-28T12:55+05:30"
@@ -1269,10 +1306,6 @@
 "t": "2027-01-01T12:32+05:30",
 "v": 47.7
 },
-"DJML": {
-"t": "2026-12-30T18:45+05:30",
-"v": 237.2
-},
 "INTEGRIS": {
 "t": "2027-01-01T10:18+05:30",
 "v": 7161.5
@@ -1280,6 +1313,10 @@
 "NAGAFERT": {
 "t": "2027-01-01T10:18+05:30",
 "v": 81.9
+},
+"RHL": {
+"t": "2027-01-01T18:45+05:30",
+"v": 271.5
 },
 "SECMARK": {
 "t": "2027-01-01T11:43+05:30",
