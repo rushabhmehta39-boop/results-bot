@@ -157,6 +157,9 @@
 "ANN-equities-106906923-HEGAM": {
 "t": "2027-01-01T14:46+05:30"
 },
+"ANN-equities-106906959-ANSALAPI": {
+"t": "2027-01-01T15:23+05:30"
+},
 "ANN-sme-106902462-SATTVAENGG": {
 "t": "2026-12-29T16:34+05:30"
 },
@@ -501,6 +504,7 @@
 },
 "ANSALAPI": {
 "c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/ANSALAPI_24122026125716_delay_in_FR_signed.pdf",
 "t": "2026-12-31T17:53+05:30"
 },
 "ATLASCYCLE": {
@@ -545,10 +549,6 @@
 "c": 1,
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/80a1b76a-5faa-443d-823f-ef302cceb009.pdf",
 "t": "2026-12-31T18:14+05:30"
-},
-"BSE:514386": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/410ad67b-ff36-4f48-955e-0abaa258dfd5.pdf",
-"t": "2026-12-25T15:19+05:30"
 },
 "BSE:526490": {
 "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7a5a4c51-2bb4-4f99-acd0-86ea566b4588.pdf",
@@ -712,6 +712,7 @@
 },
 "INE436A01026": {
 "c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/ANSALAPI_24122026125716_delay_in_FR_signed.pdf",
 "t": "2026-12-31T17:53+05:30"
 },
 "INE446A01017": {
@@ -845,6 +846,7 @@
 },
 "N:ANSALPROPERTIESANDINFRASTRUCTURE": {
 "c": 1,
+"pdf": "https://nsearchives.nseindia.in/corporate/ANSALAPI_24122026125716_delay_in_FR_signed.pdf",
 "t": "2026-12-31T17:53+05:30"
 },
 "N:ATLASCYCLESHARYANA": {
@@ -913,13 +915,9 @@
 "pdf": "https://nsearchives.nseindia.in/corporate/GREENASIA_30122026122549_Clarification_letter_and_Financial_Statements_Sep_26____.pdf",
 "t": "2026-12-31T17:15+05:30"
 },
-"N:GUJARATCOTEX": {
-"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/410ad67b-ff36-4f48-955e-0abaa258dfd5.pdf",
-"t": "2026-12-25T15:19+05:30"
-},
 "N:HEGADVANCEDMATERIALS": {
 "c": 1,
-"pdf": "https://nsearchives.nseindia.in/corporate/HEGAM_01012027144113_BM_outcome01012027.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cb2e499-5b40-4085-9404-b269383d92ee.pdf",
 "t": "2027-01-01T12:36+05:30"
 },
 "N:ICELECTRICALSCOMPANY": {
@@ -1048,7 +1046,7 @@
 "t": "2026-12-28T13:21+05:30"
 },
 "N:SRGHOUSINGFINANCE": {
-"pdf": "https://nsearchives.nseindia.in/corporate/SRGHOUSING_31122026213802_Outcome_311226.pdf",
+"pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b2ccd39-5d28-40b1-bd5f-21036ecc6466.pdf",
 "t": "2026-12-31T21:39+05:30"
 },
 "N:SUPREMEINFRASTRUCTUREINDIA": {
@@ -1219,8 +1217,8 @@
 },
 "mcap": {
 "ANSALAPI": {
-"t": "2026-12-31T17:54+05:30",
-"v": 72.4
+"t": "2027-01-01T15:23+05:30",
+"v": 73.8
 },
 "AVL": {
 "t": "2026-12-31T16:02+05:30",
