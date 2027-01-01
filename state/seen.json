@@ -287,6 +287,10 @@
 "s": "superseded",
 "t": "2027-01-01T08:04+05:30"
 },
+"BSE-Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml": {
+"s": "small",
+"t": "2027-01-01T20:03+05:30"
+},
 "NSE-equities-IF-221281": {
 "s": "old",
 "t": "2026-12-26T03:11+05:30"
@@ -1366,22 +1370,6 @@
 "uid": "BSE-Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.xml",
 "view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.html",
 "xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545049_3112202622339_IFIndAs.xml"
-},
-"BSE-Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml": {
-"company": "SRG Housing Finance Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "534680",
-"source": "BSE",
-"symbol": "",
-"t": "2027-01-01T18:02+05:30",
-"uid": "BSE-Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFNBFCDuplicateUploadDocument/Integrated_Finance_NBFC_534680_112027175817_IFNBFC.xml"
 }
 },
 "posted": {
@@ -9941,7 +9929,7 @@
 "v": "INE131N01018"
 },
 "534680": {
-"t": "2027-01-01T18:15+05:30",
+"t": "2027-01-01T20:03+05:30",
 "v": "INE559N01010"
 },
 "534691": {
@@ -19355,7 +19343,7 @@
 "v": 12675900
 },
 "INE559N01010": {
-"t": "2027-01-01T18:15+05:30",
+"t": "2027-01-01T20:03+05:30",
 "v": 15707600
 },
 "INE559R01029": {
