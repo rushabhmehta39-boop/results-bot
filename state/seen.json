@@ -340,6 +340,11 @@
 "s": "posted",
 "t": "2027-01-01T19:40+05:30"
 },
+"NSE-equities-IF-223715": {
+"n": 1,
+"s": "retry",
+"t": "2027-01-02T19:27+05:30"
+},
 "NSE-sme-IF-221458": {
 "s": "old",
 "t": "2026-12-27T01:03+05:30"
@@ -408,8 +413,8 @@
 "BSE|545049|2026-09-30": {
 "t": "2026-12-31T22:36+05:30"
 },
-"BSE|545056|2026-09-30": {
-"t": "2026-12-30T19:26+05:30"
+"BSE|545052|2026-09-30": {
+"t": "2027-01-02T19:26+05:30"
 },
 "BSE|545071|2026-09-30": {
 "t": "2027-01-01T22:29+05:30"
@@ -429,11 +434,11 @@
 "NSE|FCONSUMER|2026-03-31": {
 "t": "2026-12-31T11:58+05:30"
 },
+"NSE|GUJVICTORY|2026-09-30": {
+"t": "2027-01-02T19:26+05:30"
+},
 "NSE|HEGAM|2026-09-30": {
 "t": "2027-01-01T19:39+05:30"
-},
-"NSE|MILEGEARS|2026-09-30": {
-"t": "2026-12-30T19:26+05:30"
 },
 "NSE|SRGHFL|2026-09-30": {
 "t": "2027-01-01T18:02+05:30"
@@ -1310,7 +1315,56 @@
 }
 },
 "pdfq": {},
-"pending": {},
+"pending": {
+"BSE-Integrated_Finance_Ind_As_545052_02012027072515_IFIndAs.xml": {
+"company": "Gujarat Victory Forgings Ltd",
+"consolidated": false,
+"filed_at": null,
+"index": "bse",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "545052",
+"source": "BSE",
+"symbol": "",
+"t": "2027-01-02T19:26+05:30",
+"uid": "BSE-Integrated_Finance_Ind_As_545052_02012027072515_IFIndAs.xml",
+"view_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545052_02012027072515_IFIndAs.html",
+"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_545052_02012027072515_IFIndAs.xml"
+},
+"NSE-equities-IF-223714": {
+"company": "Gujarat Victory Forgings Limited",
+"consolidated": false,
+"filed_at": "2027-01-02T19:25:04+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "GUJVICTORY",
+"t": "2027-01-02T19:26+05:30",
+"uid": "NSE-equities-IF-223714",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223714_02012027192503_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1771384_02012027072502_WEB.xml"
+},
+"NSE-equities-IF-223715": {
+"company": "Gujarat Victory Forgings Limited",
+"consolidated": true,
+"filed_at": "2027-01-02T19:25:57+05:30",
+"index": "equities",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE",
+"symbol": "GUJVICTORY",
+"t": "2027-01-02T19:26+05:30",
+"uid": "NSE-equities-IF-223715",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223715_02012027192557_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1771385_02012027072557_WEB.xml"
+}
+},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
