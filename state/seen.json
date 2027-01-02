@@ -434,6 +434,9 @@
 "NSE SME|MONOPHARMA|2026-09-30": {
 "t": "2026-12-31T17:48+05:30"
 },
+"NSE SME|SFABTECH|2026-09-30": {
+"t": "2027-01-02T22:15+05:30"
+},
 "NSE SME|SHREESIDHI|2026-09-30": {
 "t": "2027-01-01T16:41+05:30"
 },
@@ -1342,6 +1345,22 @@
 "uid": "NSE-equities-IF-223714",
 "view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_223714_02012027192503_iXBRL_WEB.html",
 "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1771384_02012027072502_WEB.xml"
+},
+"NSE-sme-IF-223729": {
+"company": "Shreyas Fabtech Limited",
+"consolidated": false,
+"filed_at": "2027-01-02T22:12:37+05:30",
+"index": "sme",
+"isin": null,
+"period_end": "2026-09-30",
+"revised": false,
+"scrip": "",
+"source": "NSE SME",
+"symbol": "SFABTECH",
+"t": "2027-01-02T22:15+05:30",
+"uid": "NSE-sme-IF-223729",
+"view_url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_NONINDAS_223729_02012027221237_iXBRL_WEB.html",
+"xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NONINDAS_1771397_02012027101236_WEB.xml"
 }
 },
 "posted": {
