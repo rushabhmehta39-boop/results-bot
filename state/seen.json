@@ -239,6 +239,10 @@
 "s": "small",
 "t": "2026-12-29T19:57+05:30"
 },
+"BSE-IFOtherthan_545071_112027222746_IFOtherthan.xml": {
+"s": "small",
+"t": "2027-01-02T08:00+05:30"
+},
 "BSE-Integrated_Finance_Ind_As_500720_29122026132929_IFIndAs.xml": {
 "s": "small",
 "t": "2026-12-29T13:54+05:30"
@@ -1353,24 +1357,7 @@
 }
 },
 "pdfq": {},
-"pending": {
-"BSE-IFOtherthan_545071_112027222746_IFOtherthan.xml": {
-"company": "Meta Tech Ventures Ltd",
-"consolidated": false,
-"filed_at": null,
-"index": "bse",
-"isin": null,
-"period_end": "2026-09-30",
-"revised": false,
-"scrip": "545071",
-"source": "BSE",
-"symbol": "",
-"t": "2027-01-01T22:29+05:30",
-"uid": "BSE-IFOtherthan_545071_112027222746_IFOtherthan.xml",
-"view_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545071_112027222746_IFOtherthan.html",
-"xbrl_url": "https://www.bseindia.com/XBRLFILES/IFOtherthanDuplicateUploadDocument/IFOtherthan_545071_112027222746_IFOtherthan.xml"
-}
-},
+"pending": {},
 "posted": {
 "BSE:500068|2026-09-30|C": {
 "b": "C",
@@ -12823,6 +12810,10 @@
 "t": "2026-12-30T21:24+05:30",
 "v": "INE1V5E01021"
 },
+"545071": {
+"t": "2027-01-02T08:00+05:30",
+"v": "INE2IXS01013"
+},
 "545081": {
 "t": "2026-12-31T08:01+05:30",
 "v": "INE2J9C01014"
@@ -17553,6 +17544,10 @@
 "t": "2026-11-25T08:00+05:30",
 "v": 42691000
 },
+"INE2IXS01013": {
+"t": "2027-01-02T08:00+05:30",
+"v": 6272000
+},
 "INE2J7801015": {
 "t": "2026-11-16T08:08+05:30",
 "v": 14180400
@@ -22126,6 +22121,6 @@
 "warned": {
 "bse": "2026-11-30",
 "nse": "2027-01-01",
-"nse_sme": "2027-01-01"
+"nse_sme": "2027-01-02"
 }
 }
